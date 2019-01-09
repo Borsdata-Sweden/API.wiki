@@ -1,5 +1,3 @@
-## How to use Swagger to generate Client code
-
 If you like to get a quick start with your favorite programing language, you
 can generate client code with Swagger.
 
