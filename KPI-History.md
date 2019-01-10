@@ -12,9 +12,9 @@ Each report give different values.
 
 ## Pricetype
 Historical stockprice is calculated as Low, Mean, High.  
-Low is the lowest value of a timeperiod.  
-Mean is the mean value of a timeperiod.  
-High is the highest value of a timeperiod.  
+- Low is the lowest value of a timeperiod.  
+- Mean is the mean value of a timeperiod.  
+- High is the highest value of a timeperiod.  
 
 > With P/E High and Low you get the KPI with highest and lowest value of one year.
 
