@@ -27,9 +27,9 @@ You will recieve a 403 when exceding the rate limit.
 In the header you will find the time (ms) you need to wait before you can call again.
 > We know the Ratelimit is low. But we need to make sure the backend can handle the load before we raise. Now you just need to wait a little longer to get the data. (Coffee break!!)
 
-## Time
+## DateTime
 All time is given in ISO-8601 UTC
-> Sample 2012-04-23T18:25:43.511Z
+> Sample: 2012-04-23T18:25:43.511Z
 
 
 ## Best practice
