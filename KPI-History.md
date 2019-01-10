@@ -5,12 +5,12 @@ One KPI can be calcultated with different indata.
 ## KpiId
 Our internal id for one Kpi. 
 
-## Reportvalue
+## Reporttype
 We can calc the KPI with our three report values.
 Year, R12 or Quarter.
-Each give different values.
+Each report give different values.
 
-## PriceValue
+## Pricetype
 Historical stockprice is calculated as Low, Mean, High.
 Low is the lowest value of a timeperiod.  
 Mean is the mean value of a timeperiod.  
