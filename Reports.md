@@ -1,12 +1,18 @@
 # Overview Reports  
-Alla rapport är beräknade med R12 data.
+From API you have aceess to 3 different reports.
+You find more details in swagger docs.
+> Link to swagger
+
+| Report| Api Model| Desc|
+| ------------- | ------------- | ------------- |
+| R12   | ReportR12V1  | The report is calculated from the last 4 Quarter reports. (R12=Rolling 12 month) |
+| Year   | ReportR12V1 | Only get the Full year Reports (The latest report is R12). |
+| Quarter   | ReportQuarterV1 | Quarter reports. Normaly the result from 3 month.  |
 
 # Report Periods
 Most companies release 5 reports every year.  
 4 Quarter reports and one full year report.  
 We name the reports with a Period 1 to 5.  
-1,2,3,4 is Quarter reports.  
-5 is full year report.  
 
 | Period (p) | Desc|
 | ------------- | ------------- |
