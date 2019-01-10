@@ -1,7 +1,7 @@
 # Overview
 You can access KPIs in different ways.  
 - Screener list. One Kpi returned as a list for all Instruments.
-- Historical values. A list of histroical values for one Kpi.
+- Historical values. A list of historical values for one Kpi.
 
 > Add link to swagger?
 
