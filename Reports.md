@@ -24,9 +24,9 @@ We name the reports with a Period 1 to 5.
 > They only give three reports with period 2,4,5.   
 
 # Report Data Model
-This table describe Report data Model.
-We translate to Swedish for most of our customers.
-Convert is the value the data is converted to.
+This table describe Report data Model.  
+We translate to Swedish for most of our customers.  
+Convert is the value the data is converted to.  
 
 
 |English|Swedish|Convert|
