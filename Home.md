@@ -3,6 +3,20 @@
 As always this wiki will be work in progress. 
 When we find problems we will try to explain them here. 
 
+# Which data is included in the API?
+
+**The following data is included in the API**
+
+- Nordic companies (Sweden, Norway, Denmark, Finland).
+- Stock quotes End-Day - Max 10-year history
+- Company Data
+- Report data - Max 10 reports
+- Key figures
+- The following data is not included in the API
+
+**Global companies are not included in the API.**
+- Estimate data is not included in the API.
+- Intraday is not included in the API.
 
 ## Code samples
 We use swagger to generate some sample code project to get you started.
@@ -12,6 +26,7 @@ You find them in our other repositories.
 The API is rate limited to 2 calls pr.second. 
 You will recieve a 403 when exceding the rate limit. 
 In the header you will find the time (ms) you need to wait before you can call again.
+> We know the Ratelimit is low. But we need to make sure the backend can handle the load before we raise. Now you just need to wait a little longer to get the data. (Coffee break!!)
 
 ## Best practice
 Börsdata update Stockprices and KPIs once a day.
