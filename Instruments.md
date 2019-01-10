@@ -19,11 +19,11 @@ Instrument value is found on InstrumentV1 Model.
 
 
 # Instrument Relations
-One Instrument is connected to a Country, Sector, Market and Branch. 
-You need to handle the relations.
+One Instrument is connected to a Country, Sector, Market and Branch.  
+You need to handle the relations.  
 
-The relation is not static.
-One Instrument can be updated with a new Sector or Market.
+The relation is not static.  
+One Instrument can be updated with a new Sector or Market.  
 
 
 
