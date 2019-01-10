@@ -6,15 +6,14 @@ When we find problems we will try to explain them here.
 # Which data is included in the API?
 
 **The following data is included in the API**
-
 - Nordic companies (Sweden, Norway, Denmark, Finland).
 - Stock quotes End-Day - Max 10-year history
 - Company Data
 - Report data - Max 10 reports
 - Key figures
-- The following data is not included in the API
 
-**Global companies are not included in the API.**
+**The following data is not included in the API**
+- Global companies are not included in the API.
 - Estimate data is not included in the API.
 - Intraday is not included in the API.
 
