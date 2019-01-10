@@ -8,7 +8,7 @@ We name the reports with a Period 1 to 5.
 1,2,3,4 is Quarter reports.  
 5 is full year report.  
 
-| Perid (P) | Desc|
+| Period (p) | Desc|
 | ------------- | ------------- |
 | 1 - 4  | Data is based on Quarter reports. Q1, Q2, Q3, Q4 |
 | 5 | Data is based on Full Year Report  |
@@ -18,11 +18,41 @@ We name the reports with a Period 1 to 5.
 > They only give three reports with period 2,4,5.   
 
 # Report Data Model
-This table describe Report data Model. 
+This table describe Report data Model.
+We translate to Swedish for most of our customers.
+Convert is the value the data is converted to.
 
-Table with report data
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+|English|Swedish|Convert|
+| --- | --- | --- |
+|Revenues|Totala intäkter|Million|
+|Gross Income|Bruttoresultat|Million|
+|Operating Income|Rorelseresultat|Million|
+|Profit Before Tax|Resultat före skatt|Million|
+|Profit to Equity Holders|Resultat före aktieagare|Million|
+|Earnings Per Share|Vinst före aktie|Million|
+|Number of shares|Antal aktier|Million|
+|Dividend|Utdelning|Million|
+|Intangible assets|Immateriella tillgångar|Million|
+|Tangible assets|Materiella tillgångar|Million|
+|Financial assets|Finansiella tillgångar|Million|
+|Non-current assets|Summa anläggningstillgångar|Million|
+|Cash and equivalents|Kassa Bank|Million|
+|Current assets|Summa omsättnings tillgangar|Million|
+|Total Assets|Summa Tillgångar|Million|
+|Total Equity|Summa eget kapital|Million|
+|Non-current liabilities|Långfristiga skulder|Million|
+|Current liabilities|Kortfristiga skulder|Million|
+|Total Equity|Summa skulder och eget kapital|Million|
+|Net Debt|Netto skuld|Million|
+|Cash flow from operating activities|Kassaflöde löpande verksamhet|Million|
+|Cash flow from investing activities|Kassaflöde investerings verksamhet|Million|
+|Cash flow from financing activities|Kassaflöde finansierings verksamhet|Million|
+|Cash flow for the year|Årets kassaflöde|Million|
+|Free Cash Flow|Fritt kassaflöde|Million|
+|Stock Price Average|Aktiekurs högsta|Share|
+|Stock Price High|Aktiekurs lägsta|Share|
+|Stock Price Low|Aktiekurs snitt|Share|
+|Currency|Valuta|
+|Report Start Date|Rapport start datum|Date|
+|Report End Date|Rapport slut datum|Date|
