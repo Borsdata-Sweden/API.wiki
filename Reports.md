@@ -1,6 +1,6 @@
 # Overview Reports  
-From API you have aceess to 3 different reports.
-You find more details in swagger docs.
+From API you have aceess to 3 different reports.  
+You find more code details in swagger docs.
 > Link to swagger
 
 | Report| Api Model| Desc|
