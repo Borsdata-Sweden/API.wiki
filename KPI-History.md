@@ -2,6 +2,9 @@
 Kpi History give you a list of historical value for one Instrument and KPI.  
 One KPI can be calcultated with different indata.
 
+Unfortunately we dont have historical values for all Kpis we show in screener.    
+Only a subset of all Kpis has historical values.  
+
 ## KpiId
 Our internal id for one Kpi. 
 
