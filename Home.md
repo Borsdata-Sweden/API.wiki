@@ -3,7 +3,27 @@
 As always this wiki will be work in progress. 
 When we find problems we will try to explain them here. 
 
-Please read the Start Page to get up and running and leave comments and issues in the issue tracker.
+
+## Code samples
+We use swagger to generate some sample code project to get you started.
+You find them in our other repositories.
+
+## Rate Limits
+The API is rate limited to 2 calls pr.second. 
+You will recieve a 403 when exceding the rate limit. 
+In the header you will find the time (ms) you need to wait before you can call again.
+
+## Best practice
+Börsdata update Stockprices and KPIs once a day.
+The API only support end-day stockprice that Börsdata recieves when the market is closed. 
+The stockdata and KPIs is normaly fully updated after 20:00 UTC time.
+-	Only get the data for the companies you need. (Reduce our server load)
+-	Call API after 20:00 UTC to get today latest data. (Or you will get yesterday data)
+-	Respect the Ratelimit. If you get 403, then wait before calling again.
+
+## Issues Tracking
+We use GitHub's Issues tracker for our project. Feel free to create bug reports and features requests. Make sure to read the documentation before asking questions - this will avoid repeated questions, leaving us more time for developing the library.
+
 
 Best regards,
 Börsdata Team
