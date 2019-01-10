@@ -6,12 +6,12 @@ One KPI can be calcultated with different indata.
 Our internal id for one Kpi. 
 
 ## Reporttype
-We can calc the KPI with our three report values.
-Year, R12 or Quarter.
-Each report give different values.
+We can calc the KPI with our three report values.  
+Year, R12 or Quarter.  
+Each report give different values.  
 
 ## Pricetype
-Historical stockprice is calculated as Low, Mean, High.
+Historical stockprice is calculated as Low, Mean, High.  
 Low is the lowest value of a timeperiod.  
 Mean is the mean value of a timeperiod.  
 High is the highest value of a timeperiod.  
@@ -30,7 +30,7 @@ P/E has KpiId=2
 
 
 ## Kpi Table
-|	Name	|	KpiId	|	Reportvalue	|	Pricevalue	|	Description	|
+|	Name	|	KpiId	|	Reporttype	|	Pricetype	|	Description	|
 |	:----	|	:----	|	:----	|	:----	|	:----	|
 |	P/E	|	2	|	year	|	mean	|	Year Mean	|
 |	P/E	|	2	|	year	|	low	|	Year Low	|
