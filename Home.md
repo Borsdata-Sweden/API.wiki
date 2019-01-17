@@ -31,6 +31,10 @@ In the header you will find the time (ms) you need to wait before you can call a
 All time is given in ISO-8601 UTC
 > Sample: 2012-04-23T18:25:43.511Z
 
+## API KEY
+
+If you lose the Pro Membership on Börsdata you will be given a new API Key when you restart the membership.  
+Please check your accounts MyPage to see the new API Key.   
 
 ## Best practice
 Börsdata update Stockprices and KPIs once a day.
