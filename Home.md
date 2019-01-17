@@ -3,6 +3,13 @@
 As always this wiki will be work in progress.  
 When we find problems we will try to explain them here. 
 
+## API KEY
+If you dont have an API KEY you need to Apply for it on [Börsdata MyPage.](https://borsdata.se/en/mypage/direct)  
+Only Pro Members in Nordic Country can Apply for API Key.  
+ 
+If you have an API Key and lose the Pro Membership you will be given a new API Key when you restart the Pro membership. Then Please check your accounts MyPage to see the new API Key.   
+
+
 ## Data included in the API
 
 **The following data is included in the API**
@@ -18,11 +25,11 @@ When we find problems we will try to explain them here.
 - Intraday is not included in the API.
 
 ## Code samples
-We use swagger to generate some sample code project to get you started.
-You find them in our other repositories.
+We created one C# client for you to get a quick start.  
+If you like code in other program languges you can [use swagger to generate the client code](https://github.com/Borsdata-Sweden/API/wiki/How-to-create-client-code-with-Swagger).
 
 ## Rate Limits
-The API is rate limited to 2 calls pr.second. 
+The API is rate limited to 2 calls pr.second.   
 You will recieve a 403 when exceding the rate limit. 
 In the header you will find the time (ms) you need to wait before you can call again.
 
@@ -31,11 +38,7 @@ In the header you will find the time (ms) you need to wait before you can call a
 All time is given in ISO-8601 UTC
 > Sample: 2012-04-23T18:25:43.511Z
 
-## API KEY
-If you dont have an API KEY you need to Apply for it on [Börsdata MyPage.](https://borsdata.se/en/mypage/direct)  
-Only Pro Members in Nordic Country can Apply for API Key.  
 
-If you have an API Key and lose the Pro Membership you will be given a new API Key when you restart the Pro membership. Then Please check your accounts MyPage to see the new API Key.   
 
 ## Best practice
 Börsdata update Stockprices and KPIs once a day.
