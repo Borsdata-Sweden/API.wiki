@@ -32,6 +32,8 @@ All time is given in ISO-8601 UTC
 > Sample: 2012-04-23T18:25:43.511Z
 
 ## API KEY
+If you dont have an API KEY you need to Apply for it on [Börsdata MyPage.](https://borsdata.se/en/mypage/direct)  
+Only Pro Members in Nordic Country can Apply for API Key.  
 
 If you lose the Pro Membership on Börsdata you will be given a new API Key when you restart the membership.  
 Please check your accounts MyPage to see the new API Key.   
