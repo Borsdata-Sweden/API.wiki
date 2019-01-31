@@ -25,7 +25,7 @@ If you have an API Key and lose the Pro Membership you will be given a new API K
 - Intraday is not included in the API.
 
 ## Code samples
-We created one C# client for you to get a quick start.  
+We created a [C# client](https://github.com/Borsdata-Sweden/API-CSharp-Client) for you to get a quick start.  
 If you like code in other program languges you can [use swagger to generate the client code](https://github.com/Borsdata-Sweden/API/wiki/How-to-create-client-code-with-Swagger).
 
 ## Rate Limits
