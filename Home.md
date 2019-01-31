@@ -30,8 +30,7 @@ If you like code in other program languges you can [use swagger to generate the 
 
 ## Rate Limits
 The API is rate limited to 2 calls pr.second.   
-You will recieve a 403 when exceding the rate limit. 
-In the header you will find the time (ms) you need to wait before you can call again.
+You will recieve a 429 when exceding the rate limit. 
 
 
 ## DateTime
