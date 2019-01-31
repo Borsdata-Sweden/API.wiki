@@ -8,6 +8,12 @@ Only Pro Members in Nordic Country can Apply for API Key.
  
 If you have an API Key and lose the Pro Membership you will be given a new API Key when you restart the Pro membership. Then Please check your accounts MyPage to see the new API Key.   
 
+## Domain URL
+We only show [URL] in wiki to avoid full links to API.  
+The API [URL] is https://apiservice.borsdata.se/
+
+
+
 
 ## Data included in the API
 
