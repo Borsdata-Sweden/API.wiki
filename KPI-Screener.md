@@ -32,2492 +32,2489 @@ The Url will show you the uniqe Api call for the selected KPI.
 
 # Kpi Screener List
 
-|	KpiId	|	Calc	|	Time	|	Description	|
-|       ---     |     ----          |     ----          |        ----               |
-|	1	|	high	|	15year	|	[Dividend Yield]  high  15year	|
-|	1	|	high	|	5year	|	[Dividend Yield]  high  5year	|
-|	1	|	high	|	7year	|	[Dividend Yield]  high  7year	|
-|	1	|	high	|	10year	|	[Dividend Yield]  high  10year	|
-|	1	|	high	|	3year	|	[Dividend Yield]  high  3year	|
-|	1	|	high	|	1year	|	[Dividend Yield]  high  1year	|
-|	1	|	latest	|	last	|	[Dividend Yield]  latest	|
-|	1	|	low	|	15year	|	[Dividend Yield]  low  15year	|
-|	1	|	low	|	5year	|	[Dividend Yield]  low  5year	|
-|	1	|	low	|	7year	|	[Dividend Yield]  low  7year	|
-|	1	|	low	|	10year	|	[Dividend Yield]  low  10year	|
-|	1	|	low	|	3year	|	[Dividend Yield]  low  3year	|
-|	1	|	low	|	1year	|	[Dividend Yield]  low  1year	|
-|	1	|	mean	|	15year	|	[Dividend Yield]  mean  15year	|
-|	1	|	mean	|	5year	|	[Dividend Yield]  mean  5year	|
-|	1	|	mean	|	7year	|	[Dividend Yield]  mean  7year	|
-|	1	|	mean	|	10year	|	[Dividend Yield]  mean  10year	|
-|	1	|	mean	|	3year	|	[Dividend Yield]  mean  3year	|
-|	1	|	mean	|	1year	|	[Dividend Yield]  mean  1year	|
-|	1	|	sum	|	15year	|	[Dividend Yield]  sum  15year	|
-|	1	|	sum	|	5year	|	[Dividend Yield]  sum  5year	|
-|	1	|	sum	|	7year	|	[Dividend Yield]  sum  7year	|
-|	1	|	sum	|	10year	|	[Dividend Yield]  sum  10year	|
-|	1	|	sum	|	3year	|	[Dividend Yield]  sum  3year	|
-|	1	|	sum	|	1year	|	[Dividend Yield]  sum  1year	|
-|	1	|	cagr	|	15year	|	[Dividend Yield]  cagr  15year	|
-|	1	|	cagr	|	5year	|	[Dividend Yield]  cagr  5year	|
-|	1	|	cagr	|	7year	|	[Dividend Yield]  cagr  7year	|
-|	1	|	cagr	|	10year	|	[Dividend Yield]  cagr  10year	|
-|	1	|	cagr	|	3year	|	[Dividend Yield]  cagr  3year	|
-|	1	|	cagr	|	1year	|	[Dividend Yield]  cagr  1year	|
-|	10	|	high	|	15year	|	[EV/EBIT]  high  15year	|
-|	10	|	high	|	5year	|	[EV/EBIT]  high  5year	|
-|	10	|	high	|	7year	|	[EV/EBIT]  high  7year	|
-|	10	|	high	|	10year	|	[EV/EBIT]  high  10year	|
-|	10	|	high	|	3year	|	[EV/EBIT]  high  3year	|
-|	10	|	high	|	1year	|	[EV/EBIT]  high  1year	|
-|	10	|	latest	|	last	|	[EV/EBIT]  latest	|
-|	10	|	low	|	15year	|	[EV/EBIT]  low  15year	|
-|	10	|	low	|	5year	|	[EV/EBIT]  low  5year	|
-|	10	|	low	|	7year	|	[EV/EBIT]  low  7year	|
-|	10	|	low	|	10year	|	[EV/EBIT]  low  10year	|
-|	10	|	low	|	3year	|	[EV/EBIT]  low  3year	|
-|	10	|	low	|	1year	|	[EV/EBIT]  low  1year	|
-|	10	|	mean	|	15year	|	[EV/EBIT]  mean  15year	|
-|	10	|	mean	|	5year	|	[EV/EBIT]  mean  5year	|
-|	10	|	mean	|	7year	|	[EV/EBIT]  mean  7year	|
-|	10	|	mean	|	10year	|	[EV/EBIT]  mean  10year	|
-|	10	|	mean	|	3year	|	[EV/EBIT]  mean  3year	|
-|	10	|	mean	|	1year	|	[EV/EBIT]  mean  1year	|
-|	10	|	cagr	|	15year	|	[EV/EBIT]  cagr  15year	|
-|	10	|	cagr	|	5year	|	[EV/EBIT]  cagr  5year	|
-|	10	|	cagr	|	7year	|	[EV/EBIT]  cagr  7year	|
-|	10	|	cagr	|	10year	|	[EV/EBIT]  cagr  10year	|
-|	10	|	cagr	|	3year	|	[EV/EBIT]  cagr  3year	|
-|	10	|	cagr	|	1year	|	[EV/EBIT]  cagr  1year	|
-|	100	|	high	|	15year	|	[Assets growth]  high  15year	|
-|	100	|	high	|	5year	|	[Assets growth]  high  5year	|
-|	100	|	high	|	7year	|	[Assets growth]  high  7year	|
-|	100	|	high	|	10year	|	[Assets growth]  high  10year	|
-|	100	|	high	|	3year	|	[Assets growth]  high  3year	|
-|	100	|	high	|	1year	|	[Assets growth]  high  1year	|
-|	100	|	low	|	15year	|	[Assets growth]  low  15year	|
-|	100	|	low	|	5year	|	[Assets growth]  low  5year	|
-|	100	|	low	|	7year	|	[Assets growth]  low  7year	|
-|	100	|	low	|	10year	|	[Assets growth]  low  10year	|
-|	100	|	low	|	3year	|	[Assets growth]  low  3year	|
-|	100	|	low	|	1year	|	[Assets growth]  low  1year	|
-|	100	|	latest	|	last	|	[Assets growth]  latest	|
-|	100	|	mean	|	15year	|	[Assets growth]  mean  15year	|
-|	100	|	mean	|	5year	|	[Assets growth]  mean  5year	|
-|	100	|	mean	|	7year	|	[Assets growth]  mean  7year	|
-|	100	|	mean	|	10year	|	[Assets growth]  mean  10year	|
-|	100	|	mean	|	3year	|	[Assets growth]  mean  3year	|
-|	100	|	mean	|	1year	|	[Assets growth]  mean  1year	|
-|	100	|	cagr	|	15year	|	[Assets growth]  cagr  15year	|
-|	100	|	cagr	|	5year	|	[Assets growth]  cagr  5year	|
-|	100	|	cagr	|	7year	|	[Assets growth]  cagr  7year	|
-|	100	|	cagr	|	10year	|	[Assets growth]  cagr  10year	|
-|	100	|	cagr	|	3year	|	[Assets growth]  cagr  3year	|
-|	100	|	cagr	|	1year	|	[Assets growth]  cagr  1year	|
-|	11	|	high	|	15year	|	[EV/EBITDA]  high  15year	|
-|	11	|	high	|	5year	|	[EV/EBITDA]  high  5year	|
-|	11	|	high	|	7year	|	[EV/EBITDA]  high  7year	|
-|	11	|	high	|	10year	|	[EV/EBITDA]  high  10year	|
-|	11	|	high	|	3year	|	[EV/EBITDA]  high  3year	|
-|	11	|	high	|	1year	|	[EV/EBITDA]  high  1year	|
-|	11	|	latest	|	last	|	[EV/EBITDA]  latest	|
-|	11	|	low	|	15year	|	[EV/EBITDA]  low  15year	|
-|	11	|	low	|	5year	|	[EV/EBITDA]  low  5year	|
-|	11	|	low	|	7year	|	[EV/EBITDA]  low  7year	|
-|	11	|	low	|	10year	|	[EV/EBITDA]  low  10year	|
-|	11	|	low	|	3year	|	[EV/EBITDA]  low  3year	|
-|	11	|	low	|	1year	|	[EV/EBITDA]  low  1year	|
-|	11	|	mean	|	15year	|	[EV/EBITDA]  mean  15year	|
-|	11	|	mean	|	5year	|	[EV/EBITDA]  mean  5year	|
-|	11	|	mean	|	7year	|	[EV/EBITDA]  mean  7year	|
-|	11	|	mean	|	10year	|	[EV/EBITDA]  mean  10year	|
-|	11	|	mean	|	3year	|	[EV/EBITDA]  mean  3year	|
-|	11	|	mean	|	1year	|	[EV/EBITDA]  mean  1year	|
-|	11	|	cagr	|	15year	|	[EV/EBITDA]  cagr  15year	|
-|	11	|	cagr	|	5year	|	[EV/EBITDA]  cagr  5year	|
-|	11	|	cagr	|	7year	|	[EV/EBITDA]  cagr  7year	|
-|	11	|	cagr	|	10year	|	[EV/EBITDA]  cagr  10year	|
-|	11	|	cagr	|	3year	|	[EV/EBITDA]  cagr  3year	|
-|	11	|	cagr	|	1year	|	[EV/EBITDA]  cagr  1year	|
-|	12	|	high	|	15year	|	[EV/E]  high  15year	|
-|	12	|	high	|	5year	|	[EV/E]  high  5year	|
-|	12	|	high	|	7year	|	[EV/E]  high  7year	|
-|	12	|	high	|	10year	|	[EV/E]  high  10year	|
-|	12	|	high	|	3year	|	[EV/E]  high  3year	|
-|	12	|	high	|	1year	|	[EV/E]  high  1year	|
-|	12	|	latest	|	last	|	[EV/E]  latest	|
-|	12	|	low	|	15year	|	[EV/E]  low  15year	|
-|	12	|	low	|	5year	|	[EV/E]  low  5year	|
-|	12	|	low	|	7year	|	[EV/E]  low  7year	|
-|	12	|	low	|	10year	|	[EV/E]  low  10year	|
-|	12	|	low	|	3year	|	[EV/E]  low  3year	|
-|	12	|	low	|	1year	|	[EV/E]  low  1year	|
-|	12	|	mean	|	15year	|	[EV/E]  mean  15year	|
-|	12	|	mean	|	5year	|	[EV/E]  mean  5year	|
-|	12	|	mean	|	7year	|	[EV/E]  mean  7year	|
-|	12	|	mean	|	10year	|	[EV/E]  mean  10year	|
-|	12	|	mean	|	3year	|	[EV/E]  mean  3year	|
-|	12	|	mean	|	1year	|	[EV/E]  mean  1year	|
-|	12	|	cagr	|	15year	|	[EV/E]  cagr  15year	|
-|	12	|	cagr	|	5year	|	[EV/E]  cagr  5year	|
-|	12	|	cagr	|	7year	|	[EV/E]  cagr  7year	|
-|	12	|	cagr	|	10year	|	[EV/E]  cagr  10year	|
-|	12	|	cagr	|	3year	|	[EV/E]  cagr  3year	|
-|	12	|	cagr	|	1year	|	[EV/E]  cagr  1year	|
-|	125	|	high	|	15year	|	[Profit  before tax]  high  15year	|
-|	125	|	high	|	5year	|	[Profit  before tax]  high  5year	|
-|	125	|	high	|	7year	|	[Profit  before tax]  high  7year	|
-|	125	|	high	|	10year	|	[Profit  before tax]  high  10year	|
-|	125	|	high	|	3year	|	[Profit  before tax]  high  3year	|
-|	125	|	high	|	1year	|	[Profit  before tax]  high  1year	|
-|	125	|	low	|	15year	|	[Profit  before tax]  low  15year	|
-|	125	|	low	|	5year	|	[Profit  before tax]  low  5year	|
-|	125	|	low	|	7year	|	[Profit  before tax]  low  7year	|
-|	125	|	low	|	10year	|	[Profit  before tax]  low  10year	|
-|	125	|	low	|	3year	|	[Profit  before tax]  low  3year	|
-|	125	|	low	|	1year	|	[Profit  before tax]  low  1year	|
-|	125	|	latest	|	last	|	[Profit  before tax] latest	|
-|	125	|	mean	|	15year	|	[Profit  before tax]  mean  15year	|
-|	125	|	mean	|	5year	|	[Profit  before tax]  mean  5year	|
-|	125	|	mean	|	7year	|	[Profit  before tax]  mean  7year	|
-|	125	|	mean	|	10year	|	[Profit  before tax]  mean  10year	|
-|	125	|	mean	|	3year	|	[Profit  before tax]  mean  3year	|
-|	125	|	mean	|	1year	|	[Profit  before tax]  mean  1year	|
-|	125	|	sum	|	15year	|	[Profit  before tax]  sum  15year	|
-|	125	|	sum	|	5year	|	[Profit  before tax]  sum  5year	|
-|	125	|	sum	|	7year	|	[Profit  before tax]  sum  7year	|
-|	125	|	sum	|	10year	|	[Profit  before tax]  sum  10year	|
-|	125	|	sum	|	3year	|	[Profit  before tax]  sum  3year	|
-|	125	|	sum	|	1year	|	[Profit  before tax]  sum  1year	|
-|	125	|	cagr	|	15year	|	[Profit  before tax]  cagr  15year	|
-|	125	|	cagr	|	5year	|	[Profit  before tax]  cagr  5year	|
-|	125	|	cagr	|	7year	|	[Profit  before tax]  cagr  7year	|
-|	125	|	cagr	|	10year	|	[Profit  before tax]  cagr  10year	|
-|	125	|	cagr	|	3year	|	[Profit  before tax]  cagr  3year	|
-|	125	|	cagr	|	1year	|	[Profit  before tax]  cagr  1year	|
-|	125	|	psh	|	last	|	[Profit  before tax]  psh	|
-|	126	|	high	|	15year	|	[Intangible assets]  high  15year	|
-|	126	|	high	|	5year	|	[Intangible assets]  high  5year	|
-|	126	|	high	|	7year	|	[Intangible assets]  high  7year	|
-|	126	|	high	|	10year	|	[Intangible assets]  high  10year	|
-|	126	|	high	|	3year	|	[Intangible assets]  high  3year	|
-|	126	|	high	|	1year	|	[Intangible assets]  high  1year	|
-|	126	|	low	|	15year	|	[Intangible assets]  low  15year	|
-|	126	|	low	|	5year	|	[Intangible assets]  low  5year	|
-|	126	|	low	|	7year	|	[Intangible assets]  low  7year	|
-|	126	|	low	|	10year	|	[Intangible assets]  low  10year	|
-|	126	|	low	|	3year	|	[Intangible assets]  low  3year	|
-|	126	|	low	|	1year	|	[Intangible assets]  low  1year	|
-|	126	|	latest	|	last	|	[Intangible assets] latest	|
-|	126	|	mean	|	15year	|	[Intangible assets]  mean  15year	|
-|	126	|	mean	|	5year	|	[Intangible assets]  mean  5year	|
-|	126	|	mean	|	7year	|	[Intangible assets]  mean  7year	|
-|	126	|	mean	|	10year	|	[Intangible assets]  mean  10year	|
-|	126	|	mean	|	3year	|	[Intangible assets]  mean  3year	|
-|	126	|	mean	|	1year	|	[Intangible assets]  mean  1year	|
-|	126	|	sum	|	15year	|	[Intangible assets]  sum  15year	|
-|	126	|	sum	|	5year	|	[Intangible assets]  sum  5year	|
-|	126	|	sum	|	7year	|	[Intangible assets]  sum  7year	|
-|	126	|	sum	|	10year	|	[Intangible assets]  sum  10year	|
-|	126	|	sum	|	3year	|	[Intangible assets]  sum  3year	|
-|	126	|	sum	|	1year	|	[Intangible assets]  sum  1year	|
-|	126	|	cagr	|	15year	|	[Intangible assets]  cagr  15year	|
-|	126	|	cagr	|	5year	|	[Intangible assets]  cagr  5year	|
-|	126	|	cagr	|	7year	|	[Intangible assets]  cagr  7year	|
-|	126	|	cagr	|	10year	|	[Intangible assets]  cagr  10year	|
-|	126	|	cagr	|	3year	|	[Intangible assets]  cagr  3year	|
-|	126	|	cagr	|	1year	|	[Intangible assets]  cagr  1year	|
-|	126	|	psh	|	last	|	[Intangible assets]  psh	|
-|	127	|	high	|	15year	|	[Tangible assets]  high  15year	|
-|	127	|	high	|	5year	|	[Tangible assets]  high  5year	|
-|	127	|	high	|	7year	|	[Tangible assets]  high  7year	|
-|	127	|	high	|	10year	|	[Tangible assets]  high  10year	|
-|	127	|	high	|	3year	|	[Tangible assets]  high  3year	|
-|	127	|	high	|	1year	|	[Tangible assets]  high  1year	|
-|	127	|	low	|	15year	|	[Tangible assets]  low  15year	|
-|	127	|	low	|	5year	|	[Tangible assets]  low  5year	|
-|	127	|	low	|	7year	|	[Tangible assets]  low  7year	|
-|	127	|	low	|	10year	|	[Tangible assets]  low  10year	|
-|	127	|	low	|	3year	|	[Tangible assets]  low  3year	|
-|	127	|	low	|	1year	|	[Tangible assets]  low  1year	|
-|	127	|	latest	|	last	|	[Tangible assets]  latest	|
-|	127	|	mean	|	15year	|	[Tangible assets]  mean  15year	|
-|	127	|	mean	|	5year	|	[Tangible assets]  mean  5year	|
-|	127	|	mean	|	7year	|	[Tangible assets]  mean  7year	|
-|	127	|	mean	|	10year	|	[Tangible assets]  mean  10year	|
-|	127	|	mean	|	3year	|	[Tangible assets]  mean  3year	|
-|	127	|	mean	|	1year	|	[Tangible assets]  mean  1year	|
-|	127	|	sum	|	15year	|	[Tangible assets]  sum  15year	|
-|	127	|	sum	|	5year	|	[Tangible assets]  sum  5year	|
-|	127	|	sum	|	7year	|	[Tangible assets]  sum  7year	|
-|	127	|	sum	|	10year	|	[Tangible assets]  sum  10year	|
-|	127	|	sum	|	3year	|	[Tangible assets]  sum  3year	|
-|	127	|	sum	|	1year	|	[Tangible assets]  sum  1year	|
-|	127	|	cagr	|	15year	|	[Tangible assets]  cagr  15year	|
-|	127	|	cagr	|	5year	|	[Tangible assets]  cagr  5year	|
-|	127	|	cagr	|	7year	|	[Tangible assets]  cagr  7year	|
-|	127	|	cagr	|	10year	|	[Tangible assets]  cagr  10year	|
-|	127	|	cagr	|	3year	|	[Tangible assets]  cagr  3year	|
-|	127	|	cagr	|	1year	|	[Tangible assets]  cagr  1year	|
-|	127	|	psh	|	last	|	[Tangible assets]  psh	|
-|	129	|	high	|	15year	|	[Non-current assets]  high  15year	|
-|	129	|	high	|	5year	|	[Non-current assets]  high  5year	|
-|	129	|	high	|	7year	|	[Non-current assets]  high  7year	|
-|	129	|	high	|	10year	|	[Non-current assets]  high  10year	|
-|	129	|	high	|	3year	|	[Non-current assets]  high  3year	|
-|	129	|	high	|	1year	|	[Non-current assets]  high  1year	|
-|	129	|	low	|	15year	|	[Non-current assets]  low  15year	|
-|	129	|	low	|	5year	|	[Non-current assets]  low  5year	|
-|	129	|	low	|	7year	|	[Non-current assets]  low  7year	|
-|	129	|	low	|	10year	|	[Non-current assets]  low  10year	|
-|	129	|	low	|	3year	|	[Non-current assets]  low  3year	|
-|	129	|	low	|	1year	|	[Non-current assets]  low  1year	|
-|	129	|	latest	|	last	|	[Non-current assets]  latest	|
-|	129	|	mean	|	15year	|	[Non-current assets]  mean  15year	|
-|	129	|	mean	|	5year	|	[Non-current assets]  mean  5year	|
-|	129	|	mean	|	7year	|	[Non-current assets]  mean  7year	|
-|	129	|	mean	|	10year	|	[Non-current assets]  mean  10year	|
-|	129	|	mean	|	3year	|	[Non-current assets]  mean  3year	|
-|	129	|	mean	|	1year	|	[Non-current assets]  mean  1year	|
-|	129	|	sum	|	15year	|	[Non-current assets]  sum  15year	|
-|	129	|	sum	|	5year	|	[Non-current assets]  sum  5year	|
-|	129	|	sum	|	7year	|	[Non-current assets]  sum  7year	|
-|	129	|	sum	|	10year	|	[Non-current assets]  sum  10year	|
-|	129	|	sum	|	3year	|	[Non-current assets]  sum  3year	|
-|	129	|	sum	|	1year	|	[Non-current assets]  sum  1year	|
-|	129	|	cagr	|	15year	|	[Non-current assets]  cagr  15year	|
-|	129	|	cagr	|	5year	|	[Non-current assets]  cagr  5year	|
-|	129	|	cagr	|	7year	|	[Non-current assets]  cagr  7year	|
-|	129	|	cagr	|	10year	|	[Non-current assets]  cagr  10year	|
-|	129	|	cagr	|	3year	|	[Non-current assets]  cagr  3year	|
-|	129	|	cagr	|	1year	|	[Non-current assets]  cagr  1year	|
-|	129	|	psh	|	last	|	[Non-current assets]  psh	|
-|	13	|	high	|	15year	|	[EV/FCF]  high  15year	|
-|	13	|	high	|	5year	|	[EV/FCF]  high  5year	|
-|	13	|	high	|	7year	|	[EV/FCF]  high  7year	|
-|	13	|	high	|	10year	|	[EV/FCF]  high  10year	|
-|	13	|	high	|	3year	|	[EV/FCF]  high  3year	|
-|	13	|	high	|	1year	|	[EV/FCF]  high  1year	|
-|	13	|	latest	|	last	|	[EV/FCF]  latest	|
-|	13	|	low	|	15year	|	[EV/FCF]  low  15year	|
-|	13	|	low	|	5year	|	[EV/FCF]  low  5year	|
-|	13	|	low	|	7year	|	[EV/FCF]  low  7year	|
-|	13	|	low	|	10year	|	[EV/FCF]  low  10year	|
-|	13	|	low	|	3year	|	[EV/FCF]  low  3year	|
-|	13	|	low	|	1year	|	[EV/FCF]  low  1year	|
-|	13	|	mean	|	15year	|	[EV/FCF]  mean  15year	|
-|	13	|	mean	|	5year	|	[EV/FCF]  mean  5year	|
-|	13	|	mean	|	7year	|	[EV/FCF]  mean  7year	|
-|	13	|	mean	|	10year	|	[EV/FCF]  mean  10year	|
-|	13	|	mean	|	3year	|	[EV/FCF]  mean  3year	|
-|	13	|	mean	|	1year	|	[EV/FCF]  mean  1year	|
-|	13	|	cagr	|	15year	|	[EV/FCF]  cagr  15year	|
-|	13	|	cagr	|	5year	|	[EV/FCF]  cagr  5year	|
-|	13	|	cagr	|	7year	|	[EV/FCF]  cagr  7year	|
-|	13	|	cagr	|	10year	|	[EV/FCF]  cagr  10year	|
-|	13	|	cagr	|	3year	|	[EV/FCF]  cagr  3year	|
-|	13	|	cagr	|	1year	|	[EV/FCF]  cagr  1year	|
-|	130	|	high	|	15year	|	[Cash]  high  15year	|
-|	130	|	high	|	5year	|	[Cash]  high  5year	|
-|	130	|	high	|	7year	|	[Cash]  high  7year	|
-|	130	|	high	|	10year	|	[Cash]  high  10year	|
-|	130	|	high	|	3year	|	[Cash]  high  3year	|
-|	130	|	high	|	1year	|	[Cash]  high  1year	|
-|	130	|	low	|	15year	|	[Cash]  low  15year	|
-|	130	|	low	|	5year	|	[Cash]  low  5year	|
-|	130	|	low	|	7year	|	[Cash]  low  7year	|
-|	130	|	low	|	10year	|	[Cash]  low  10year	|
-|	130	|	low	|	3year	|	[Cash]  low  3year	|
-|	130	|	low	|	1year	|	[Cash]  low  1year	|
-|	130	|	latest	|	last	|	[Cash]  latest	|
-|	130	|	mean	|	15year	|	[Cash]  mean  15year	|
-|	130	|	mean	|	5year	|	[Cash]  mean  5year	|
-|	130	|	mean	|	7year	|	[Cash]  mean  7year	|
-|	130	|	mean	|	10year	|	[Cash]  mean  10year	|
-|	130	|	mean	|	3year	|	[Cash]  mean  3year	|
-|	130	|	mean	|	1year	|	[Cash]  mean  1year	|
-|	130	|	sum	|	15year	|	[Cash]  sum  15year	|
-|	130	|	sum	|	5year	|	[Cash]  sum  5year	|
-|	130	|	sum	|	7year	|	[Cash]  sum  7year	|
-|	130	|	sum	|	10year	|	[Cash]  sum  10year	|
-|	130	|	sum	|	3year	|	[Cash]  sum  3year	|
-|	130	|	sum	|	1year	|	[Cash]  sum  1year	|
-|	130	|	cagr	|	15year	|	[Cash]  cagr  15year	|
-|	130	|	cagr	|	5year	|	[Cash]  cagr  5year	|
-|	130	|	cagr	|	7year	|	[Cash]  cagr  7year	|
-|	130	|	cagr	|	10year	|	[Cash]  cagr  10year	|
-|	130	|	cagr	|	3year	|	[Cash]  cagr  3year	|
-|	130	|	cagr	|	1year	|	[Cash]  cagr  1year	|
-|	130	|	psh	|	last	|	[Cash]  psh	|
-|	131	|	high	|	15year	|	[Current assets]  high  15year	|
-|	131	|	high	|	5year	|	[Current assets]  high  5year	|
-|	131	|	high	|	7year	|	[Current assets]  high  7year	|
-|	131	|	high	|	10year	|	[Current assets]  high  10year	|
-|	131	|	high	|	3year	|	[Current assets]  high  3year	|
-|	131	|	high	|	1year	|	[Current assets]  high  1year	|
-|	131	|	low	|	15year	|	[Current assets]  low  15year	|
-|	131	|	low	|	5year	|	[Current assets]  low  5year	|
-|	131	|	low	|	7year	|	[Current assets]  low  7year	|
-|	131	|	low	|	10year	|	[Current assets]  low  10year	|
-|	131	|	low	|	3year	|	[Current assets]  low  3year	|
-|	131	|	low	|	1year	|	[Current assets]  low  1year	|
-|	131	|	latest	|	last	|	[Current assets]  latest	|
-|	131	|	mean	|	15year	|	[Current assets]  mean  15year	|
-|	131	|	mean	|	5year	|	[Current assets]  mean  5year	|
-|	131	|	mean	|	7year	|	[Current assets]  mean  7year	|
-|	131	|	mean	|	10year	|	[Current assets]  mean  10year	|
-|	131	|	mean	|	3year	|	[Current assets]  mean  3year	|
-|	131	|	mean	|	1year	|	[Current assets]  mean  1year	|
-|	131	|	sum	|	15year	|	[Current assets]  sum  15year	|
-|	131	|	sum	|	5year	|	[Current assets]  sum  5year	|
-|	131	|	sum	|	7year	|	[Current assets]  sum  7year	|
-|	131	|	sum	|	10year	|	[Current assets]  sum  10year	|
-|	131	|	sum	|	3year	|	[Current assets]  sum  3year	|
-|	131	|	sum	|	1year	|	[Current assets]  sum  1year	|
-|	131	|	cagr	|	15year	|	[Current assets]  cagr  15year	|
-|	131	|	cagr	|	5year	|	[Current assets]  cagr  5year	|
-|	131	|	cagr	|	7year	|	[Current assets]  cagr  7year	|
-|	131	|	cagr	|	10year	|	[Current assets]  cagr  10year	|
-|	131	|	cagr	|	3year	|	[Current assets]  cagr  3year	|
-|	131	|	cagr	|	1year	|	[Current assets]  cagr  1year	|
-|	131	|	psh	|	last	|	[Current assets]  psh	|
-|	132	|	high	|	15year	|	[Non-current liabilities]  high  15year	|
-|	132	|	high	|	5year	|	[Non-current liabilities]  high  5year	|
-|	132	|	high	|	7year	|	[Non-current liabilities]  high  7year	|
-|	132	|	high	|	10year	|	[Non-current liabilities]  high  10year	|
-|	132	|	high	|	3year	|	[Non-current liabilities]  high  3year	|
-|	132	|	high	|	1year	|	[Non-current liabilities]  high  1year	|
-|	132	|	low	|	15year	|	[Non-current liabilities]  low  15year	|
-|	132	|	low	|	5year	|	[Non-current liabilities]  low  5year	|
-|	132	|	low	|	7year	|	[Non-current liabilities]  low  7year	|
-|	132	|	low	|	10year	|	[Non-current liabilities]  low  10year	|
-|	132	|	low	|	3year	|	[Non-current liabilities]  low  3year	|
-|	132	|	low	|	1year	|	[Non-current liabilities]  low  1year	|
-|	132	|	latest	|	last	|	[Non-current liabilities]  latest	|
-|	132	|	mean	|	15year	|	[Non-current liabilities]  mean  15year	|
-|	132	|	mean	|	5year	|	[Non-current liabilities]  mean  5year	|
-|	132	|	mean	|	7year	|	[Non-current liabilities]  mean  7year	|
-|	132	|	mean	|	10year	|	[Non-current liabilities]  mean  10year	|
-|	132	|	mean	|	3year	|	[Non-current liabilities]  mean  3year	|
-|	132	|	mean	|	1year	|	[Non-current liabilities]  mean  1year	|
-|	132	|	sum	|	15year	|	[Non-current liabilities]  sum  15year	|
-|	132	|	sum	|	5year	|	[Non-current liabilities]  sum  5year	|
-|	132	|	sum	|	7year	|	[Non-current liabilities]  sum  7year	|
-|	132	|	sum	|	10year	|	[Non-current liabilities]  sum  10year	|
-|	132	|	sum	|	3year	|	[Non-current liabilities]  sum  3year	|
-|	132	|	sum	|	1year	|	[Non-current liabilities]  sum  1year	|
-|	132	|	cagr	|	15year	|	[Non-current liabilities]  cagr  15year	|
-|	132	|	cagr	|	5year	|	[Non-current liabilities]  cagr  5year	|
-|	132	|	cagr	|	7year	|	[Non-current liabilities]  cagr  7year	|
-|	132	|	cagr	|	10year	|	[Non-current liabilities]  cagr  10year	|
-|	132	|	cagr	|	3year	|	[Non-current liabilities]  cagr  3year	|
-|	132	|	cagr	|	1year	|	[Non-current liabilities]  cagr  1year	|
-|	132	|	psh	|	last	|	[Non-current liabilities]  psh	|
-|	133	|	high	|	15year	|	[Current liabilities]  high  15year	|
-|	133	|	high	|	5year	|	[Current liabilities]  high  5year	|
-|	133	|	high	|	7year	|	[Current liabilities]  high  7year	|
-|	133	|	high	|	10year	|	[Current liabilities]  high  10year	|
-|	133	|	high	|	3year	|	[Current liabilities]  high  3year	|
-|	133	|	high	|	1year	|	[Current liabilities]  high  1year	|
-|	133	|	low	|	15year	|	[Current liabilities]  low  15year	|
-|	133	|	low	|	5year	|	[Current liabilities]  low  5year	|
-|	133	|	low	|	7year	|	[Current liabilities]  low  7year	|
-|	133	|	low	|	10year	|	[Current liabilities]  low  10year	|
-|	133	|	low	|	3year	|	[Current liabilities]  low  3year	|
-|	133	|	low	|	1year	|	[Current liabilities]  low  1year	|
-|	133	|	latest	|	last	|	[Current liabilities]  latest	|
-|	133	|	mean	|	15year	|	[Current liabilities]  mean  15year	|
-|	133	|	mean	|	5year	|	[Current liabilities]  mean  5year	|
-|	133	|	mean	|	7year	|	[Current liabilities]  mean  7year	|
-|	133	|	mean	|	10year	|	[Current liabilities]  mean  10year	|
-|	133	|	mean	|	3year	|	[Current liabilities]  mean  3year	|
-|	133	|	mean	|	1year	|	[Current liabilities]  mean  1year	|
-|	133	|	sum	|	15year	|	[Current liabilities]  sum  15year	|
-|	133	|	sum	|	5year	|	[Current liabilities]  sum  5year	|
-|	133	|	sum	|	7year	|	[Current liabilities]  sum  7year	|
-|	133	|	sum	|	10year	|	[Current liabilities]  sum  10year	|
-|	133	|	sum	|	3year	|	[Current liabilities]  sum  3year	|
-|	133	|	sum	|	1year	|	[Current liabilities]  sum  1year	|
-|	133	|	cagr	|	15year	|	[Current liabilities]  cagr  15year	|
-|	133	|	cagr	|	5year	|	[Current liabilities]  cagr  5year	|
-|	133	|	cagr	|	7year	|	[Current liabilities]  cagr  7year	|
-|	133	|	cagr	|	10year	|	[Current liabilities]  cagr  10year	|
-|	133	|	cagr	|	3year	|	[Current liabilities]  cagr  3year	|
-|	133	|	cagr	|	1year	|	[Current liabilities]  cagr  1year	|
-|	133	|	psh	|	last	|	[Current liabilities]  psh	|
-|	134	|	high	|	15year	|	[Total Equity and Liabilities]  high  15year	|
-|	134	|	high	|	5year	|	[Total Equity and Liabilities]  high  5year	|
-|	134	|	high	|	7year	|	[Total Equity and Liabilities]  high  7year	|
-|	134	|	high	|	10year	|	[Total Equity and Liabilities]  high  10year	|
-|	134	|	high	|	3year	|	[Total Equity and Liabilities]  high  3year	|
-|	134	|	high	|	1year	|	[Total Equity and Liabilities]  high  1year	|
-|	134	|	low	|	15year	|	[Total Equity and Liabilities]  low  15year	|
-|	134	|	low	|	5year	|	[Total Equity and Liabilities]  low  5year	|
-|	134	|	low	|	7year	|	[Total Equity and Liabilities]  low  7year	|
-|	134	|	low	|	10year	|	[Total Equity and Liabilities]  low  10year	|
-|	134	|	low	|	3year	|	[Total Equity and Liabilities]  low  3year	|
-|	134	|	low	|	1year	|	[Total Equity and Liabilities]  low  1year	|
-|	134	|	latest	|	last	|	[Total Equity and Liabilities]  latest	|
-|	134	|	mean	|	15year	|	[Total Equity and Liabilities]  mean  15year	|
-|	134	|	mean	|	5year	|	[Total Equity and Liabilities]  mean  5year	|
-|	134	|	mean	|	7year	|	[Total Equity and Liabilities]  mean  7year	|
-|	134	|	mean	|	10year	|	[Total Equity and Liabilities]  mean  10year	|
-|	134	|	mean	|	3year	|	[Total Equity and Liabilities]  mean  3year	|
-|	134	|	mean	|	1year	|	[Total Equity and Liabilities]  mean  1year	|
-|	134	|	sum	|	15year	|	[Total Equity and Liabilities]  sum  15year	|
-|	134	|	sum	|	5year	|	[Total Equity and Liabilities]  sum  5year	|
-|	134	|	sum	|	7year	|	[Total Equity and Liabilities]  sum  7year	|
-|	134	|	sum	|	10year	|	[Total Equity and Liabilities]  sum  10year	|
-|	134	|	sum	|	3year	|	[Total Equity and Liabilities]  sum  3year	|
-|	134	|	sum	|	1year	|	[Total Equity and Liabilities]  sum  1year	|
-|	134	|	cagr	|	15year	|	[Total Equity and Liabilities]  cagr  15year	|
-|	134	|	cagr	|	5year	|	[Total Equity and Liabilities]  cagr  5year	|
-|	134	|	cagr	|	7year	|	[Total Equity and Liabilities]  cagr  7year	|
-|	134	|	cagr	|	10year	|	[Total Equity and Liabilities]  cagr  10year	|
-|	134	|	cagr	|	3year	|	[Total Equity and Liabilities]  cagr  3year	|
-|	134	|	cagr	|	1year	|	[Total Equity and Liabilities]  cagr  1year	|
-|	134	|	psh	|	last	|	[Total Equity and Liabilities]  psh	|
-|	135	|	high	|	15year	|	[Gross profit]  high  15year	|
-|	135	|	high	|	5year	|	[Gross profit]  high  5year	|
-|	135	|	high	|	7year	|	[Gross profit]  high  7year	|
-|	135	|	high	|	10year	|	[Gross profit]  high  10year	|
-|	135	|	high	|	3year	|	[Gross profit]  high  3year	|
-|	135	|	high	|	1year	|	[Gross profit]  high  1year	|
-|	135	|	low	|	15year	|	[Gross profit]  low  15year	|
-|	135	|	low	|	5year	|	[Gross profit]  low  5year	|
-|	135	|	low	|	7year	|	[Gross profit]  low  7year	|
-|	135	|	low	|	10year	|	[Gross profit]  low  10year	|
-|	135	|	low	|	3year	|	[Gross profit]  low  3year	|
-|	135	|	low	|	1year	|	[Gross profit]  low  1year	|
-|	135	|	latest	|	last	|	[Gross profit]  latest	|
-|	135	|	mean	|	15year	|	[Gross profit]  mean  15year	|
-|	135	|	mean	|	5year	|	[Gross profit]  mean  5year	|
-|	135	|	mean	|	7year	|	[Gross profit]  mean  7year	|
-|	135	|	mean	|	10year	|	[Gross profit]  mean  10year	|
-|	135	|	mean	|	3year	|	[Gross profit]  mean  3year	|
-|	135	|	mean	|	1year	|	[Gross profit]  mean  1year	|
-|	135	|	sum	|	15year	|	[Gross profit]  sum  15year	|
-|	135	|	sum	|	5year	|	[Gross profit]  sum  5year	|
-|	135	|	sum	|	7year	|	[Gross profit]  sum  7year	|
-|	135	|	sum	|	10year	|	[Gross profit]  sum  10year	|
-|	135	|	sum	|	3year	|	[Gross profit]  sum  3year	|
-|	135	|	sum	|	1year	|	[Gross profit]  sum  1year	|
-|	135	|	cagr	|	15year	|	[Gross profit]  cagr  15year	|
-|	135	|	cagr	|	5year	|	[Gross profit]  cagr  5year	|
-|	135	|	cagr	|	7year	|	[Gross profit]  cagr  7year	|
-|	135	|	cagr	|	10year	|	[Gross profit]  cagr  10year	|
-|	135	|	cagr	|	3year	|	[Gross profit]  cagr  3year	|
-|	135	|	cagr	|	1year	|	[Gross profit]  cagr  1year	|
-|	135	|	psh	|	last	|	[Gross profit]  psh	|
-|	137	|	high	|	15year	|	[Total liabilities]  high  15year	|
-|	137	|	high	|	5year	|	[Total liabilities]  high  5year	|
-|	137	|	high	|	7year	|	[Total liabilities]  high  7year	|
-|	137	|	high	|	10year	|	[Total liabilities]  high  10year	|
-|	137	|	high	|	3year	|	[Total liabilities]  high  3year	|
-|	137	|	high	|	1year	|	[Total liabilities]  high  1year	|
-|	137	|	low	|	15year	|	[Total liabilities]  low  15year	|
-|	137	|	low	|	5year	|	[Total liabilities]  low  5year	|
-|	137	|	low	|	7year	|	[Total liabilities]  low  7year	|
-|	137	|	low	|	10year	|	[Total liabilities]  low  10year	|
-|	137	|	low	|	3year	|	[Total liabilities]  low  3year	|
-|	137	|	low	|	1year	|	[Total liabilities]  low  1year	|
-|	137	|	latest	|	last	|	[Total liabilities]  latest	|
-|	137	|	mean	|	15year	|	[Total liabilities]  mean  15year	|
-|	137	|	mean	|	5year	|	[Total liabilities]  mean  5year	|
-|	137	|	mean	|	7year	|	[Total liabilities]  mean  7year	|
-|	137	|	mean	|	10year	|	[Total liabilities]  mean  10year	|
-|	137	|	mean	|	3year	|	[Total liabilities]  mean  3year	|
-|	137	|	mean	|	1year	|	[Total liabilities]  mean  1year	|
-|	137	|	sum	|	15year	|	[Total liabilities]  sum  15year	|
-|	137	|	sum	|	5year	|	[Total liabilities]  sum  5year	|
-|	137	|	sum	|	7year	|	[Total liabilities]  sum  7year	|
-|	137	|	sum	|	10year	|	[Total liabilities]  sum  10year	|
-|	137	|	sum	|	3year	|	[Total liabilities]  sum  3year	|
-|	137	|	sum	|	1year	|	[Total liabilities]  sum  1year	|
-|	137	|	cagr	|	15year	|	[Total liabilities]  cagr  15year	|
-|	137	|	cagr	|	5year	|	[Total liabilities]  cagr  5year	|
-|	137	|	cagr	|	7year	|	[Total liabilities]  cagr  7year	|
-|	137	|	cagr	|	10year	|	[Total liabilities]  cagr  10year	|
-|	137	|	cagr	|	3year	|	[Total liabilities]  cagr  3year	|
-|	137	|	cagr	|	1year	|	[Total liabilities]  cagr  1year	|
-|	137	|	psh	|	last	|	[Total liabilities]  psh	|
-|	138	|	high	|	15year	|	[Cash flow - Financing ]  high  15year	|
-|	138	|	high	|	5year	|	[Cash flow - Financing ]  high  5year	|
-|	138	|	high	|	7year	|	[Cash flow - Financing ]  high  7year	|
-|	138	|	high	|	10year	|	[Cash flow - Financing ]  high  10year	|
-|	138	|	high	|	3year	|	[Cash flow - Financing ]  high  3year	|
-|	138	|	high	|	1year	|	[Cash flow - Financing ]  high  1year	|
-|	138	|	low	|	15year	|	[Cash flow - Financing ]  low  15year	|
-|	138	|	low	|	5year	|	[Cash flow - Financing ]  low  5year	|
-|	138	|	low	|	7year	|	[Cash flow - Financing ]  low  7year	|
-|	138	|	low	|	10year	|	[Cash flow - Financing ]  low  10year	|
-|	138	|	low	|	3year	|	[Cash flow - Financing ]  low  3year	|
-|	138	|	low	|	1year	|	[Cash flow - Financing ]  low  1year	|
-|	138	|	latest	|	last	|	[Cash flow - Financing ]  latest	|
-|	138	|	mean	|	15year	|	[Cash flow - Financing ]  mean  15year	|
-|	138	|	mean	|	5year	|	[Cash flow - Financing ]  mean  5year	|
-|	138	|	mean	|	7year	|	[Cash flow - Financing ]  mean  7year	|
-|	138	|	mean	|	10year	|	[Cash flow - Financing ]  mean  10year	|
-|	138	|	mean	|	3year	|	[Cash flow - Financing ]  mean  3year	|
-|	138	|	mean	|	1year	|	[Cash flow - Financing ]  mean  1year	|
-|	138	|	sum	|	15year	|	[Cash flow - Financing ]  sum  15year	|
-|	138	|	sum	|	5year	|	[Cash flow - Financing ]  sum  5year	|
-|	138	|	sum	|	7year	|	[Cash flow - Financing ]  sum  7year	|
-|	138	|	sum	|	10year	|	[Cash flow - Financing ]  sum  10year	|
-|	138	|	sum	|	3year	|	[Cash flow - Financing ]  sum  3year	|
-|	138	|	sum	|	1year	|	[Cash flow - Financing ]  sum  1year	|
-|	138	|	cagr	|	15year	|	[Cash flow - Financing ]  cagr  15year	|
-|	138	|	cagr	|	5year	|	[Cash flow - Financing ]  cagr  5year	|
-|	138	|	cagr	|	7year	|	[Cash flow - Financing ]  cagr  7year	|
-|	138	|	cagr	|	10year	|	[Cash flow - Financing ]  cagr  10year	|
-|	138	|	cagr	|	3year	|	[Cash flow - Financing ]  cagr  3year	|
-|	138	|	cagr	|	1year	|	[Cash flow - Financing ]  cagr  1year	|
-|	138	|	psh	|	last	|	[Cash flow - Financing ]  psh	|
-|	148	|	high	|	15year	|	[Ordinary Dividend Yield]  high  15year	|
-|	148	|	high	|	5year	|	[Ordinary Dividend Yield]  high  5year	|
-|	148	|	high	|	7year	|	[Ordinary Dividend Yield]  high  7year	|
-|	148	|	high	|	10year	|	[Ordinary Dividend Yield]  high  10year	|
-|	148	|	high	|	3year	|	[Ordinary Dividend Yield]  high  3year	|
-|	148	|	high	|	1year	|	[Ordinary Dividend Yield]  high  1year	|
-|	148	|	latest	|	last	|	[Ordinary Dividend Yield]  latest	|
-|	148	|	low	|	15year	|	[Ordinary Dividend Yield]  low  15year	|
-|	148	|	low	|	5year	|	[Ordinary Dividend Yield]  low  5year	|
-|	148	|	low	|	7year	|	[Ordinary Dividend Yield]  low  7year	|
-|	148	|	low	|	10year	|	[Ordinary Dividend Yield]  low  10year	|
-|	148	|	low	|	3year	|	[Ordinary Dividend Yield]  low  3year	|
-|	148	|	low	|	1year	|	[Ordinary Dividend Yield]  low  1year	|
-|	148	|	mean	|	15year	|	[Ordinary Dividend Yield]  mean  15year	|
-|	148	|	mean	|	5year	|	[Ordinary Dividend Yield]  mean  5year	|
-|	148	|	mean	|	7year	|	[Ordinary Dividend Yield]  mean  7year	|
-|	148	|	mean	|	10year	|	[Ordinary Dividend Yield]  mean  10year	|
-|	148	|	mean	|	3year	|	[Ordinary Dividend Yield]  mean  3year	|
-|	148	|	mean	|	1year	|	[Ordinary Dividend Yield]  mean  1year	|
-|	148	|	sum	|	15year	|	[Ordinary Dividend Yield]  sum  15year	|
-|	148	|	sum	|	5year	|	[Ordinary Dividend Yield]  sum  5year	|
-|	148	|	sum	|	7year	|	[Ordinary Dividend Yield]  sum  7year	|
-|	148	|	sum	|	10year	|	[Ordinary Dividend Yield]  sum  10year	|
-|	148	|	sum	|	3year	|	[Ordinary Dividend Yield]  sum  3year	|
-|	148	|	sum	|	1year	|	[Ordinary Dividend Yield]  sum  1year	|
-|	148	|	cagr	|	15year	|	[Ordinary Dividend Yield]  cagr  15year	|
-|	148	|	cagr	|	5year	|	[Ordinary Dividend Yield]  cagr  5year	|
-|	148	|	cagr	|	7year	|	[Ordinary Dividend Yield]  cagr  7year	|
-|	148	|	cagr	|	10year	|	[Ordinary Dividend Yield]  cagr  10year	|
-|	148	|	cagr	|	3year	|	[Ordinary Dividend Yield]  cagr  3year	|
-|	148	|	cagr	|	1year	|	[Ordinary Dividend Yield]  cagr  1year	|
-|	15	|	high	|	15year	|	[EV/S]  high  15year	|
-|	15	|	high	|	5year	|	[EV/S]  high  5year	|
-|	15	|	high	|	7year	|	[EV/S]  high  7year	|
-|	15	|	high	|	10year	|	[EV/S]  high  10year	|
-|	15	|	high	|	3year	|	[EV/S]  high  3year	|
-|	15	|	high	|	1year	|	[EV/S]  high  1year	|
-|	15	|	latest	|	last	|	[EV/S]  latest	|
-|	15	|	low	|	15year	|	[EV/S]  low  15year	|
-|	15	|	low	|	5year	|	[EV/S]  low  5year	|
-|	15	|	low	|	7year	|	[EV/S]  low  7year	|
-|	15	|	low	|	10year	|	[EV/S]  low  10year	|
-|	15	|	low	|	3year	|	[EV/S]  low  3year	|
-|	15	|	low	|	1year	|	[EV/S]  low  1year	|
-|	15	|	mean	|	15year	|	[EV/S]  mean  15year	|
-|	15	|	mean	|	5year	|	[EV/S]  mean  5year	|
-|	15	|	mean	|	7year	|	[EV/S]  mean  7year	|
-|	15	|	mean	|	10year	|	[EV/S]  mean  10year	|
-|	15	|	mean	|	3year	|	[EV/S]  mean  3year	|
-|	15	|	mean	|	1year	|	[EV/S]  mean  1year	|
-|	15	|	cagr	|	15year	|	[EV/S]  cagr  15year	|
-|	15	|	cagr	|	5year	|	[EV/S]  cagr  5year	|
-|	15	|	cagr	|	7year	|	[EV/S]  cagr  7year	|
-|	15	|	cagr	|	10year	|	[EV/S]  cagr  10year	|
-|	15	|	cagr	|	3year	|	[EV/S]  cagr  3year	|
-|	15	|	cagr	|	1year	|	[EV/S]  cagr  1year	|
-|	151	|	default	|	last	|	[Stock price] lastest close	|
-|	151	|	return	|	1day	|	[Stock price] Performance 1day	|
-|	151	|	return	|	15year	|	[Stock price] Performance 15year	|
-|	151	|	return	|	5year	|	[Stock price] Performance 5year	|
-|	151	|	return	|	1month	|	[Stock price] Performance 1month	|
-|	151	|	return	|	7year	|	[Stock price] Performance 7year	|
-|	151	|	return	|	6month	|	[Stock price] Performance 6month	|
-|	151	|	return	|	10year	|	[Stock price] Performance 10year	|
-|	151	|	return	|	3month	|	[Stock price] Performance 3month	|
-|	151	|	return	|	3year	|	[Stock price] Performance 3year	|
-|	151	|	return	|	1week	|	[Stock price] Performance 1week	|
-|	151	|	return	|	1year	|	[Stock price] Performance 1year	|
-|	152	|	default	|	15year	|	[Stock price] Total return 15year	|
-|	152	|	default	|	5year	|	[Stock price] Total return 5year	|
-|	152	|	default	|	7year	|	[Stock price] Total return 7year	|
-|	152	|	default	|	10year	|	[Stock price] Total return 10year	|
-|	152	|	default	|	3year	|	[Stock price] Total return 3year	|
-|	152	|	default	|	1year	|	[Stock price] Total return 1year	|
-|	153	|	default	|	1day	|	[Latest Price / High-Low]    1day	|
-|	153	|	default	|	5year	|	[Latest Price / High-Low]    5year	|
-|	153	|	default	|	1month	|	[Latest Price / High-Low]    1month	|
-|	153	|	default	|	6month	|	[Latest Price / High-Low]    6month	|
-|	153	|	default	|	3month	|	[Latest Price / High-Low]    3month	|
-|	153	|	default	|	3year	|	[Latest Price / High-Low]    3year	|
-|	153	|	default	|	1week	|	[Latest Price / High-Low]    1week	|
-|	153	|	default	|	1year	|	[Latest Price / High-Low]    1year	|
-|	153	|	high	|	1day	|	[Stock price] lastest high	|
-|	153	|	high	|	5year	|	[Stock price] high 5year	|
-|	153	|	high	|	1month	|	[Stock price] high 1month	|
-|	153	|	high	|	6month	|	[Stock price] high 6month	|
-|	153	|	high	|	3month	|	[Stock price] high 3month	|
-|	153	|	high	|	3year	|	[Stock price] high 3year	|
-|	153	|	high	|	1week	|	[Stock price] high 1week	|
-|	153	|	high	|	1year	|	[Stock price] high 1 year	|
-|	153	|	low	|	1day	|	[Stock price] lastest low	|
-|	153	|	low	|	5year	|	[Stock price] low 5 year	|
-|	153	|	low	|	1month	|	[Stock price] low 1 month	|
-|	153	|	low	|	6month	|	[Stock price] low 6month	|
-|	153	|	low	|	3month	|	[Stock price] low 3 month	|
-|	153	|	low	|	3year	|	[Stock price] low 3year	|
-|	153	|	low	|	1week	|	[Stock price] low 1week	|
-|	153	|	low	|	1year	|	[Stock price] low 1year	|
-|	311	|	default	|	50day	|	[Volatility H-L %]    50day	|
-|	311	|	default	|	100day	|	[Volatility H-L %]    100day	|
-|	311	|	default	|	10day	|	[Volatility H-L %]    10day	|
-|	311	|	default	|	30day	|	[Volatility H-L %]    30day	|
-|	311	|	default	|	20day	|	[Volatility H-L %]    20day	|
-|	312	|	default	|	50day	|	[Volatility Standard deviation]  50day	|
-|	312	|	default	|	100day	|	[Volatility Standard deviation]  100day	|
-|	312	|	default	|	10day	|	[Volatility Standard deviation]  10day	|
-|	312	|	default	|	30day	|	[Volatility Standard deviation]  30day	|
-|	312	|	default	|	20day	|	[Volatility Standard deviation]  20day	|
-|	313	|	mean	|	last	|	[Volume] latest	|
-|	313	|	mean	|	50day	|	[Volume]  mean  50day	|
-|	313	|	mean	|	5day	|	[Volume]  mean  5day	|
-|	313	|	mean	|	100day	|	[Volume]  mean  100day	|
-|	313	|	mean	|	10day	|	[Volume]  mean  10day	|
-|	313	|	mean	|	20day	|	[Volume]  mean  20day	|
-|	314	|	growth	|	50day	|	[Volume] trend 50day	|
-|	314	|	growth	|	5day	|	[Volume] trend 5day	|
-|	314	|	growth	|	100day	|	[Volume] trend 100day	|
-|	314	|	growth	|	10day	|	[Volume] trend 10day	|
-|	314	|	growth	|	20day	|	[Volume] trend 20day	|
-|	315	|	diff	|	1day	|	[Price Gap] down 1day	|
-|	315	|	diff	|	50day	|	[Price Gap] down 50day	|
-|	315	|	diff	|	5day	|	[Price Gap] down 5day	|
-|	315	|	diff	|	100day	|	[Price Gap] down 100day	|
-|	315	|	diff	|	10day	|	[Price Gap] down 10day	|
-|	315	|	diff	|	30day	|	[Price Gap] down 30day	|
-|	316	|	diff	|	1day	|	[Price Gap] up 1day	|
-|	316	|	diff	|	50day	|	[Price Gap] up 50day	|
-|	316	|	diff	|	5day	|	[Price Gap] up 5day	|
-|	316	|	diff	|	100day	|	[Price Gap] up 100day	|
-|	316	|	diff	|	10day	|	[Price Gap] up 10day	|
-|	316	|	diff	|	30day	|	[Price Gap] up 30day	|
-|	317	|	mean	|	50day	|	[Moving Average]  mean  50day	|
-|	317	|	mean	|	5day	|	[Moving Average]  mean  5day	|
-|	317	|	mean	|	100day	|	[Moving Average]  mean  100day	|
-|	317	|	mean	|	70day	|	[Moving Average]  mean  70day	|
-|	317	|	mean	|	10day	|	[Moving Average]  mean  10day	|
-|	317	|	mean	|	20day	|	[Moving Average]  mean  20day	|
-|	317	|	mean	|	200day	|	[Moving Average]  mean  200day	|
-|	318	|	diff	|	50day	|	[Last Stock Price / MA]  diff  50day	|
-|	318	|	diff	|	5day	|	[Last Stock Price / MA]  diff  5day	|
-|	318	|	diff	|	100day	|	[Last Stock Price / MA]  diff  100day	|
-|	318	|	diff	|	70day	|	[Last Stock Price / MA]  diff  70day	|
-|	318	|	diff	|	10day	|	[Last Stock Price / MA]  diff  10day	|
-|	318	|	diff	|	20day	|	[Last Stock Price / MA]  diff  20day	|
-|	318	|	diff	|	200day	|	[Last Stock Price / MA]  diff  200day	|
-|	158	|	diff	|	ma20ma50	|	[MA / MA]  diff  ma20ma50	|
-|	158	|	diff	|	ma20ma70	|	[MA / MA]  diff  ma20ma70	|
-|	158	|	diff	|	ma50ma200	|	[MA / MA]  diff  ma50ma200	|
-|	158	|	diff	|	ma5ma20	|	[MA / MA]  diff  ma5ma20	|
-|	159	|	default	|	last	|	[RSI] 14day	|
-|	16	|	high	|	15year	|	[E/EV (%)]  high  15year	|
-|	16	|	high	|	5year	|	[E/EV (%)]  high  5year	|
-|	16	|	high	|	7year	|	[E/EV (%)]  high  7year	|
-|	16	|	high	|	10year	|	[E/EV (%)]  high  10year	|
-|	16	|	high	|	3year	|	[E/EV (%)]  high  3year	|
-|	16	|	high	|	1year	|	[E/EV (%)]  high  1year	|
-|	16	|	latest	|	last	|	[E/EV (%)]  latest	|
-|	16	|	low	|	15year	|	[E/EV (%)]  low  15year	|
-|	16	|	low	|	5year	|	[E/EV (%)]  low  5year	|
-|	16	|	low	|	7year	|	[E/EV (%)]  low  7year	|
-|	16	|	low	|	10year	|	[E/EV (%)]  low  10year	|
-|	16	|	low	|	3year	|	[E/EV (%)]  low  3year	|
-|	16	|	low	|	1year	|	[E/EV (%)]  low  1year	|
-|	16	|	mean	|	15year	|	[E/EV (%)]  mean  15year	|
-|	16	|	mean	|	5year	|	[E/EV (%)]  mean  5year	|
-|	16	|	mean	|	7year	|	[E/EV (%)]  mean  7year	|
-|	16	|	mean	|	10year	|	[E/EV (%)]  mean  10year	|
-|	16	|	mean	|	3year	|	[E/EV (%)]  mean  3year	|
-|	16	|	mean	|	1year	|	[E/EV (%)]  mean  1year	|
-|	16	|	cagr	|	15year	|	[E/EV (%)]  cagr  15year	|
-|	16	|	cagr	|	5year	|	[E/EV (%)]  cagr  5year	|
-|	16	|	cagr	|	7year	|	[E/EV (%)]  cagr  7year	|
-|	16	|	cagr	|	10year	|	[E/EV (%)]  cagr  10year	|
-|	16	|	cagr	|	3year	|	[E/EV (%)]  cagr  3year	|
-|	16	|	cagr	|	1year	|	[E/EV (%)]  cagr  1year	|
-|	160	|	trend	|	1day	|	[RSI]  trend  1day	|
-|	160	|	trend	|	5day	|	[RSI]  trend  5day	|
-|	160	|	trend	|	7day	|	[RSI]  trend  7day	|
-|	160	|	trend	|	3day	|	[RSI]  trend  3day	|
-|	161	|	mean	|	last	|	[Bollinger band]  middle	|
-|	161	|	diff	|	last	|	[Bollinger band]  distance	|
-|	161	|	over	|	last	|	[Bollinger band]  over	|
-|	161	|	under	|	last	|	[Bollinger band]  under	|
-|	321	|	diff	|	last	|	[Bollinger band]  diff	|
-|	322	|	diff	|	last	|	[Last Stock Price / BB]  diff	|
-|	163	|	rank	|	last	|	[Magic Formula]  rank	|
-|	164	|	point	|	last	|	[Graham Strategy]  point 	|
-|	165	|	point	|	last	|	[Dividend strategy]  point	|
-|	307	|	default	|	last	|	[Adj. NCAV / share]	|
-|	308	|	default	|	last	|	[NCAV/share]	|
-|	309	|	default	|	last	|	[Adj. Price / NCAV]	|
-|	310	|	default	|	last	|	[Price/NCAV]	|
-|	167	|	point	|	last	|	[F-Score]  point	|
-|	168	|	default	|	last	|	[Listing history] months	|
-|	169	|	return	|	1day	|	[Stock price]  Relative performance  1day	|
-|	169	|	return	|	15year	|	[Stock price]  Relative performance  15year	|
-|	169	|	return	|	5year	|	[Stock price]  Relative performance  5year	|
-|	169	|	return	|	1month	|	[Stock price]  Relative performance  1month	|
-|	169	|	return	|	7year	|	[Stock price]  Relative performance  7year	|
-|	169	|	return	|	6month	|	[Stock price]  Relative performance  6month	|
-|	169	|	return	|	10year	|	[Stock price]  Relative performance  10year	|
-|	169	|	return	|	3month	|	[Stock price]  Relative performance  3month	|
-|	169	|	return	|	3year	|	[Stock price]  Relative performance  3year	|
-|	169	|	return	|	1week	|	[Stock price]  Relative performance  1week	|
-|	169	|	return	|	1year	|	[Stock price]  Relative performance  1year	|
-|	17	|	high	|	15year	|	[EBIT/EV (%)]  high  15year	|
-|	17	|	high	|	5year	|	[EBIT/EV (%)]  high  5year	|
-|	17	|	high	|	7year	|	[EBIT/EV (%)]  high  7year	|
-|	17	|	high	|	10year	|	[EBIT/EV (%)]  high  10year	|
-|	17	|	high	|	3year	|	[EBIT/EV (%)]  high  3year	|
-|	17	|	high	|	1year	|	[EBIT/EV (%)]  high  1year	|
-|	17	|	latest	|	last	|	[EBIT/EV (%)]  latest	|
-|	17	|	low	|	15year	|	[EBIT/EV (%)]  low  15year	|
-|	17	|	low	|	5year	|	[EBIT/EV (%)]  low  5year	|
-|	17	|	low	|	7year	|	[EBIT/EV (%)]  low  7year	|
-|	17	|	low	|	10year	|	[EBIT/EV (%)]  low  10year	|
-|	17	|	low	|	3year	|	[EBIT/EV (%)]  low  3year	|
-|	17	|	low	|	1year	|	[EBIT/EV (%)]  low  1year	|
-|	17	|	mean	|	15year	|	[EBIT/EV (%)]  mean  15year	|
-|	17	|	mean	|	5year	|	[EBIT/EV (%)]  mean  5year	|
-|	17	|	mean	|	7year	|	[EBIT/EV (%)]  mean  7year	|
-|	17	|	mean	|	10year	|	[EBIT/EV (%)]  mean  10year	|
-|	17	|	mean	|	3year	|	[EBIT/EV (%)]  mean  3year	|
-|	17	|	mean	|	1year	|	[EBIT/EV (%)]  mean  1year	|
-|	17	|	cagr	|	15year	|	[EBIT/EV (%)]  cagr  15year	|
-|	17	|	cagr	|	5year	|	[EBIT/EV (%)]  cagr  5year	|
-|	17	|	cagr	|	7year	|	[EBIT/EV (%)]  cagr  7year	|
-|	17	|	cagr	|	10year	|	[EBIT/EV (%)]  cagr  10year	|
-|	17	|	cagr	|	3year	|	[EBIT/EV (%)]  cagr  3year	|
-|	17	|	cagr	|	1year	|	[EBIT/EV (%)]  cagr  1year	|
-|	170	|	diff	|	1day	|	[Volume]  Relative volume  1day	|
-|	170	|	diff	|	50day	|	[Volume]  Relative volume  50day	|
-|	170	|	diff	|	5day	|	[Volume]  Relative volume  5day	|
-|	170	|	diff	|	10day	|	[Volume]  Relative volume  10day	|
-|	170	|	diff	|	20day	|	[Volume]  Relative volume  20day	|
-|	171	|	sum	|	last	|	[F-Score & Graham]  sum	|
-|	172	|	sum	|	last	|	[F-Score & Dividend]  sum	|
-|	173	|	sum	|	last	|	[F-Score & Graham & Dividend]  sum	|
-|	174	|	stabil	|	15year	|	[Earnings]   stabil  15year	|
-|	174	|	stabil	|	5year	|	[Earnings]   stabil  5year	|
-|	174	|	stabil	|	7year	|	[Earnings]   stabil  7year	|
-|	174	|	stabil	|	10year	|	[Earnings]   stabil  10year	|
-|	174	|	stabil	|	3year	|	[Earnings]   stabil  3year	|
-|	175	|	stabil	|	15year	|	[EBIT]  stabil  15year	|
-|	175	|	stabil	|	5year	|	[EBIT]  stabil  5year	|
-|	175	|	stabil	|	7year	|	[EBIT]  stabil  7year	|
-|	175	|	stabil	|	10year	|	[EBIT]  stabil  10year	|
-|	175	|	stabil	|	3year	|	[EBIT]  stabil  3year	|
-|	176	|	stabil	|	15year	|	[EBITDA]  stabil  15year	|
-|	176	|	stabil	|	5year	|	[EBITDA]  stabil  5year	|
-|	176	|	stabil	|	7year	|	[EBITDA]  stabil  7year	|
-|	176	|	stabil	|	10year	|	[EBITDA]  stabil  10year	|
-|	176	|	stabil	|	3year	|	[EBITDA]  stabil  3year	|
-|	177	|	stabil	|	15year	|	[Dividends]   stabil  15year	|
-|	177	|	stabil	|	5year	|	[Dividends]   stabil  5year	|
-|	177	|	stabil	|	7year	|	[Dividends]   stabil  7year	|
-|	177	|	stabil	|	10year	|	[Dividends]   stabil  10year	|
-|	177	|	stabil	|	3year	|	[Dividends]   stabil  3year	|
-|	178	|	stabil	|	15year	|	[Cash Flow Stability]  stabil  15year	|
-|	178	|	stabil	|	5year	|	[Cash Flow Stability]  stabil  5year	|
-|	178	|	stabil	|	7year	|	[Cash Flow Stability]  stabil  7year	|
-|	178	|	stabil	|	10year	|	[Cash Flow Stability]  stabil  10year	|
-|	178	|	stabil	|	3year	|	[Cash Flow Stability]  stabil  3year	|
-|	179	|	stabil	|	15year	|	[Free Cash Flow]  stabil  15year	|
-|	179	|	stabil	|	5year	|	[Free Cash Flow]  stabil  5year	|
-|	179	|	stabil	|	7year	|	[Free Cash Flow]  stabil  7year	|
-|	179	|	stabil	|	10year	|	[Free Cash Flow]  stabil  10year	|
-|	179	|	stabil	|	3year	|	[Free Cash Flow]  stabil  3year	|
-|	18	|	high	|	15year	|	[P/B-tang]  high  15year	|
-|	18	|	high	|	5year	|	[P/B-tang]  high  5year	|
-|	18	|	high	|	7year	|	[P/B-tang]  high  7year	|
-|	18	|	high	|	10year	|	[P/B-tang]  high  10year	|
-|	18	|	high	|	3year	|	[P/B-tang]  high  3year	|
-|	18	|	high	|	1year	|	[P/B-tang]  high  1year	|
-|	18	|	latest	|	last	|	[P/B-tang]  latest	|
-|	18	|	low	|	15year	|	[P/B-tang]  low  15year	|
-|	18	|	low	|	5year	|	[P/B-tang]  low  5year	|
-|	18	|	low	|	7year	|	[P/B-tang]  low  7year	|
-|	18	|	low	|	10year	|	[P/B-tang]  low  10year	|
-|	18	|	low	|	3year	|	[P/B-tang]  low  3year	|
-|	18	|	low	|	1year	|	[P/B-tang]  low  1year	|
-|	18	|	mean	|	15year	|	[P/B-tang]  mean  15year	|
-|	18	|	mean	|	5year	|	[P/B-tang]  mean  5year	|
-|	18	|	mean	|	7year	|	[P/B-tang]  mean  7year	|
-|	18	|	mean	|	10year	|	[P/B-tang]  mean  10year	|
-|	18	|	mean	|	3year	|	[P/B-tang]  mean  3year	|
-|	18	|	mean	|	1year	|	[P/B-tang]  mean  1year	|
-|	18	|	cagr	|	15year	|	[P/B-tang]  cagr  15year	|
-|	18	|	cagr	|	5year	|	[P/B-tang]  cagr  5year	|
-|	18	|	cagr	|	7year	|	[P/B-tang]  cagr  7year	|
-|	18	|	cagr	|	10year	|	[P/B-tang]  cagr  10year	|
-|	18	|	cagr	|	3year	|	[P/B-tang]  cagr  3year	|
-|	18	|	cagr	|	1year	|	[P/B-tang]  cagr  1year	|
-|	180	|	default	|	last	|	[Number of days to next report]	|
-|	181	|	default	|	last	|	[Number of days after update]	|
-|	19	|	high	|	15year	|	[PEG]  high  15year	|
-|	19	|	high	|	5year	|	[PEG]  high  5year	|
-|	19	|	high	|	7year	|	[PEG]  high  7year	|
-|	19	|	high	|	10year	|	[PEG]  high  10year	|
-|	19	|	high	|	3year	|	[PEG]  high  3year	|
-|	19	|	high	|	1year	|	[PEG]  high  1year	|
-|	19	|	latest	|	last	|	[PEG]  latest	|
-|	19	|	low	|	15year	|	[PEG]  low  15year	|
-|	19	|	low	|	5year	|	[PEG]  low  5year	|
-|	19	|	low	|	7year	|	[PEG]  low  7year	|
-|	19	|	low	|	10year	|	[PEG]  low  10year	|
-|	19	|	low	|	3year	|	[PEG]  low  3year	|
-|	19	|	low	|	1year	|	[PEG]  low  1year	|
-|	19	|	mean	|	15year	|	[PEG]  mean  15year	|
-|	19	|	mean	|	5year	|	[PEG]  mean  5year	|
-|	19	|	mean	|	7year	|	[PEG]  mean  7year	|
-|	19	|	mean	|	10year	|	[PEG]  mean  10year	|
-|	19	|	mean	|	3year	|	[PEG]  mean  3year	|
-|	19	|	mean	|	1year	|	[PEG]  mean  1year	|
-|	19	|	cagr	|	15year	|	[PEG]  cagr  15year	|
-|	19	|	cagr	|	5year	|	[PEG]  cagr  5year	|
-|	19	|	cagr	|	7year	|	[PEG]  cagr  7year	|
-|	19	|	cagr	|	10year	|	[PEG]  cagr  10year	|
-|	19	|	cagr	|	3year	|	[PEG]  cagr  3year	|
-|	19	|	cagr	|	1year	|	[PEG]  cagr  1year	|
-|	190	|	rank	|	last	|	[Net-nets]  rank	|
-|	2	|	high	|	15year	|	[P/E]  high  15year	|
-|	2	|	high	|	5year	|	[P/E]  high  5year	|
-|	2	|	high	|	7year	|	[P/E]  high  7year	|
-|	2	|	high	|	10year	|	[P/E]  high  10year	|
-|	2	|	high	|	3year	|	[P/E]  high  3year	|
-|	2	|	high	|	1year	|	[P/E]  high  1year	|
-|	2	|	latest	|	last	|	[P/E]  latest	|
-|	2	|	low	|	15year	|	[P/E]  low  15year	|
-|	2	|	low	|	5year	|	[P/E]  low  5year	|
-|	2	|	low	|	7year	|	[P/E]  low  7year	|
-|	2	|	low	|	10year	|	[P/E]  low  10year	|
-|	2	|	low	|	3year	|	[P/E]  low  3year	|
-|	2	|	low	|	1year	|	[P/E]  low  1year	|
-|	2	|	mean	|	15year	|	[P/E]  mean  15year	|
-|	2	|	mean	|	5year	|	[P/E]  mean  5year	|
-|	2	|	mean	|	7year	|	[P/E]  mean  7year	|
-|	2	|	mean	|	10year	|	[P/E]  mean  10year	|
-|	2	|	mean	|	3year	|	[P/E]  mean  3year	|
-|	2	|	mean	|	1year	|	[P/E]  mean  1year	|
-|	2	|	cagr	|	15year	|	[P/E]  cagr  15year	|
-|	2	|	cagr	|	5year	|	[P/E]  cagr  5year	|
-|	2	|	cagr	|	7year	|	[P/E]  cagr  7year	|
-|	2	|	cagr	|	10year	|	[P/E]  cagr  10year	|
-|	2	|	cagr	|	3year	|	[P/E]  cagr  3year	|
-|	2	|	cagr	|	1year	|	[P/E]  cagr  1year	|
-|	20	|	high	|	15year	|	[Dividend Payout]  high  15year	|
-|	20	|	high	|	5year	|	[Dividend Payout]  high  5year	|
-|	20	|	high	|	7year	|	[Dividend Payout]  high  7year	|
-|	20	|	high	|	10year	|	[Dividend Payout]  high  10year	|
-|	20	|	high	|	3year	|	[Dividend Payout]  high  3year	|
-|	20	|	high	|	1year	|	[Dividend Payout]  high  1year	|
-|	20	|	latest	|	last	|	[Dividend Payout]  latest	|
-|	20	|	low	|	15year	|	[Dividend Payout]  low  15year	|
-|	20	|	low	|	5year	|	[Dividend Payout]  low  5year	|
-|	20	|	low	|	7year	|	[Dividend Payout]  low  7year	|
-|	20	|	low	|	10year	|	[Dividend Payout]  low  10year	|
-|	20	|	low	|	3year	|	[Dividend Payout]  low  3year	|
-|	20	|	low	|	1year	|	[Dividend Payout]  low  1year	|
-|	20	|	mean	|	15year	|	[Dividend Payout]  mean  15year	|
-|	20	|	mean	|	5year	|	[Dividend Payout]  mean  5year	|
-|	20	|	mean	|	7year	|	[Dividend Payout]  mean  7year	|
-|	20	|	mean	|	10year	|	[Dividend Payout]  mean  10year	|
-|	20	|	mean	|	3year	|	[Dividend Payout]  mean  3year	|
-|	20	|	mean	|	1year	|	[Dividend Payout]  mean  1year	|
-|	20	|	cagr	|	15year	|	[Dividend Payout]  cagr  15year	|
-|	20	|	cagr	|	5year	|	[Dividend Payout]  cagr  5year	|
-|	20	|	cagr	|	7year	|	[Dividend Payout]  cagr  7year	|
-|	20	|	cagr	|	10year	|	[Dividend Payout]  cagr  10year	|
-|	20	|	cagr	|	3year	|	[Dividend Payout]  cagr  3year	|
-|	20	|	cagr	|	1year	|	[Dividend Payout]  cagr  1year	|
-|	201	|	latest	|	last	|	[Next Reportdate]  latest	|
-|	202	|	latest	|	last	|	[Updated Reportdate]  latest	|
-|	203	|	latest	|	last	|	[OMXS30 Stockholm]  latest	|
-|	204	|	latest	|	last	|	[OMXH25 Helsingfors]  latest	|
-|	205	|	latest	|	last	|	[OMXC20 Köpenhamn]  latest	|
-|	206	|	latest	|	last	|	[OSEBX25 Oslo]  latest	|
-|	207	|	latest	|	last	|	[Short-Selling]  latest	|
-|	208	|	mean	|	last	|	[Short-Selling]  average 1 week	|
-|	209	|	mean	|	last	|	[Short-Selling]  average 2 weeks	|
-|	21	|	sum	|	15year	|	[YieldOnCost]  sum  15year	|
-|	21	|	sum	|	5year	|	[YieldOnCost]  sum  5year	|
-|	21	|	sum	|	7year	|	[YieldOnCost]  sum  7year	|
-|	21	|	sum	|	10year	|	[YieldOnCost]  sum  10year	|
-|	21	|	sum	|	3year	|	[YieldOnCost]  sum  3year	|
-|	21	|	sum	|	1year	|	[YieldOnCost]  sum  1year	|
-|	210	|	mean	|	last	|	[Short-Selling]  average 1 months	|
-|	211	|	diff	|	last	|	[Short-Selling]  change 1 week	|
-|	212	|	diff	|	last	|	[Short-Selling]  change 1 months	|
-|	213	|	sum	|	last	|	[Buyback] 1 month 	|
-|	214	|	sum	|	last	|	[Buyback] 3 months	|
-|	215	|	sum	|	last	|	[Buyback] 1 year	|
-|	216	|	latest	|	last	|	[Investor]  holdings	|
-|	217	|	latest	|	last	|	[Industrivärden]  holdings	|
-|	218	|	latest	|	last	|	[Lundbergs]  holdings	|
-|	219	|	latest	|	last	|	[Kinnevik]  holdings	|
-|	220	|	latest	|	last	|	[Latour]  holdings	|
-|	221	|	latest	|	last	|	[Svolder]  holdings	|
-|	223	|	latest	|	last	|	[Creades]  holdings	|
-|	224	|	latest	|	last	|	[Öresund]  holdings	|
-|	225	|	latest	|	last	|	[Traction]  holdings	|
-|	226	|	latest	|	last	|	[AllBright]  latest	|
-|	227	|	latest	|	last	|	[AllBright]  previous	|
-|	228	|	diff	|	last	|	[AllBright]  change	|
-|	229	|	latest	|	last	|	[Insider] buy 1 week	|
-|	23	|	latest	|	last	|	[FCF growth]  latest	|
-|	23	|	quarter	|	last	|	[FCF growth]  quarter	|
-|	23	|	mean	|	15year	|	[FCF growth]  mean  15year	|
-|	23	|	mean	|	5year	|	[FCF growth]  mean  5year	|
-|	23	|	mean	|	7year	|	[FCF growth]  mean  7year	|
-|	23	|	mean	|	10year	|	[FCF growth]  mean  10year	|
-|	23	|	mean	|	3year	|	[FCF growth]  mean  3year	|
-|	23	|	mean	|	1year	|	[FCF growth]  mean  1year	|
-|	23	|	cagr	|	15year	|	[FCF growth]  cagr  15year	|
-|	23	|	cagr	|	5year	|	[FCF growth]  cagr  5year	|
-|	23	|	cagr	|	7year	|	[FCF growth]  cagr  7year	|
-|	23	|	cagr	|	10year	|	[FCF growth]  cagr  10year	|
-|	23	|	cagr	|	3year	|	[FCF growth]  cagr  3year	|
-|	23	|	cagr	|	1year	|	[FCF growth]  cagr  1year	|
-|	230	|	latest	|	last	|	[Insider] buy 1 month	|
-|	231	|	latest	|	last	|	[Insider] buy 3 months	|
-|	232	|	latest	|	last	|	[Insider] buy 1 year	|
-|	233	|	latest	|	last	|	[Insider] sell 1 week	|
-|	234	|	latest	|	last	|	[Insider] sell 1 month	|
-|	235	|	latest	|	last	|	[Insider] sell 3 months	|
-|	236	|	latest	|	last	|	[Insider] sell 1 year	|
-|	237	|	latest	|	last	|	[Insider] net 1 week	|
-|	238	|	latest	|	last	|	[Insider] net 1 month	|
-|	239	|	latest	|	last	|	[Insider] net 3 months	|
-|	24	|	latest	|	last	|	[FCF margin]  latest	|
-|	24	|	mean	|	15year	|	[FCF margin]  mean  15year	|
-|	24	|	mean	|	5year	|	[FCF margin]  mean  5year	|
-|	24	|	mean	|	7year	|	[FCF margin]  mean  7year	|
-|	24	|	mean	|	10year	|	[FCF margin]  mean  10year	|
-|	24	|	mean	|	3year	|	[FCF margin]  mean  3year	|
-|	24	|	mean	|	1year	|	[FCF margin]  mean  1year	|
-|	24	|	cagr	|	15year	|	[FCF margin]  cagr  15year	|
-|	24	|	cagr	|	5year	|	[FCF margin]  cagr  5year	|
-|	24	|	cagr	|	7year	|	[FCF margin]  cagr  7year	|
-|	24	|	cagr	|	10year	|	[FCF margin]  cagr  10year	|
-|	24	|	cagr	|	3year	|	[FCF margin]  cagr  3year	|
-|	24	|	cagr	|	1year	|	[FCF margin]  cagr  1year	|
-|	240	|	latest	|	last	|	[Insider] net 1 year	|
-|	241	|	latest	|	last	|	[Shareholders]  largest holders	|
-|	242	|	latest	|	last	|	[Shareholders]  second largest 	|
-|	243	|	latest	|	last	|	[Shareholders]  third largest	|
-|	244	|	latest	|	last	|	[Shareholders]  largest holders votes	|
-|	245	|	latest	|	last	|	[Shareholders]  second largest votes	|
-|	246	|	latest	|	last	|	[Shareholders]  third largest votes	|
-|	247	|	latest	|	last	|	[Shareholders]  largest holders name	|
-|	248	|	latest	|	last	|	[Shareholders]  second largest name	|
-|	249	|	latest	|	last	|	[Shareholders]  third largest name	|
-|	25	|	high	|	15year	|	[Capex %]  high  15year	|
-|	25	|	high	|	5year	|	[Capex %]  high  5year	|
-|	25	|	high	|	7year	|	[Capex %]  high  7year	|
-|	25	|	high	|	10year	|	[Capex %]  high  10year	|
-|	25	|	high	|	3year	|	[Capex %]  high  3year	|
-|	25	|	high	|	1year	|	[Capex %]  high  1year	|
-|	25	|	latest	|	last	|	[Capex %]  latest	|
-|	25	|	low	|	15year	|	[Capex %]  low  15year	|
-|	25	|	low	|	5year	|	[Capex %]  low  5year	|
-|	25	|	low	|	7year	|	[Capex %]  low  7year	|
-|	25	|	low	|	10year	|	[Capex %]  low  10year	|
-|	25	|	low	|	3year	|	[Capex %]  low  3year	|
-|	25	|	low	|	1year	|	[Capex %]  low  1year	|
-|	25	|	mean	|	15year	|	[Capex %]  mean  15year	|
-|	25	|	mean	|	5year	|	[Capex %]  mean  5year	|
-|	25	|	mean	|	7year	|	[Capex %]  mean  7year	|
-|	25	|	mean	|	10year	|	[Capex %]  mean  10year	|
-|	25	|	mean	|	3year	|	[Capex %]  mean  3year	|
-|	25	|	mean	|	1year	|	[Capex %]  mean  1year	|
-|	25	|	cagr	|	15year	|	[Capex %]  cagr  15year	|
-|	25	|	cagr	|	5year	|	[Capex %]  cagr  5year	|
-|	25	|	cagr	|	7year	|	[Capex %]  cagr  7year	|
-|	25	|	cagr	|	10year	|	[Capex %]  cagr  10year	|
-|	25	|	cagr	|	3year	|	[Capex %]  cagr  3year	|
-|	25	|	cagr	|	1year	|	[Capex %]  cagr  1year	|
-|	250	|	latest	|	last	|	[Lannebo Sweden]  holdings	|
-|	251	|	diff	|	last	|	[Lannebo Sweden]  change	|
-|	252	|	latest	|	last	|	[Lannebo Smallcap]   holdings	|
-|	253	|	diff	|	last	|	[Lannebo Smallcap]   change	|
-|	254	|	latest	|	last	|	[Carnegie Sweden] holdings	|
-|	255	|	diff	|	last	|	[Carnegie Sweden]  change	|
-|	256	|	latest	|	last	|	[Carnegie Smallcap]  holdings	|
-|	257	|	diff	|	last	|	[Carnegie Smallcap]  change	|
-|	258	|	latest	|	last	|	[Didner & Gerge Aktiefond]  holdings	|
-|	259	|	diff	|	last	|	[Didner & Gerge Aktiefond]  change	|
-|	26	|	high	|	15year	|	[Dividend/FCF]  high  15year	|
-|	26	|	high	|	5year	|	[Dividend/FCF]  high  5year	|
-|	26	|	high	|	7year	|	[Dividend/FCF]  high  7year	|
-|	26	|	high	|	10year	|	[Dividend/FCF]  high  10year	|
-|	26	|	high	|	3year	|	[Dividend/FCF]  high  3year	|
-|	26	|	high	|	1year	|	[Dividend/FCF]  high  1year	|
-|	26	|	latest	|	last	|	[Dividend/FCF]  latest	|
-|	26	|	low	|	15year	|	[Dividend/FCF]  low  15year	|
-|	26	|	low	|	5year	|	[Dividend/FCF]  low  5year	|
-|	26	|	low	|	7year	|	[Dividend/FCF]  low  7year	|
-|	26	|	low	|	10year	|	[Dividend/FCF]  low  10year	|
-|	26	|	low	|	3year	|	[Dividend/FCF]  low  3year	|
-|	26	|	low	|	1year	|	[Dividend/FCF]  low  1year	|
-|	26	|	mean	|	15year	|	[Dividend/FCF]  mean  15year	|
-|	26	|	mean	|	5year	|	[Dividend/FCF]  mean  5year	|
-|	26	|	mean	|	7year	|	[Dividend/FCF]  mean  7year	|
-|	26	|	mean	|	10year	|	[Dividend/FCF]  mean  10year	|
-|	26	|	mean	|	3year	|	[Dividend/FCF]  mean  3year	|
-|	26	|	mean	|	1year	|	[Dividend/FCF]  mean  1year	|
-|	26	|	cagr	|	15year	|	[Dividend/FCF]  cagr  15year	|
-|	26	|	cagr	|	5year	|	[Dividend/FCF]  cagr  5year	|
-|	26	|	cagr	|	7year	|	[Dividend/FCF]  cagr  7year	|
-|	26	|	cagr	|	10year	|	[Dividend/FCF]  cagr  10year	|
-|	26	|	cagr	|	3year	|	[Dividend/FCF]  cagr  3year	|
-|	26	|	cagr	|	1year	|	[Dividend/FCF]  cagr  1year	|
-|	260	|	latest	|	last	|	[Didner & Gerge Smallcap]  holdings	|
-|	261	|	latest	|	last	|	[Didner & Gerge Smallcap]  change	|
-|	262	|	latest	|	last	|	[Didner & Gerge Microcap]  holdings	|
-|	263	|	latest	|	last	|	[Didner & Gerge Microcap]  change	|
-|	264	|	latest	|	last	|	[Spiltan Sweden] holdings	|
-|	265	|	latest	|	last	|	[Spiltan Sweden]  change	|
-|	266	|	latest	|	last	|	[Spiltan Dalarna] holdings	|
-|	267	|	latest	|	last	|	[Spiltan Dalarna]  change	|
-|	268	|	latest	|	last	|	[Spiltan Smaland] holdings	|
-|	269	|	latest	|	last	|	[Spiltan Smaland]  change	|
-|	27	|	high	|	15year	|	[Earnings/FCF]  high  15year	|
-|	27	|	high	|	5year	|	[Earnings/FCF]  high  5year	|
-|	27	|	high	|	7year	|	[Earnings/FCF]  high  7year	|
-|	27	|	high	|	10year	|	[Earnings/FCF]  high  10year	|
-|	27	|	high	|	3year	|	[Earnings/FCF]  high  3year	|
-|	27	|	high	|	1year	|	[Earnings/FCF]  high  1year	|
-|	27	|	latest	|	last	|	[Earnings/FCF]  latest	|
-|	27	|	low	|	15year	|	[Earnings/FCF]  low  15year	|
-|	27	|	low	|	5year	|	[Earnings/FCF]  low  5year	|
-|	27	|	low	|	7year	|	[Earnings/FCF]  low  7year	|
-|	27	|	low	|	10year	|	[Earnings/FCF]  low  10year	|
-|	27	|	low	|	3year	|	[Earnings/FCF]  low  3year	|
-|	27	|	low	|	1year	|	[Earnings/FCF]  low  1year	|
-|	27	|	mean	|	15year	|	[Earnings/FCF]  mean  15year	|
-|	27	|	mean	|	5year	|	[Earnings/FCF]  mean  5year	|
-|	27	|	mean	|	7year	|	[Earnings/FCF]  mean  7year	|
-|	27	|	mean	|	10year	|	[Earnings/FCF]  mean  10year	|
-|	27	|	mean	|	3year	|	[Earnings/FCF]  mean  3year	|
-|	27	|	mean	|	1year	|	[Earnings/FCF]  mean  1year	|
-|	27	|	cagr	|	15year	|	[Earnings/FCF]  cagr  15year	|
-|	27	|	cagr	|	5year	|	[Earnings/FCF]  cagr  5year	|
-|	27	|	cagr	|	7year	|	[Earnings/FCF]  cagr  7year	|
-|	27	|	cagr	|	10year	|	[Earnings/FCF]  cagr  10year	|
-|	27	|	cagr	|	3year	|	[Earnings/FCF]  cagr  3year	|
-|	27	|	cagr	|	1year	|	[Earnings/FCF]  cagr  1year	|
-|	270	|	latest	|	last	|	[Avanza Zero]  holdings	|
-|	271	|	latest	|	last	|	[Avanza Zero]  change	|
-|	272	|	latest	|	last	|	[Nordnet Superfond]  holdings	|
-|	273	|	latest	|	last	|	[Nordnet Superfond]  change	|
-|	274	|	latest	|	last	|	[Investmentcompany]  net assets value	|
-|	275	|	latest	|	last	|	[Investmentcompany]  discount	|
-|	276	|	latest	|	last	|	[Investmentcompany]  discount change 3 month	|
-|	277	|	latest	|	last	|	[Real Estate] net assets value	|
-|	278	|	latest	|	last	|	[Real Estate] interest coverage ratio	|
-|	279	|	latest	|	last	|	[Real Estate]  loan-to-value-ratio	|
-|	28	|	high	|	15year	|	[Gross margin]  high  15year	|
-|	28	|	high	|	5year	|	[Gross margin]  high  5year	|
-|	28	|	high	|	7year	|	[Gross margin]  high  7year	|
-|	28	|	high	|	10year	|	[Gross margin]  high  10year	|
-|	28	|	high	|	3year	|	[Gross margin]  high  3year	|
-|	28	|	high	|	1year	|	[Gross margin]  high  1year	|
-|	28	|	latest	|	last	|	[Gross margin]  latest	|
-|	28	|	low	|	15year	|	[Gross margin]  low  15year	|
-|	28	|	low	|	5year	|	[Gross margin]  low  5year	|
-|	28	|	low	|	7year	|	[Gross margin]  low  7year	|
-|	28	|	low	|	10year	|	[Gross margin]  low  10year	|
-|	28	|	low	|	3year	|	[Gross margin]  low  3year	|
-|	28	|	low	|	1year	|	[Gross margin]  low  1year	|
-|	28	|	mean	|	15year	|	[Gross margin]  mean  15year	|
-|	28	|	mean	|	5year	|	[Gross margin]  mean  5year	|
-|	28	|	mean	|	7year	|	[Gross margin]  mean  7year	|
-|	28	|	mean	|	10year	|	[Gross margin]  mean  10year	|
-|	28	|	mean	|	3year	|	[Gross margin]  mean  3year	|
-|	28	|	mean	|	1year	|	[Gross margin]  mean  1year	|
-|	28	|	cagr	|	15year	|	[Gross margin]  cagr  15year	|
-|	28	|	cagr	|	5year	|	[Gross margin]  cagr  5year	|
-|	28	|	cagr	|	7year	|	[Gross margin]  cagr  7year	|
-|	28	|	cagr	|	10year	|	[Gross margin]  cagr  10year	|
-|	28	|	cagr	|	3year	|	[Gross margin]  cagr  3year	|
-|	28	|	cagr	|	1year	|	[Gross margin]  cagr  1year	|
-|	280	|	latest	|	last	|	[Real Estate]  occupancy rate	|
-|	281	|	latest	|	last	|	[Real Estate] net operating income million	|
-|	282	|	latest	|	last	|	[Real Estate] net operating income per share	|
-|	283	|	latest	|	last	|	[Real Estate] net operating margin	|
-|	284	|	latest	|	last	|	[Real Estate]  property profit million	|
-|	285	|	latest	|	last	|	[Real Estate]  property profit per share	|
-|	286	|	latest	|	last	|	[Real Estate]  property profit margin	|
-|	287	|	latest	|	last	|	[Real Estate]  nav discount	|
-|	288	|	latest	|	last	|	[Real Estate]  P / net operating	|
-|	289	|	latest	|	last	|	[Real Estate]  P / property profit	|
-|	29	|	high	|	15year	|	[Operating margin]  high  15year	|
-|	29	|	high	|	5year	|	[Operating margin]  high  5year	|
-|	29	|	high	|	7year	|	[Operating margin]  high  7year	|
-|	29	|	high	|	10year	|	[Operating margin]  high  10year	|
-|	29	|	high	|	3year	|	[Operating margin]  high  3year	|
-|	29	|	high	|	1year	|	[Operating margin]  high  1year	|
-|	29	|	latest	|	last	|	[Operating margin]  latest	|
-|	29	|	low	|	15year	|	[Operating margin]  low  15year	|
-|	29	|	low	|	5year	|	[Operating margin]  low  5year	|
-|	29	|	low	|	7year	|	[Operating margin]  low  7year	|
-|	29	|	low	|	10year	|	[Operating margin]  low  10year	|
-|	29	|	low	|	3year	|	[Operating margin]  low  3year	|
-|	29	|	low	|	1year	|	[Operating margin]  low  1year	|
-|	29	|	mean	|	15year	|	[Operating margin]  mean  15year	|
-|	29	|	mean	|	5year	|	[Operating margin]  mean  5year	|
-|	29	|	mean	|	7year	|	[Operating margin]  mean  7year	|
-|	29	|	mean	|	10year	|	[Operating margin]  mean  10year	|
-|	29	|	mean	|	3year	|	[Operating margin]  mean  3year	|
-|	29	|	mean	|	1year	|	[Operating margin]  mean  1year	|
-|	29	|	cagr	|	15year	|	[Operating margin]  cagr  15year	|
-|	29	|	cagr	|	5year	|	[Operating margin]  cagr  5year	|
-|	29	|	cagr	|	7year	|	[Operating margin]  cagr  7year	|
-|	29	|	cagr	|	10year	|	[Operating margin]  cagr  10year	|
-|	29	|	cagr	|	3year	|	[Operating margin]  cagr  3year	|
-|	29	|	cagr	|	1year	|	[Operating margin]  cagr  1year	|
-|	290	|	latest	|	last	|	[Banks]  C/I-Ratio	|
-|	291	|	latest	|	last	|	[Banks]  Credit losses	|
-|	292	|	latest	|	last	|	[Banks]  Common Equity Tier 1	|
-|	293	|	latest	|	last	|	[Banks]  Tier 1 capital	|
-|	294	|	latest	|	last	|	[Banks]  Capital adequacy	|
-|	295	|	latest	|	last	|	[Banks]  Deposits / Lendings	|
-|	296	|	latest	|	last	|	[Banks]  Liquidity Coverage Ratio (LCR)	|
-|	3	|	high	|	15year	|	[P/S]  high  15year	|
-|	3	|	high	|	5year	|	[P/S]  high  5year	|
-|	3	|	high	|	7year	|	[P/S]  high  7year	|
-|	3	|	high	|	10year	|	[P/S]  high  10year	|
-|	3	|	high	|	3year	|	[P/S]  high  3year	|
-|	3	|	high	|	1year	|	[P/S]  high  1year	|
-|	3	|	latest	|	last	|	[P/S]  latest	|
-|	3	|	low	|	15year	|	[P/S]  low  15year	|
-|	3	|	low	|	5year	|	[P/S]  low  5year	|
-|	3	|	low	|	7year	|	[P/S]  low  7year	|
-|	3	|	low	|	10year	|	[P/S]  low  10year	|
-|	3	|	low	|	3year	|	[P/S]  low  3year	|
-|	3	|	low	|	1year	|	[P/S]  low  1year	|
-|	3	|	mean	|	15year	|	[P/S]  mean  15year	|
-|	3	|	mean	|	5year	|	[P/S]  mean  5year	|
-|	3	|	mean	|	7year	|	[P/S]  mean  7year	|
-|	3	|	mean	|	10year	|	[P/S]  mean  10year	|
-|	3	|	mean	|	3year	|	[P/S]  mean  3year	|
-|	3	|	mean	|	1year	|	[P/S]  mean  1year	|
-|	3	|	cagr	|	15year	|	[P/S]  cagr  15year	|
-|	3	|	cagr	|	5year	|	[P/S]  cagr  5year	|
-|	3	|	cagr	|	7year	|	[P/S]  cagr  7year	|
-|	3	|	cagr	|	10year	|	[P/S]  cagr  10year	|
-|	3	|	cagr	|	3year	|	[P/S]  cagr  3year	|
-|	3	|	cagr	|	1year	|	[P/S]  cagr  1year	|
-|	30	|	high	|	15year	|	[Profit margin]  high  15year	|
-|	30	|	high	|	5year	|	[Profit margin]  high  5year	|
-|	30	|	high	|	7year	|	[Profit margin]  high  7year	|
-|	30	|	high	|	10year	|	[Profit margin]  high  10year	|
-|	30	|	high	|	3year	|	[Profit margin]  high  3year	|
-|	30	|	high	|	1year	|	[Profit margin]  high  1year	|
-|	30	|	latest	|	last	|	[Profit margin]  latest	|
-|	30	|	low	|	15year	|	[Profit margin]  low  15year	|
-|	30	|	low	|	5year	|	[Profit margin]  low  5year	|
-|	30	|	low	|	7year	|	[Profit margin]  low  7year	|
-|	30	|	low	|	10year	|	[Profit margin]  low  10year	|
-|	30	|	low	|	3year	|	[Profit margin]  low  3year	|
-|	30	|	low	|	1year	|	[Profit margin]  low  1year	|
-|	30	|	mean	|	15year	|	[Profit margin]  mean  15year	|
-|	30	|	mean	|	5year	|	[Profit margin]  mean  5year	|
-|	30	|	mean	|	7year	|	[Profit margin]  mean  7year	|
-|	30	|	mean	|	10year	|	[Profit margin]  mean  10year	|
-|	30	|	mean	|	3year	|	[Profit margin]  mean  3year	|
-|	30	|	mean	|	1year	|	[Profit margin]  mean  1year	|
-|	30	|	cagr	|	15year	|	[Profit margin]  cagr  15year	|
-|	30	|	cagr	|	5year	|	[Profit margin]  cagr  5year	|
-|	30	|	cagr	|	7year	|	[Profit margin]  cagr  7year	|
-|	30	|	cagr	|	10year	|	[Profit margin]  cagr  10year	|
-|	30	|	cagr	|	3year	|	[Profit margin]  cagr  3year	|
-|	30	|	cagr	|	1year	|	[Profit margin]  cagr  1year	|
-|	31	|	high	|	15year	|	[FCF margin]  high  15year	|
-|	31	|	high	|	5year	|	[FCF margin]  high  5year	|
-|	31	|	high	|	7year	|	[FCF margin]  high  7year	|
-|	31	|	high	|	10year	|	[FCF margin]  high  10year	|
-|	31	|	high	|	3year	|	[FCF margin]  high  3year	|
-|	31	|	high	|	1year	|	[FCF margin]  high  1year	|
-|	31	|	latest	|	last	|	[FCF margin]  latest	|
-|	31	|	low	|	15year	|	[FCF margin]  low  15year	|
-|	31	|	low	|	5year	|	[FCF margin]  low  5year	|
-|	31	|	low	|	7year	|	[FCF margin]  low  7year	|
-|	31	|	low	|	10year	|	[FCF margin]  low  10year	|
-|	31	|	low	|	3year	|	[FCF margin]  low  3year	|
-|	31	|	low	|	1year	|	[FCF margin]  low  1year	|
-|	31	|	mean	|	15year	|	[FCF margin]  mean  15year	|
-|	31	|	mean	|	5year	|	[FCF margin]  mean  5year	|
-|	31	|	mean	|	7year	|	[FCF margin]  mean  7year	|
-|	31	|	mean	|	10year	|	[FCF margin]  mean  10year	|
-|	31	|	mean	|	3year	|	[FCF margin]  mean  3year	|
-|	31	|	mean	|	1year	|	[FCF margin]  mean  1year	|
-|	31	|	cagr	|	15year	|	[FCF margin]  cagr  15year	|
-|	31	|	cagr	|	5year	|	[FCF margin]  cagr  5year	|
-|	31	|	cagr	|	7year	|	[FCF margin]  cagr  7year	|
-|	31	|	cagr	|	10year	|	[FCF margin]  cagr  10year	|
-|	31	|	cagr	|	3year	|	[FCF margin]  cagr  3year	|
-|	31	|	cagr	|	1year	|	[FCF margin]  cagr  1year	|
-|	32	|	high	|	15year	|	[EBITDA margin]  high  15year	|
-|	32	|	high	|	5year	|	[EBITDA margin]  high  5year	|
-|	32	|	high	|	7year	|	[EBITDA margin]  high  7year	|
-|	32	|	high	|	10year	|	[EBITDA margin]  high  10year	|
-|	32	|	high	|	3year	|	[EBITDA margin]  high  3year	|
-|	32	|	high	|	1year	|	[EBITDA margin]  high  1year	|
-|	32	|	latest	|	last	|	[EBITDA margin]  latest	|
-|	32	|	low	|	15year	|	[EBITDA margin]  low  15year	|
-|	32	|	low	|	5year	|	[EBITDA margin]  low  5year	|
-|	32	|	low	|	7year	|	[EBITDA margin]  low  7year	|
-|	32	|	low	|	10year	|	[EBITDA margin]  low  10year	|
-|	32	|	low	|	3year	|	[EBITDA margin]  low  3year	|
-|	32	|	low	|	1year	|	[EBITDA margin]  low  1year	|
-|	32	|	mean	|	15year	|	[EBITDA margin]  mean  15year	|
-|	32	|	mean	|	5year	|	[EBITDA margin]  mean  5year	|
-|	32	|	mean	|	7year	|	[EBITDA margin]  mean  7year	|
-|	32	|	mean	|	10year	|	[EBITDA margin]  mean  10year	|
-|	32	|	mean	|	3year	|	[EBITDA margin]  mean  3year	|
-|	32	|	mean	|	1year	|	[EBITDA margin]  mean  1year	|
-|	32	|	cagr	|	15year	|	[EBITDA margin]  cagr  15year	|
-|	32	|	cagr	|	5year	|	[EBITDA margin]  cagr  5year	|
-|	32	|	cagr	|	7year	|	[EBITDA margin]  cagr  7year	|
-|	32	|	cagr	|	10year	|	[EBITDA margin]  cagr  10year	|
-|	32	|	cagr	|	3year	|	[EBITDA margin]  cagr  3year	|
-|	32	|	cagr	|	1year	|	[EBITDA margin]  cagr  1year	|
-|	33	|	high	|	15year	|	[Return on Equity ]  high  15year	|
-|	33	|	high	|	5year	|	[Return on Equity ]  high  5year	|
-|	33	|	high	|	7year	|	[Return on Equity ]  high  7year	|
-|	33	|	high	|	10year	|	[Return on Equity ]  high  10year	|
-|	33	|	high	|	3year	|	[Return on Equity ]  high  3year	|
-|	33	|	high	|	1year	|	[Return on Equity ]  high  1year	|
-|	33	|	latest	|	last	|	[Return on Equity ]  latest	|
-|	33	|	low	|	15year	|	[Return on Equity ]  low  15year	|
-|	33	|	low	|	5year	|	[Return on Equity ]  low  5year	|
-|	33	|	low	|	7year	|	[Return on Equity ]  low  7year	|
-|	33	|	low	|	10year	|	[Return on Equity ]  low  10year	|
-|	33	|	low	|	3year	|	[Return on Equity ]  low  3year	|
-|	33	|	low	|	1year	|	[Return on Equity ]  low  1year	|
-|	33	|	mean	|	15year	|	[Return on Equity ]  mean  15year	|
-|	33	|	mean	|	5year	|	[Return on Equity ]  mean  5year	|
-|	33	|	mean	|	7year	|	[Return on Equity ]  mean  7year	|
-|	33	|	mean	|	10year	|	[Return on Equity ]  mean  10year	|
-|	33	|	mean	|	3year	|	[Return on Equity ]  mean  3year	|
-|	33	|	mean	|	1year	|	[Return on Equity ]  mean  1year	|
-|	33	|	cagr	|	15year	|	[Return on Equity ]  cagr  15year	|
-|	33	|	cagr	|	5year	|	[Return on Equity ]  cagr  5year	|
-|	33	|	cagr	|	7year	|	[Return on Equity ]  cagr  7year	|
-|	33	|	cagr	|	10year	|	[Return on Equity ]  cagr  10year	|
-|	33	|	cagr	|	3year	|	[Return on Equity ]  cagr  3year	|
-|	33	|	cagr	|	1year	|	[Return on Equity ]  cagr  1year	|
-|	34	|	high	|	15year	|	[Return on Assets]  high  15year	|
-|	34	|	high	|	5year	|	[Return on Assets]  high  5year	|
-|	34	|	high	|	7year	|	[Return on Assets]  high  7year	|
-|	34	|	high	|	10year	|	[Return on Assets]  high  10year	|
-|	34	|	high	|	3year	|	[Return on Assets]  high  3year	|
-|	34	|	high	|	1year	|	[Return on Assets]  high  1year	|
-|	34	|	latest	|	last	|	[Return on Assets]  latest	|
-|	34	|	low	|	15year	|	[Return on Assets]  low  15year	|
-|	34	|	low	|	5year	|	[Return on Assets]  low  5year	|
-|	34	|	low	|	7year	|	[Return on Assets]  low  7year	|
-|	34	|	low	|	10year	|	[Return on Assets]  low  10year	|
-|	34	|	low	|	3year	|	[Return on Assets]  low  3year	|
-|	34	|	low	|	1year	|	[Return on Assets]  low  1year	|
-|	34	|	mean	|	15year	|	[Return on Assets]  mean  15year	|
-|	34	|	mean	|	5year	|	[Return on Assets]  mean  5year	|
-|	34	|	mean	|	7year	|	[Return on Assets]  mean  7year	|
-|	34	|	mean	|	10year	|	[Return on Assets]  mean  10year	|
-|	34	|	mean	|	3year	|	[Return on Assets]  mean  3year	|
-|	34	|	mean	|	1year	|	[Return on Assets]  mean  1year	|
-|	34	|	cagr	|	15year	|	[Return on Assets]  cagr  15year	|
-|	34	|	cagr	|	5year	|	[Return on Assets]  cagr  5year	|
-|	34	|	cagr	|	7year	|	[Return on Assets]  cagr  7year	|
-|	34	|	cagr	|	10year	|	[Return on Assets]  cagr  10year	|
-|	34	|	cagr	|	3year	|	[Return on Assets]  cagr  3year	|
-|	34	|	cagr	|	1year	|	[Return on Assets]  cagr  1year	|
-|	35	|	high	|	15year	|	[Return on tangible assets ]  high  15year	|
-|	35	|	high	|	5year	|	[Return on tangible assets ]  high  5year	|
-|	35	|	high	|	7year	|	[Return on tangible assets ]  high  7year	|
-|	35	|	high	|	10year	|	[Return on tangible assets ]  high  10year	|
-|	35	|	high	|	3year	|	[Return on tangible assets ]  high  3year	|
-|	35	|	high	|	1year	|	[Return on tangible assets ]  high  1year	|
-|	35	|	latest	|	last	|	[Return on tangible assets ]  latest	|
-|	35	|	low	|	15year	|	[Return on tangible assets ]  low  15year	|
-|	35	|	low	|	5year	|	[Return on tangible assets ]  low  5year	|
-|	35	|	low	|	7year	|	[Return on tangible assets ]  low  7year	|
-|	35	|	low	|	10year	|	[Return on tangible assets ]  low  10year	|
-|	35	|	low	|	3year	|	[Return on tangible assets ]  low  3year	|
-|	35	|	low	|	1year	|	[Return on tangible assets ]  low  1year	|
-|	35	|	mean	|	15year	|	[Return on tangible assets ]  mean  15year	|
-|	35	|	mean	|	5year	|	[Return on tangible assets ]  mean  5year	|
-|	35	|	mean	|	7year	|	[Return on tangible assets ]  mean  7year	|
-|	35	|	mean	|	10year	|	[Return on tangible assets ]  mean  10year	|
-|	35	|	mean	|	3year	|	[Return on tangible assets ]  mean  3year	|
-|	35	|	mean	|	1year	|	[Return on tangible assets ]  mean  1year	|
-|	35	|	cagr	|	15year	|	[Return on tangible assets ]  cagr  15year	|
-|	35	|	cagr	|	5year	|	[Return on tangible assets ]  cagr  5year	|
-|	35	|	cagr	|	7year	|	[Return on tangible assets ]  cagr  7year	|
-|	35	|	cagr	|	10year	|	[Return on tangible assets ]  cagr  10year	|
-|	35	|	cagr	|	3year	|	[Return on tangible assets ]  cagr  3year	|
-|	35	|	cagr	|	1year	|	[Return on tangible assets ]  cagr  1year	|
-|	36	|	high	|	15year	|	[Return on Capital]  high  15year	|
-|	36	|	high	|	5year	|	[Return on Capital]  high  5year	|
-|	36	|	high	|	7year	|	[Return on Capital]  high  7year	|
-|	36	|	high	|	10year	|	[Return on Capital]  high  10year	|
-|	36	|	high	|	3year	|	[Return on Capital]  high  3year	|
-|	36	|	high	|	1year	|	[Return on Capital]  high  1year	|
-|	36	|	latest	|	last	|	[Return on Capital]  latest	|
-|	36	|	low	|	15year	|	[Return on Capital]  low  15year	|
-|	36	|	low	|	5year	|	[Return on Capital]  low  5year	|
-|	36	|	low	|	7year	|	[Return on Capital]  low  7year	|
-|	36	|	low	|	10year	|	[Return on Capital]  low  10year	|
-|	36	|	low	|	3year	|	[Return on Capital]  low  3year	|
-|	36	|	low	|	1year	|	[Return on Capital]  low  1year	|
-|	36	|	mean	|	15year	|	[Return on Capital]  mean  15year	|
-|	36	|	mean	|	5year	|	[Return on Capital]  mean  5year	|
-|	36	|	mean	|	7year	|	[Return on Capital]  mean  7year	|
-|	36	|	mean	|	10year	|	[Return on Capital]  mean  10year	|
-|	36	|	mean	|	3year	|	[Return on Capital]  mean  3year	|
-|	36	|	mean	|	1year	|	[Return on Capital]  mean  1year	|
-|	36	|	cagr	|	15year	|	[Return on Capital]  cagr  15year	|
-|	36	|	cagr	|	5year	|	[Return on Capital]  cagr  5year	|
-|	36	|	cagr	|	7year	|	[Return on Capital]  cagr  7year	|
-|	36	|	cagr	|	10year	|	[Return on Capital]  cagr  10year	|
-|	36	|	cagr	|	3year	|	[Return on Capital]  cagr  3year	|
-|	36	|	cagr	|	1year	|	[Return on Capital]  cagr  1year	|
-|	37	|	high	|	15year	|	[Return on Invested capital]  high  15year	|
-|	37	|	high	|	5year	|	[Return on Invested capital]  high  5year	|
-|	37	|	high	|	7year	|	[Return on Invested capital]  high  7year	|
-|	37	|	high	|	10year	|	[Return on Invested capital]  high  10year	|
-|	37	|	high	|	3year	|	[Return on Invested capital]  high  3year	|
-|	37	|	high	|	1year	|	[Return on Invested capital]  high  1year	|
-|	37	|	latest	|	last	|	[Return on Invested capital]  latest	|
-|	37	|	low	|	15year	|	[Return on Invested capital]  low  15year	|
-|	37	|	low	|	5year	|	[Return on Invested capital]  low  5year	|
-|	37	|	low	|	7year	|	[Return on Invested capital]  low  7year	|
-|	37	|	low	|	10year	|	[Return on Invested capital]  low  10year	|
-|	37	|	low	|	3year	|	[Return on Invested capital]  low  3year	|
-|	37	|	low	|	1year	|	[Return on Invested capital]  low  1year	|
-|	37	|	mean	|	15year	|	[Return on Invested capital]  mean  15year	|
-|	37	|	mean	|	5year	|	[Return on Invested capital]  mean  5year	|
-|	37	|	mean	|	7year	|	[Return on Invested capital]  mean  7year	|
-|	37	|	mean	|	10year	|	[Return on Invested capital]  mean  10year	|
-|	37	|	mean	|	3year	|	[Return on Invested capital]  mean  3year	|
-|	37	|	mean	|	1year	|	[Return on Invested capital]  mean  1year	|
-|	37	|	cagr	|	15year	|	[Return on Invested capital]  cagr  15year	|
-|	37	|	cagr	|	5year	|	[Return on Invested capital]  cagr  5year	|
-|	37	|	cagr	|	7year	|	[Return on Invested capital]  cagr  7year	|
-|	37	|	cagr	|	10year	|	[Return on Invested capital]  cagr  10year	|
-|	37	|	cagr	|	3year	|	[Return on Invested capital]  cagr  3year	|
-|	37	|	cagr	|	1year	|	[Return on Invested capital]  cagr  1year	|
-|	38	|	high	|	15year	|	[Assets Turnover]  high  15year	|
-|	38	|	high	|	5year	|	[Assets Turnover]  high  5year	|
-|	38	|	high	|	7year	|	[Assets Turnover]  high  7year	|
-|	38	|	high	|	10year	|	[Assets Turnover]  high  10year	|
-|	38	|	high	|	3year	|	[Assets Turnover]  high  3year	|
-|	38	|	high	|	1year	|	[Assets Turnover]  high  1year	|
-|	38	|	latest	|	last	|	[Assets Turnover]  latest	|
-|	38	|	low	|	15year	|	[Assets Turnover]  low  15year	|
-|	38	|	low	|	5year	|	[Assets Turnover]  low  5year	|
-|	38	|	low	|	7year	|	[Assets Turnover]  low  7year	|
-|	38	|	low	|	10year	|	[Assets Turnover]  low  10year	|
-|	38	|	low	|	3year	|	[Assets Turnover]  low  3year	|
-|	38	|	low	|	1year	|	[Assets Turnover]  low  1year	|
-|	38	|	mean	|	15year	|	[Assets Turnover]  mean  15year	|
-|	38	|	mean	|	5year	|	[Assets Turnover]  mean  5year	|
-|	38	|	mean	|	7year	|	[Assets Turnover]  mean  7year	|
-|	38	|	mean	|	10year	|	[Assets Turnover]  mean  10year	|
-|	38	|	mean	|	3year	|	[Assets Turnover]  mean  3year	|
-|	38	|	mean	|	1year	|	[Assets Turnover]  mean  1year	|
-|	38	|	cagr	|	15year	|	[Assets Turnover]  cagr  15year	|
-|	38	|	cagr	|	5year	|	[Assets Turnover]  cagr  5year	|
-|	38	|	cagr	|	7year	|	[Assets Turnover]  cagr  7year	|
-|	38	|	cagr	|	10year	|	[Assets Turnover]  cagr  10year	|
-|	38	|	cagr	|	3year	|	[Assets Turnover]  cagr  3year	|
-|	38	|	cagr	|	1year	|	[Assets Turnover]  cagr  1year	|
-|	39	|	high	|	15year	|	[Equity ratio]  high  15year	|
-|	39	|	high	|	5year	|	[Equity ratio]  high  5year	|
-|	39	|	high	|	7year	|	[Equity ratio]  high  7year	|
-|	39	|	high	|	10year	|	[Equity ratio]  high  10year	|
-|	39	|	high	|	3year	|	[Equity ratio]  high  3year	|
-|	39	|	high	|	1year	|	[Equity ratio]  high  1year	|
-|	39	|	latest	|	last	|	[Equity ratio]  latest	|
-|	39	|	low	|	15year	|	[Equity ratio]  low  15year	|
-|	39	|	low	|	5year	|	[Equity ratio]  low  5year	|
-|	39	|	low	|	7year	|	[Equity ratio]  low  7year	|
-|	39	|	low	|	10year	|	[Equity ratio]  low  10year	|
-|	39	|	low	|	3year	|	[Equity ratio]  low  3year	|
-|	39	|	low	|	1year	|	[Equity ratio]  low  1year	|
-|	39	|	mean	|	15year	|	[Equity ratio]  mean  15year	|
-|	39	|	mean	|	5year	|	[Equity ratio]  mean  5year	|
-|	39	|	mean	|	7year	|	[Equity ratio]  mean  7year	|
-|	39	|	mean	|	10year	|	[Equity ratio]  mean  10year	|
-|	39	|	mean	|	3year	|	[Equity ratio]  mean  3year	|
-|	39	|	mean	|	1year	|	[Equity ratio]  mean  1year	|
-|	39	|	cagr	|	15year	|	[Equity ratio]  cagr  15year	|
-|	39	|	cagr	|	5year	|	[Equity ratio]  cagr  5year	|
-|	39	|	cagr	|	7year	|	[Equity ratio]  cagr  7year	|
-|	39	|	cagr	|	10year	|	[Equity ratio]  cagr  10year	|
-|	39	|	cagr	|	3year	|	[Equity ratio]  cagr  3year	|
-|	39	|	cagr	|	1year	|	[Equity ratio]  cagr  1year	|
-|	4	|	high	|	15year	|	[P/B]  high  15year	|
-|	4	|	high	|	5year	|	[P/B]  high  5year	|
-|	4	|	high	|	7year	|	[P/B]  high  7year	|
-|	4	|	high	|	10year	|	[P/B]  high  10year	|
-|	4	|	high	|	3year	|	[P/B]  high  3year	|
-|	4	|	high	|	1year	|	[P/B]  high  1year	|
-|	4	|	latest	|	last	|	[P/B]  latest	|
-|	4	|	low	|	15year	|	[P/B]  low  15year	|
-|	4	|	low	|	5year	|	[P/B]  low  5year	|
-|	4	|	low	|	7year	|	[P/B]  low  7year	|
-|	4	|	low	|	10year	|	[P/B]  low  10year	|
-|	4	|	low	|	3year	|	[P/B]  low  3year	|
-|	4	|	low	|	1year	|	[P/B]  low  1year	|
-|	4	|	mean	|	15year	|	[P/B]  mean  15year	|
-|	4	|	mean	|	5year	|	[P/B]  mean  5year	|
-|	4	|	mean	|	7year	|	[P/B]  mean  7year	|
-|	4	|	mean	|	10year	|	[P/B]  mean  10year	|
-|	4	|	mean	|	3year	|	[P/B]  mean  3year	|
-|	4	|	mean	|	1year	|	[P/B]  mean  1year	|
-|	4	|	cagr	|	15year	|	[P/B]  cagr  15year	|
-|	4	|	cagr	|	5year	|	[P/B]  cagr  5year	|
-|	4	|	cagr	|	7year	|	[P/B]  cagr  7year	|
-|	4	|	cagr	|	10year	|	[P/B]  cagr  10year	|
-|	4	|	cagr	|	3year	|	[P/B]  cagr  3year	|
-|	4	|	cagr	|	1year	|	[P/B]  cagr  1year	|
-|	40	|	high	|	15year	|	[Debt to Equity]  high  15year	|
-|	40	|	high	|	5year	|	[Debt to Equity]  high  5year	|
-|	40	|	high	|	7year	|	[Debt to Equity]  high  7year	|
-|	40	|	high	|	10year	|	[Debt to Equity]  high  10year	|
-|	40	|	high	|	3year	|	[Debt to Equity]  high  3year	|
-|	40	|	high	|	1year	|	[Debt to Equity]  high  1year	|
-|	40	|	latest	|	last	|	[Debt to Equity]  latest	|
-|	40	|	low	|	15year	|	[Debt to Equity]  low  15year	|
-|	40	|	low	|	5year	|	[Debt to Equity]  low  5year	|
-|	40	|	low	|	7year	|	[Debt to Equity]  low  7year	|
-|	40	|	low	|	10year	|	[Debt to Equity]  low  10year	|
-|	40	|	low	|	3year	|	[Debt to Equity]  low  3year	|
-|	40	|	low	|	1year	|	[Debt to Equity]  low  1year	|
-|	40	|	mean	|	15year	|	[Debt to Equity]  mean  15year	|
-|	40	|	mean	|	5year	|	[Debt to Equity]  mean  5year	|
-|	40	|	mean	|	7year	|	[Debt to Equity]  mean  7year	|
-|	40	|	mean	|	10year	|	[Debt to Equity]  mean  10year	|
-|	40	|	mean	|	3year	|	[Debt to Equity]  mean  3year	|
-|	40	|	mean	|	1year	|	[Debt to Equity]  mean  1year	|
-|	40	|	cagr	|	15year	|	[Debt to Equity]  cagr  15year	|
-|	40	|	cagr	|	5year	|	[Debt to Equity]  cagr  5year	|
-|	40	|	cagr	|	7year	|	[Debt to Equity]  cagr  7year	|
-|	40	|	cagr	|	10year	|	[Debt to Equity]  cagr  10year	|
-|	40	|	cagr	|	3year	|	[Debt to Equity]  cagr  3year	|
-|	40	|	cagr	|	1year	|	[Debt to Equity]  cagr  1year	|
-|	41	|	high	|	15year	|	[Net Debt]  high  15year	|
-|	41	|	high	|	5year	|	[Net Debt]  high  5year	|
-|	41	|	high	|	7year	|	[Net Debt]  high  7year	|
-|	41	|	high	|	10year	|	[Net Debt]  high  10year	|
-|	41	|	high	|	3year	|	[Net Debt]  high  3year	|
-|	41	|	high	|	1year	|	[Net Debt]  high  1year	|
-|	41	|	latest	|	last	|	[Net Debt]  latest	|
-|	41	|	low	|	15year	|	[Net Debt]  low  15year	|
-|	41	|	low	|	5year	|	[Net Debt]  low  5year	|
-|	41	|	low	|	7year	|	[Net Debt]  low  7year	|
-|	41	|	low	|	10year	|	[Net Debt]  low  10year	|
-|	41	|	low	|	3year	|	[Net Debt]  low  3year	|
-|	41	|	low	|	1year	|	[Net Debt]  low  1year	|
-|	41	|	mean	|	15year	|	[Net Debt]  mean  15year	|
-|	41	|	mean	|	5year	|	[Net Debt]  mean  5year	|
-|	41	|	mean	|	7year	|	[Net Debt]  mean  7year	|
-|	41	|	mean	|	10year	|	[Net Debt]  mean  10year	|
-|	41	|	mean	|	3year	|	[Net Debt]  mean  3year	|
-|	41	|	mean	|	1year	|	[Net Debt]  mean  1year	|
-|	41	|	cagr	|	15year	|	[Net Debt]  cagr  15year	|
-|	41	|	cagr	|	5year	|	[Net Debt]  cagr  5year	|
-|	41	|	cagr	|	7year	|	[Net Debt]  cagr  7year	|
-|	41	|	cagr	|	10year	|	[Net Debt]  cagr  10year	|
-|	41	|	cagr	|	3year	|	[Net Debt]  cagr  3year	|
-|	41	|	cagr	|	1year	|	[Net Debt]  cagr  1year	|
-|	42	|	high	|	15year	|	[Net Debt / EBITDA]  high  15year	|
-|	42	|	high	|	5year	|	[Net Debt / EBITDA]  high  5year	|
-|	42	|	high	|	7year	|	[Net Debt / EBITDA]  high  7year	|
-|	42	|	high	|	10year	|	[Net Debt / EBITDA]  high  10year	|
-|	42	|	high	|	3year	|	[Net Debt / EBITDA]  high  3year	|
-|	42	|	high	|	1year	|	[Net Debt / EBITDA]  high  1year	|
-|	42	|	latest	|	last	|	[Net Debt / EBITDA]  latest	|
-|	42	|	low	|	15year	|	[Net Debt / EBITDA]  low  15year	|
-|	42	|	low	|	5year	|	[Net Debt / EBITDA]  low  5year	|
-|	42	|	low	|	7year	|	[Net Debt / EBITDA]  low  7year	|
-|	42	|	low	|	10year	|	[Net Debt / EBITDA]  low  10year	|
-|	42	|	low	|	3year	|	[Net Debt / EBITDA]  low  3year	|
-|	42	|	low	|	1year	|	[Net Debt / EBITDA]  low  1year	|
-|	42	|	mean	|	15year	|	[Net Debt / EBITDA]  mean  15year	|
-|	42	|	mean	|	5year	|	[Net Debt / EBITDA]  mean  5year	|
-|	42	|	mean	|	7year	|	[Net Debt / EBITDA]  mean  7year	|
-|	42	|	mean	|	10year	|	[Net Debt / EBITDA]  mean  10year	|
-|	42	|	mean	|	3year	|	[Net Debt / EBITDA]  mean  3year	|
-|	42	|	mean	|	1year	|	[Net Debt / EBITDA]  mean  1year	|
-|	42	|	cagr	|	15year	|	[Net Debt / EBITDA]  cagr  15year	|
-|	42	|	cagr	|	5year	|	[Net Debt / EBITDA]  cagr  5year	|
-|	42	|	cagr	|	7year	|	[Net Debt / EBITDA]  cagr  7year	|
-|	42	|	cagr	|	10year	|	[Net Debt / EBITDA]  cagr  10year	|
-|	42	|	cagr	|	3year	|	[Net Debt / EBITDA]  cagr  3year	|
-|	42	|	cagr	|	1year	|	[Net Debt / EBITDA]  cagr  1year	|
-|	44	|	high	|	15year	|	[Current ratio]  high  15year	|
-|	44	|	high	|	5year	|	[Current ratio]  high  5year	|
-|	44	|	high	|	7year	|	[Current ratio]  high  7year	|
-|	44	|	high	|	10year	|	[Current ratio]  high  10year	|
-|	44	|	high	|	3year	|	[Current ratio]  high  3year	|
-|	44	|	high	|	1year	|	[Current ratio]  high  1year	|
-|	44	|	latest	|	last	|	[Current ratio]  latest	|
-|	44	|	low	|	15year	|	[Current ratio]  low  15year	|
-|	44	|	low	|	5year	|	[Current ratio]  low  5year	|
-|	44	|	low	|	7year	|	[Current ratio]  low  7year	|
-|	44	|	low	|	10year	|	[Current ratio]  low  10year	|
-|	44	|	low	|	3year	|	[Current ratio]  low  3year	|
-|	44	|	low	|	1year	|	[Current ratio]  low  1year	|
-|	44	|	mean	|	15year	|	[Current ratio]  mean  15year	|
-|	44	|	mean	|	5year	|	[Current ratio]  mean  5year	|
-|	44	|	mean	|	7year	|	[Current ratio]  mean  7year	|
-|	44	|	mean	|	10year	|	[Current ratio]  mean  10year	|
-|	44	|	mean	|	3year	|	[Current ratio]  mean  3year	|
-|	44	|	mean	|	1year	|	[Current ratio]  mean  1year	|
-|	44	|	cagr	|	15year	|	[Current ratio]  cagr  15year	|
-|	44	|	cagr	|	5year	|	[Current ratio]  cagr  5year	|
-|	44	|	cagr	|	7year	|	[Current ratio]  cagr  7year	|
-|	44	|	cagr	|	10year	|	[Current ratio]  cagr  10year	|
-|	44	|	cagr	|	3year	|	[Current ratio]  cagr  3year	|
-|	44	|	cagr	|	1year	|	[Current ratio]  cagr  1year	|
-|	45	|	high	|	15year	|	[W.Cap/N.C.liab.]  high  15year	|
-|	45	|	high	|	5year	|	[W.Cap/N.C.liab.]  high  5year	|
-|	45	|	high	|	7year	|	[W.Cap/N.C.liab.]  high  7year	|
-|	45	|	high	|	10year	|	[W.Cap/N.C.liab.]  high  10year	|
-|	45	|	high	|	3year	|	[W.Cap/N.C.liab.]  high  3year	|
-|	45	|	high	|	1year	|	[W.Cap/N.C.liab.]  high  1year	|
-|	45	|	latest	|	last	|	[W.Cap/N.C.liab.]  latest	|
-|	45	|	low	|	15year	|	[W.Cap/N.C.liab.]  low  15year	|
-|	45	|	low	|	5year	|	[W.Cap/N.C.liab.]  low  5year	|
-|	45	|	low	|	7year	|	[W.Cap/N.C.liab.]  low  7year	|
-|	45	|	low	|	10year	|	[W.Cap/N.C.liab.]  low  10year	|
-|	45	|	low	|	3year	|	[W.Cap/N.C.liab.]  low  3year	|
-|	45	|	low	|	1year	|	[W.Cap/N.C.liab.]  low  1year	|
-|	45	|	mean	|	15year	|	[W.Cap/N.C.liab.]  mean  15year	|
-|	45	|	mean	|	5year	|	[W.Cap/N.C.liab.]  mean  5year	|
-|	45	|	mean	|	7year	|	[W.Cap/N.C.liab.]  mean  7year	|
-|	45	|	mean	|	10year	|	[W.Cap/N.C.liab.]  mean  10year	|
-|	45	|	mean	|	3year	|	[W.Cap/N.C.liab.]  mean  3year	|
-|	45	|	mean	|	1year	|	[W.Cap/N.C.liab.]  mean  1year	|
-|	45	|	cagr	|	15year	|	[W.Cap/N.C.liab.]  cagr  15year	|
-|	45	|	cagr	|	5year	|	[W.Cap/N.C.liab.]  cagr  5year	|
-|	45	|	cagr	|	7year	|	[W.Cap/N.C.liab.]  cagr  7year	|
-|	45	|	cagr	|	10year	|	[W.Cap/N.C.liab.]  cagr  10year	|
-|	45	|	cagr	|	3year	|	[W.Cap/N.C.liab.]  cagr  3year	|
-|	45	|	cagr	|	1year	|	[W.Cap/N.C.liab.]  cagr  1year	|
-|	46	|	high	|	15year	|	[Cash-%]  high  15year	|
-|	46	|	high	|	5year	|	[Cash-%]  high  5year	|
-|	46	|	high	|	7year	|	[Cash-%]  high  7year	|
-|	46	|	high	|	10year	|	[Cash-%]  high  10year	|
-|	46	|	high	|	3year	|	[Cash-%]  high  3year	|
-|	46	|	high	|	1year	|	[Cash-%]  high  1year	|
-|	46	|	latest	|	last	|	[Cash-%]  latest	|
-|	46	|	low	|	15year	|	[Cash-%]  low  15year	|
-|	46	|	low	|	5year	|	[Cash-%]  low  5year	|
-|	46	|	low	|	7year	|	[Cash-%]  low  7year	|
-|	46	|	low	|	10year	|	[Cash-%]  low  10year	|
-|	46	|	low	|	3year	|	[Cash-%]  low  3year	|
-|	46	|	low	|	1year	|	[Cash-%]  low  1year	|
-|	46	|	mean	|	15year	|	[Cash-%]  mean  15year	|
-|	46	|	mean	|	5year	|	[Cash-%]  mean  5year	|
-|	46	|	mean	|	7year	|	[Cash-%]  mean  7year	|
-|	46	|	mean	|	10year	|	[Cash-%]  mean  10year	|
-|	46	|	mean	|	3year	|	[Cash-%]  mean  3year	|
-|	46	|	mean	|	1year	|	[Cash-%]  mean  1year	|
-|	46	|	cagr	|	15year	|	[Cash-%]  cagr  15year	|
-|	46	|	cagr	|	5year	|	[Cash-%]  cagr  5year	|
-|	46	|	cagr	|	7year	|	[Cash-%]  cagr  7year	|
-|	46	|	cagr	|	10year	|	[Cash-%]  cagr  10year	|
-|	46	|	cagr	|	3year	|	[Cash-%]  cagr  3year	|
-|	46	|	cagr	|	1year	|	[Cash-%]  cagr  1year	|
-|	49	|	high	|	15year	|	[Enterprise Value]  high  15year	|
-|	49	|	high	|	5year	|	[Enterprise Value]  high  5year	|
-|	49	|	high	|	7year	|	[Enterprise Value]  high  7year	|
-|	49	|	high	|	10year	|	[Enterprise Value]  high  10year	|
-|	49	|	high	|	3year	|	[Enterprise Value]  high  3year	|
-|	49	|	high	|	1year	|	[Enterprise Value]  high  1year	|
-|	49	|	latest	|	last	|	[Enterprise Value]  latest	|
-|	49	|	low	|	15year	|	[Enterprise Value]  low  15year	|
-|	49	|	low	|	5year	|	[Enterprise Value]  low  5year	|
-|	49	|	low	|	7year	|	[Enterprise Value]  low  7year	|
-|	49	|	low	|	10year	|	[Enterprise Value]  low  10year	|
-|	49	|	low	|	3year	|	[Enterprise Value]  low  3year	|
-|	49	|	low	|	1year	|	[Enterprise Value]  low  1year	|
-|	49	|	mean	|	15year	|	[Enterprise Value]  mean  15year	|
-|	49	|	mean	|	5year	|	[Enterprise Value]  mean  5year	|
-|	49	|	mean	|	7year	|	[Enterprise Value]  mean  7year	|
-|	49	|	mean	|	10year	|	[Enterprise Value]  mean  10year	|
-|	49	|	mean	|	3year	|	[Enterprise Value]  mean  3year	|
-|	49	|	mean	|	1year	|	[Enterprise Value]  mean  1year	|
-|	49	|	cagr	|	15year	|	[Enterprise Value]  cagr  15year	|
-|	49	|	cagr	|	5year	|	[Enterprise Value]  cagr  5year	|
-|	49	|	cagr	|	7year	|	[Enterprise Value]  cagr  7year	|
-|	49	|	cagr	|	10year	|	[Enterprise Value]  cagr  10year	|
-|	49	|	cagr	|	3year	|	[Enterprise Value]  cagr  3year	|
-|	49	|	cagr	|	1year	|	[Enterprise Value]  cagr  1year	|
-|	5	|	high	|	15year	|	[Revenue/share]  high  15year	|
-|	5	|	high	|	5year	|	[Revenue/share]  high  5year	|
-|	5	|	high	|	7year	|	[Revenue/share]  high  7year	|
-|	5	|	high	|	10year	|	[Revenue/share]  high  10year	|
-|	5	|	high	|	3year	|	[Revenue/share]  high  3year	|
-|	5	|	high	|	1year	|	[Revenue/share]  high  1year	|
-|	5	|	latest	|	last	|	[Revenue/share]  latest	|
-|	5	|	low	|	15year	|	[Revenue/share]  low  15year	|
-|	5	|	low	|	5year	|	[Revenue/share]  low  5year	|
-|	5	|	low	|	7year	|	[Revenue/share]  low  7year	|
-|	5	|	low	|	10year	|	[Revenue/share]  low  10year	|
-|	5	|	low	|	3year	|	[Revenue/share]  low  3year	|
-|	5	|	low	|	1year	|	[Revenue/share]  low  1year	|
-|	5	|	mean	|	15year	|	[Revenue/share]  mean  15year	|
-|	5	|	mean	|	5year	|	[Revenue/share]  mean  5year	|
-|	5	|	mean	|	7year	|	[Revenue/share]  mean  7year	|
-|	5	|	mean	|	10year	|	[Revenue/share]  mean  10year	|
-|	5	|	mean	|	3year	|	[Revenue/share]  mean  3year	|
-|	5	|	mean	|	1year	|	[Revenue/share]  mean  1year	|
-|	5	|	sum	|	15year	|	[Revenue/share]  sum  15year	|
-|	5	|	sum	|	5year	|	[Revenue/share]  sum  5year	|
-|	5	|	sum	|	7year	|	[Revenue/share]  sum  7year	|
-|	5	|	sum	|	10year	|	[Revenue/share]  sum  10year	|
-|	5	|	sum	|	3year	|	[Revenue/share]  sum  3year	|
-|	5	|	sum	|	1year	|	[Revenue/share]  sum  1year	|
-|	5	|	cagr	|	15year	|	[Revenue/share]  cagr  15year	|
-|	5	|	cagr	|	5year	|	[Revenue/share]  cagr  5year	|
-|	5	|	cagr	|	7year	|	[Revenue/share]  cagr  7year	|
-|	5	|	cagr	|	10year	|	[Revenue/share]  cagr  10year	|
-|	5	|	cagr	|	3year	|	[Revenue/share]  cagr  3year	|
-|	5	|	cagr	|	1year	|	[Revenue/share]  cagr  1year	|
-|	50	|	high	|	15year	|	[Market Cap]  high  15year	|
-|	50	|	high	|	5year	|	[Market Cap]  high  5year	|
-|	50	|	high	|	7year	|	[Market Cap]  high  7year	|
-|	50	|	high	|	10year	|	[Market Cap]  high  10year	|
-|	50	|	high	|	3year	|	[Market Cap]  high  3year	|
-|	50	|	high	|	1year	|	[Market Cap]  high  1year	|
-|	50	|	latest	|	last	|	[Market Cap]  latest	|
-|	50	|	low	|	15year	|	[Market Cap]  low  15year	|
-|	50	|	low	|	5year	|	[Market Cap]  low  5year	|
-|	50	|	low	|	7year	|	[Market Cap]  low  7year	|
-|	50	|	low	|	10year	|	[Market Cap]  low  10year	|
-|	50	|	low	|	3year	|	[Market Cap]  low  3year	|
-|	50	|	low	|	1year	|	[Market Cap]  low  1year	|
-|	50	|	mean	|	15year	|	[Market Cap]  mean  15year	|
-|	50	|	mean	|	5year	|	[Market Cap]  mean  5year	|
-|	50	|	mean	|	7year	|	[Market Cap]  mean  7year	|
-|	50	|	mean	|	10year	|	[Market Cap]  mean  10year	|
-|	50	|	mean	|	3year	|	[Market Cap]  mean  3year	|
-|	50	|	mean	|	1year	|	[Market Cap]  mean  1year	|
-|	50	|	cagr	|	15year	|	[Market Cap]  cagr  15year	|
-|	50	|	cagr	|	5year	|	[Market Cap]  cagr  5year	|
-|	50	|	cagr	|	7year	|	[Market Cap]  cagr  7year	|
-|	50	|	cagr	|	10year	|	[Market Cap]  cagr  10year	|
-|	50	|	cagr	|	3year	|	[Market Cap]  cagr  3year	|
-|	50	|	cagr	|	1year	|	[Market Cap]  cagr  1year	|
-|	51	|	high	|	15year	|	[OCF margin]  high  15year	|
-|	51	|	high	|	5year	|	[OCF margin]  high  5year	|
-|	51	|	high	|	7year	|	[OCF margin]  high  7year	|
-|	51	|	high	|	10year	|	[OCF margin]  high  10year	|
-|	51	|	high	|	3year	|	[OCF margin]  high  3year	|
-|	51	|	high	|	1year	|	[OCF margin]  high  1year	|
-|	51	|	latest	|	last	|	[OCF margin]  latest	|
-|	51	|	low	|	15year	|	[OCF margin]  low  15year	|
-|	51	|	low	|	5year	|	[OCF margin]  low  5year	|
-|	51	|	low	|	7year	|	[OCF margin]  low  7year	|
-|	51	|	low	|	10year	|	[OCF margin]  low  10year	|
-|	51	|	low	|	3year	|	[OCF margin]  low  3year	|
-|	51	|	low	|	1year	|	[OCF margin]  low  1year	|
-|	51	|	mean	|	15year	|	[OCF margin]  mean  15year	|
-|	51	|	mean	|	5year	|	[OCF margin]  mean  5year	|
-|	51	|	mean	|	7year	|	[OCF margin]  mean  7year	|
-|	51	|	mean	|	10year	|	[OCF margin]  mean  10year	|
-|	51	|	mean	|	3year	|	[OCF margin]  mean  3year	|
-|	51	|	mean	|	1year	|	[OCF margin]  mean  1year	|
-|	51	|	cagr	|	15year	|	[OCF margin]  cagr  15year	|
-|	51	|	cagr	|	5year	|	[OCF margin]  cagr  5year	|
-|	51	|	cagr	|	7year	|	[OCF margin]  cagr  7year	|
-|	51	|	cagr	|	10year	|	[OCF margin]  cagr  10year	|
-|	51	|	cagr	|	3year	|	[OCF margin]  cagr  3year	|
-|	51	|	cagr	|	1year	|	[OCF margin]  cagr  1year	|
-|	53	|	high	|	15year	|	[Revenue]  high  15year	|
-|	53	|	high	|	5year	|	[Revenue]  high  5year	|
-|	53	|	high	|	7year	|	[Revenue]  high  7year	|
-|	53	|	high	|	10year	|	[Revenue]  high  10year	|
-|	53	|	high	|	3year	|	[Revenue]  high  3year	|
-|	53	|	high	|	1year	|	[Revenue]  high  1year	|
-|	53	|	low	|	15year	|	[Revenue]  low  15year	|
-|	53	|	low	|	5year	|	[Revenue]  low  5year	|
-|	53	|	low	|	7year	|	[Revenue]  low  7year	|
-|	53	|	low	|	10year	|	[Revenue]  low  10year	|
-|	53	|	low	|	3year	|	[Revenue]  low  3year	|
-|	53	|	low	|	1year	|	[Revenue]  low  1year	|
-|	53	|	latest	|	last	|	[Revenue]  latest	|
-|	53	|	mean	|	15year	|	[Revenue]  mean  15year	|
-|	53	|	mean	|	5year	|	[Revenue]  mean  5year	|
-|	53	|	mean	|	7year	|	[Revenue]  mean  7year	|
-|	53	|	mean	|	10year	|	[Revenue]  mean  10year	|
-|	53	|	mean	|	3year	|	[Revenue]  mean  3year	|
-|	53	|	mean	|	1year	|	[Revenue]  mean  1year	|
-|	53	|	sum	|	15year	|	[Revenue]  sum  15year	|
-|	53	|	sum	|	5year	|	[Revenue]  sum  5year	|
-|	53	|	sum	|	7year	|	[Revenue]  sum  7year	|
-|	53	|	sum	|	10year	|	[Revenue]  sum  10year	|
-|	53	|	sum	|	3year	|	[Revenue]  sum  3year	|
-|	53	|	sum	|	1year	|	[Revenue]  sum  1year	|
-|	53	|	cagr	|	15year	|	[Revenue]  cagr  15year	|
-|	53	|	cagr	|	5year	|	[Revenue]  cagr  5year	|
-|	53	|	cagr	|	7year	|	[Revenue]  cagr  7year	|
-|	53	|	cagr	|	10year	|	[Revenue]  cagr  10year	|
-|	53	|	cagr	|	3year	|	[Revenue]  cagr  3year	|
-|	53	|	cagr	|	1year	|	[Revenue]  cagr  1year	|
-|	53	|	psh	|	last	|	[Revenue]  psh	|
-|	54	|	high	|	15year	|	[EBITDA]  high  15year	|
-|	54	|	high	|	5year	|	[EBITDA]  high  5year	|
-|	54	|	high	|	7year	|	[EBITDA]  high  7year	|
-|	54	|	high	|	10year	|	[EBITDA]  high  10year	|
-|	54	|	high	|	3year	|	[EBITDA]  high  3year	|
-|	54	|	high	|	1year	|	[EBITDA]  high  1year	|
-|	54	|	low	|	15year	|	[EBITDA]  low  15year	|
-|	54	|	low	|	5year	|	[EBITDA]  low  5year	|
-|	54	|	low	|	7year	|	[EBITDA]  low  7year	|
-|	54	|	low	|	10year	|	[EBITDA]  low  10year	|
-|	54	|	low	|	3year	|	[EBITDA]  low  3year	|
-|	54	|	low	|	1year	|	[EBITDA]  low  1year	|
-|	54	|	latest	|	last	|	[EBITDA]  latest	|
-|	54	|	quarter	|	last	|	[EBITDA]  quarter	|
-|	54	|	mean	|	15year	|	[EBITDA]  mean  15year	|
-|	54	|	mean	|	5year	|	[EBITDA]  mean  5year	|
-|	54	|	mean	|	7year	|	[EBITDA]  mean  7year	|
-|	54	|	mean	|	10year	|	[EBITDA]  mean  10year	|
-|	54	|	mean	|	3year	|	[EBITDA]  mean  3year	|
-|	54	|	mean	|	1year	|	[EBITDA]  mean  1year	|
-|	54	|	sum	|	15year	|	[EBITDA]  sum  15year	|
-|	54	|	sum	|	5year	|	[EBITDA]  sum  5year	|
-|	54	|	sum	|	7year	|	[EBITDA]  sum  7year	|
-|	54	|	sum	|	10year	|	[EBITDA]  sum  10year	|
-|	54	|	sum	|	3year	|	[EBITDA]  sum  3year	|
-|	54	|	sum	|	1year	|	[EBITDA]  sum  1year	|
-|	54	|	cagr	|	15year	|	[EBITDA]  cagr  15year	|
-|	54	|	cagr	|	5year	|	[EBITDA]  cagr  5year	|
-|	54	|	cagr	|	7year	|	[EBITDA]  cagr  7year	|
-|	54	|	cagr	|	10year	|	[EBITDA]  cagr  10year	|
-|	54	|	cagr	|	3year	|	[EBITDA]  cagr  3year	|
-|	54	|	cagr	|	1year	|	[EBITDA]  cagr  1year	|
-|	54	|	psh	|	last	|	[EBITDA]  psh	|
-|	55	|	high	|	15year	|	[EBIT Operating income]  high  15year	|
-|	55	|	high	|	5year	|	[EBIT Operating income]  high  5year	|
-|	55	|	high	|	7year	|	[EBIT Operating income]  high  7year	|
-|	55	|	high	|	10year	|	[EBIT Operating income]  high  10year	|
-|	55	|	high	|	3year	|	[EBIT Operating income]  high  3year	|
-|	55	|	high	|	1year	|	[EBIT Operating income]  high  1year	|
-|	55	|	low	|	15year	|	[EBIT Operating income]  low  15year	|
-|	55	|	low	|	5year	|	[EBIT Operating income]  low  5year	|
-|	55	|	low	|	7year	|	[EBIT Operating income]  low  7year	|
-|	55	|	low	|	10year	|	[EBIT Operating income]  low  10year	|
-|	55	|	low	|	3year	|	[EBIT Operating income]  low  3year	|
-|	55	|	low	|	1year	|	[EBIT Operating income]  low  1year	|
-|	55	|	latest	|	last	|	[EBIT Operating income]  latest	|
-|	55	|	quarter	|	last	|	[EBIT Operating income]  quarter	|
-|	55	|	mean	|	15year	|	[EBIT Operating income]  mean  15year	|
-|	55	|	mean	|	5year	|	[EBIT Operating income]  mean  5year	|
-|	55	|	mean	|	7year	|	[EBIT Operating income]  mean  7year	|
-|	55	|	mean	|	10year	|	[EBIT Operating income]  mean  10year	|
-|	55	|	mean	|	3year	|	[EBIT Operating income]  mean  3year	|
-|	55	|	mean	|	1year	|	[EBIT Operating income]  mean  1year	|
-|	55	|	sum	|	15year	|	[EBIT Operating income]  sum  15year	|
-|	55	|	sum	|	5year	|	[EBIT Operating income]  sum  5year	|
-|	55	|	sum	|	7year	|	[EBIT Operating income]  sum  7year	|
-|	55	|	sum	|	10year	|	[EBIT Operating income]  sum  10year	|
-|	55	|	sum	|	3year	|	[EBIT Operating income]  sum  3year	|
-|	55	|	sum	|	1year	|	[EBIT Operating income]  sum  1year	|
-|	55	|	cagr	|	15year	|	[EBIT Operating income]  cagr  15year	|
-|	55	|	cagr	|	5year	|	[EBIT Operating income]  cagr  5year	|
-|	55	|	cagr	|	7year	|	[EBIT Operating income]  cagr  7year	|
-|	55	|	cagr	|	10year	|	[EBIT Operating income]  cagr  10year	|
-|	55	|	cagr	|	3year	|	[EBIT Operating income]  cagr  3year	|
-|	55	|	cagr	|	1year	|	[EBIT Operating income]  cagr  1year	|
-|	55	|	psh	|	last	|	[EBIT Operating income]  psh	|
-|	56	|	high	|	15year	|	[Earnings Earnings]  high  15year	|
-|	56	|	high	|	5year	|	[Earnings Earnings]  high  5year	|
-|	56	|	high	|	7year	|	[Earnings Earnings]  high  7year	|
-|	56	|	high	|	10year	|	[Earnings Earnings]  high  10year	|
-|	56	|	high	|	3year	|	[Earnings Earnings]  high  3year	|
-|	56	|	high	|	1year	|	[Earnings Earnings]  high  1year	|
-|	56	|	low	|	15year	|	[Earnings Earnings]  low  15year	|
-|	56	|	low	|	5year	|	[Earnings]  low  5year	|
-|	56	|	low	|	7year	|	[Earnings]  low  7year	|
-|	56	|	low	|	10year	|	[Earnings]  low  10year	|
-|	56	|	low	|	3year	|	[Earnings]  low  3year	|
-|	56	|	low	|	1year	|	[Earnings]  low  1year	|
-|	56	|	latest	|	last	|	[Earnings]  latest	|
-|	56	|	mean	|	15year	|	[Earnings]  mean  15year	|
-|	56	|	mean	|	5year	|	[Earnings]  mean  5year	|
-|	56	|	mean	|	7year	|	[Earnings]  mean  7year	|
-|	56	|	mean	|	10year	|	[Earnings]  mean  10year	|
-|	56	|	mean	|	3year	|	[Earnings]  mean  3year	|
-|	56	|	mean	|	1year	|	[Earnings]  mean  1year	|
-|	56	|	sum	|	15year	|	[Earnings]  sum  15year	|
-|	56	|	sum	|	5year	|	[Earnings]  sum  5year	|
-|	56	|	sum	|	7year	|	[Earnings]  sum  7year	|
-|	56	|	sum	|	10year	|	[Earnings]  sum  10year	|
-|	56	|	sum	|	3year	|	[Earnings]  sum  3year	|
-|	56	|	sum	|	1year	|	[Earnings]  sum  1year	|
-|	56	|	cagr	|	15year	|	[Earnings]  cagr  15year	|
-|	56	|	cagr	|	5year	|	[Earnings]  cagr  5year	|
-|	56	|	cagr	|	7year	|	[Earnings]  cagr  7year	|
-|	56	|	cagr	|	10year	|	[Earnings]  cagr  10year	|
-|	56	|	cagr	|	3year	|	[Earnings]  cagr  3year	|
-|	56	|	cagr	|	1year	|	[Earnings]  cagr  1year	|
-|	56	|	psh	|	last	|	[Earnings]  psh	|
-|	57	|	high	|	15year	|	[Total Assets]  high  15year	|
-|	57	|	high	|	5year	|	[Total Assets]  high  5year	|
-|	57	|	high	|	7year	|	[Total Assets]  high  7year	|
-|	57	|	high	|	10year	|	[Total Assets]  high  10year	|
-|	57	|	high	|	3year	|	[Total Assets]  high  3year	|
-|	57	|	high	|	1year	|	[Total Assets]  high  1year	|
-|	57	|	low	|	15year	|	[Total Assets]  low  15year	|
-|	57	|	low	|	5year	|	[Total Assets]  low  5year	|
-|	57	|	low	|	7year	|	[Total Assets]  low  7year	|
-|	57	|	low	|	10year	|	[Total Assets]  low  10year	|
-|	57	|	low	|	3year	|	[Total Assets]  low  3year	|
-|	57	|	low	|	1year	|	[Total Assets]  low  1year	|
-|	57	|	latest	|	last	|	[Total Assets]  latest	|
-|	57	|	mean	|	15year	|	[Total Assets]  mean  15year	|
-|	57	|	mean	|	5year	|	[Total Assets]  mean  5year	|
-|	57	|	mean	|	7year	|	[Total Assets]  mean  7year	|
-|	57	|	mean	|	10year	|	[Total Assets]  mean  10year	|
-|	57	|	mean	|	3year	|	[Total Assets]  mean  3year	|
-|	57	|	mean	|	1year	|	[Total Assets]  mean  1year	|
-|	57	|	sum	|	15year	|	[Total Assets]  sum  15year	|
-|	57	|	sum	|	5year	|	[Total Assets]  sum  5year	|
-|	57	|	sum	|	7year	|	[Total Assets]  sum  7year	|
-|	57	|	sum	|	10year	|	[Total Assets]  sum  10year	|
-|	57	|	sum	|	3year	|	[Total Assets]  sum  3year	|
-|	57	|	sum	|	1year	|	[Total Assets]  sum  1year	|
-|	57	|	cagr	|	15year	|	[Total Assets]  cagr  15year	|
-|	57	|	cagr	|	5year	|	[Total Assets]  cagr  5year	|
-|	57	|	cagr	|	7year	|	[Total Assets]  cagr  7year	|
-|	57	|	cagr	|	10year	|	[Total Assets]  cagr  10year	|
-|	57	|	cagr	|	3year	|	[Total Assets]  cagr  3year	|
-|	57	|	cagr	|	1year	|	[Total Assets]  cagr  1year	|
-|	57	|	psh	|	last	|	[Total Assets]  psh	|
-|	58	|	high	|	15year	|	[Total Equity ]  high  15year	|
-|	58	|	high	|	5year	|	[Total Equity ]  high  5year	|
-|	58	|	high	|	7year	|	[Total Equity ]  high  7year	|
-|	58	|	high	|	10year	|	[Total Equity ]  high  10year	|
-|	58	|	high	|	3year	|	[Total Equity ]  high  3year	|
-|	58	|	high	|	1year	|	[Total Equity ]  high  1year	|
-|	58	|	low	|	15year	|	[Total Equity ]  low  15year	|
-|	58	|	low	|	5year	|	[Total Equity ]  low  5year	|
-|	58	|	low	|	7year	|	[Total Equity ]  low  7year	|
-|	58	|	low	|	10year	|	[Total Equity ]  low  10year	|
-|	58	|	low	|	3year	|	[Total Equity ]  low  3year	|
-|	58	|	low	|	1year	|	[Total Equity ]  low  1year	|
-|	58	|	latest	|	last	|	[Total Equity ]  latest	|
-|	58	|	mean	|	15year	|	[Total Equity ]  mean  15year	|
-|	58	|	mean	|	5year	|	[Total Equity ]  mean  5year	|
-|	58	|	mean	|	7year	|	[Total Equity ]  mean  7year	|
-|	58	|	mean	|	10year	|	[Total Equity ]  mean  10year	|
-|	58	|	mean	|	3year	|	[Total Equity ]  mean  3year	|
-|	58	|	mean	|	1year	|	[Total Equity ]  mean  1year	|
-|	58	|	sum	|	15year	|	[Total Equity ]  sum  15year	|
-|	58	|	sum	|	5year	|	[Total Equity ]  sum  5year	|
-|	58	|	sum	|	7year	|	[Total Equity ]  sum  7year	|
-|	58	|	sum	|	10year	|	[Total Equity ]  sum  10year	|
-|	58	|	sum	|	3year	|	[Total Equity ]  sum  3year	|
-|	58	|	sum	|	1year	|	[Total Equity ]  sum  1year	|
-|	58	|	cagr	|	15year	|	[Total Equity ]  cagr  15year	|
-|	58	|	cagr	|	5year	|	[Total Equity ]  cagr  5year	|
-|	58	|	cagr	|	7year	|	[Total Equity ]  cagr  7year	|
-|	58	|	cagr	|	10year	|	[Total Equity ]  cagr  10year	|
-|	58	|	cagr	|	3year	|	[Total Equity ]  cagr  3year	|
-|	58	|	cagr	|	1year	|	[Total Equity ]  cagr  1year	|
-|	58	|	psh	|	last	|	[Total Equity ]  psh	|
-|	6	|	high	|	15year	|	[Earnings/share]  high  15year	|
-|	6	|	high	|	5year	|	[Earnings/share]  high  5year	|
-|	6	|	high	|	7year	|	[Earnings/share]  high  7year	|
-|	6	|	high	|	10year	|	[Earnings/share]  high  10year	|
-|	6	|	high	|	3year	|	[Earnings/share]  high  3year	|
-|	6	|	high	|	1year	|	[Earnings/share]  high  1year	|
-|	6	|	latest	|	last	|	[Earnings/share]  latest	|
-|	6	|	low	|	15year	|	[Earnings/share]  low  15year	|
-|	6	|	low	|	5year	|	[Earnings/share]  low  5year	|
-|	6	|	low	|	7year	|	[Earnings/share]  low  7year	|
-|	6	|	low	|	10year	|	[Earnings/share]  low  10year	|
-|	6	|	low	|	3year	|	[Earnings/share]  low  3year	|
-|	6	|	low	|	1year	|	[Earnings/share]  low  1year	|
-|	6	|	mean	|	15year	|	[Earnings/share]  mean  15year	|
-|	6	|	mean	|	5year	|	[Earnings/share]  mean  5year	|
-|	6	|	mean	|	7year	|	[Earnings/share]  mean  7year	|
-|	6	|	mean	|	10year	|	[Earnings/share]  mean  10year	|
-|	6	|	mean	|	3year	|	[Earnings/share]  mean  3year	|
-|	6	|	mean	|	1year	|	[Earnings/share]  mean  1year	|
-|	6	|	sum	|	15year	|	[Earnings/share]  sum  15year	|
-|	6	|	sum	|	5year	|	[Earnings/share]  sum  5year	|
-|	6	|	sum	|	7year	|	[Earnings/share]  sum  7year	|
-|	6	|	sum	|	10year	|	[Earnings/share]  sum  10year	|
-|	6	|	sum	|	3year	|	[Earnings/share]  sum  3year	|
-|	6	|	sum	|	1year	|	[Earnings/share]  sum  1year	|
-|	6	|	cagr	|	15year	|	[Earnings/share]  cagr  15year	|
-|	6	|	cagr	|	5year	|	[Earnings/share]  cagr  5year	|
-|	6	|	cagr	|	7year	|	[Earnings/share]  cagr  7year	|
-|	6	|	cagr	|	10year	|	[Earnings/share]  cagr  10year	|
-|	6	|	cagr	|	3year	|	[Earnings/share]  cagr  3year	|
-|	6	|	cagr	|	1year	|	[Earnings/share]  cagr  1year	|
-|	60	|	high	|	15year	|	[Net Debt]  high  15year	|
-|	60	|	high	|	5year	|	[Net Debt]  high  5year	|
-|	60	|	high	|	7year	|	[Net Debt]  high  7year	|
-|	60	|	high	|	10year	|	[Net Debt]  high  10year	|
-|	60	|	high	|	3year	|	[Net Debt]  high  3year	|
-|	60	|	high	|	1year	|	[Net Debt]  high  1year	|
-|	60	|	low	|	15year	|	[Net Debt]  low  15year	|
-|	60	|	low	|	5year	|	[Net Debt]  low  5year	|
-|	60	|	low	|	7year	|	[Net Debt]  low  7year	|
-|	60	|	low	|	10year	|	[Net Debt]  low  10year	|
-|	60	|	low	|	3year	|	[Net Debt]  low  3year	|
-|	60	|	low	|	1year	|	[Net Debt]  low  1year	|
-|	60	|	latest	|	last	|	[Net Debt]  latest	|
-|	60	|	quarter	|	last	|	[Net Debt]  quarter	|
-|	60	|	mean	|	15year	|	[Net Debt]  mean  15year	|
-|	60	|	mean	|	5year	|	[Net Debt]  mean  5year	|
-|	60	|	mean	|	7year	|	[Net Debt]  mean  7year	|
-|	60	|	mean	|	10year	|	[Net Debt]  mean  10year	|
-|	60	|	mean	|	3year	|	[Net Debt]  mean  3year	|
-|	60	|	mean	|	1year	|	[Net Debt]  mean  1year	|
-|	60	|	sum	|	15year	|	[Net Debt]  sum  15year	|
-|	60	|	sum	|	5year	|	[Net Debt]  sum  5year	|
-|	60	|	sum	|	7year	|	[Net Debt]  sum  7year	|
-|	60	|	sum	|	10year	|	[Net Debt]  sum  10year	|
-|	60	|	sum	|	3year	|	[Net Debt]  sum  3year	|
-|	60	|	sum	|	1year	|	[Net Debt]  sum  1year	|
-|	60	|	cagr	|	15year	|	[Net Debt]  cagr  15year	|
-|	60	|	cagr	|	5year	|	[Net Debt]  cagr  5year	|
-|	60	|	cagr	|	7year	|	[Net Debt]  cagr  7year	|
-|	60	|	cagr	|	10year	|	[Net Debt]  cagr  10year	|
-|	60	|	cagr	|	3year	|	[Net Debt]  cagr  3year	|
-|	60	|	cagr	|	1year	|	[Net Debt]  cagr  1year	|
-|	60	|	psh	|	last	|	[Net Debt]  psh	|
-|	61	|	high	|	15year	|	[Number of Shares]  high  15year	|
-|	61	|	high	|	5year	|	[Number of Shares]  high  5year	|
-|	61	|	high	|	7year	|	[Number of Shares]  high  7year	|
-|	61	|	high	|	10year	|	[Number of Shares]  high  10year	|
-|	61	|	high	|	3year	|	[Number of Shares]  high  3year	|
-|	61	|	high	|	1year	|	[Number of Shares]  high  1year	|
-|	61	|	latest	|	last	|	[Number of Shares]  latest	|
-|	61	|	low	|	15year	|	[Number of Shares]  low  15year	|
-|	61	|	low	|	5year	|	[Number of Shares]  low  5year	|
-|	61	|	low	|	7year	|	[Number of Shares]  low  7year	|
-|	61	|	low	|	10year	|	[Number of Shares]  low  10year	|
-|	61	|	low	|	3year	|	[Number of Shares]  low  3year	|
-|	61	|	low	|	1year	|	[Number of Shares]  low  1year	|
-|	61	|	mean	|	15year	|	[Number of Shares]  mean  15year	|
-|	61	|	mean	|	5year	|	[Number of Shares]  mean  5year	|
-|	61	|	mean	|	7year	|	[Number of Shares]  mean  7year	|
-|	61	|	mean	|	10year	|	[Number of Shares]  mean  10year	|
-|	61	|	mean	|	3year	|	[Number of Shares]  mean  3year	|
-|	61	|	mean	|	1year	|	[Number of Shares]  mean  1year	|
-|	61	|	cagr	|	15year	|	[Number of Shares]  cagr  15year	|
-|	61	|	cagr	|	5year	|	[Number of Shares]  cagr  5year	|
-|	61	|	cagr	|	7year	|	[Number of Shares]  cagr  7year	|
-|	61	|	cagr	|	10year	|	[Number of Shares]  cagr  10year	|
-|	61	|	cagr	|	3year	|	[Number of Shares]  cagr  3year	|
-|	61	|	cagr	|	1year	|	[Number of Shares]  cagr  1year	|
-|	62	|	high	|	15year	|	[Operating Cash Flow]  high  15year	|
-|	62	|	high	|	5year	|	[Operating Cash Flow]  high  5year	|
-|	62	|	high	|	7year	|	[Operating Cash Flow]  high  7year	|
-|	62	|	high	|	10year	|	[Operating Cash Flow]  high  10year	|
-|	62	|	high	|	3year	|	[Operating Cash Flow]  high  3year	|
-|	62	|	high	|	1year	|	[Operating Cash Flow]  high  1year	|
-|	62	|	low	|	15year	|	[Operating Cash Flow]  low  15year	|
-|	62	|	low	|	5year	|	[Operating Cash Flow]  low  5year	|
-|	62	|	low	|	7year	|	[Operating Cash Flow]  low  7year	|
-|	62	|	low	|	10year	|	[Operating Cash Flow]  low  10year	|
-|	62	|	low	|	3year	|	[Operating Cash Flow]  low  3year	|
-|	62	|	low	|	1year	|	[Operating Cash Flow]  low  1year	|
-|	62	|	latest	|	last	|	[Operating Cash Flow]  latest	|
-|	62	|	mean	|	15year	|	[Operating Cash Flow]  mean  15year	|
-|	62	|	mean	|	5year	|	[Operating Cash Flow]  mean  5year	|
-|	62	|	mean	|	7year	|	[Operating Cash Flow]  mean  7year	|
-|	62	|	mean	|	10year	|	[Operating Cash Flow]  mean  10year	|
-|	62	|	mean	|	3year	|	[Operating Cash Flow]  mean  3year	|
-|	62	|	mean	|	1year	|	[Operating Cash Flow]  mean  1year	|
-|	62	|	sum	|	15year	|	[Operating Cash Flow]  sum  15year	|
-|	62	|	sum	|	5year	|	[Operating Cash Flow]  sum  5year	|
-|	62	|	sum	|	7year	|	[Operating Cash Flow]  sum  7year	|
-|	62	|	sum	|	10year	|	[Operating Cash Flow]  sum  10year	|
-|	62	|	sum	|	3year	|	[Operating Cash Flow]  sum  3year	|
-|	62	|	sum	|	1year	|	[Operating Cash Flow]  sum  1year	|
-|	62	|	cagr	|	15year	|	[Operating Cash Flow]  cagr  15year	|
-|	62	|	cagr	|	5year	|	[Operating Cash Flow]  cagr  5year	|
-|	62	|	cagr	|	7year	|	[Operating Cash Flow]  cagr  7year	|
-|	62	|	cagr	|	10year	|	[Operating Cash Flow]  cagr  10year	|
-|	62	|	cagr	|	3year	|	[Operating Cash Flow]  cagr  3year	|
-|	62	|	cagr	|	1year	|	[Operating Cash Flow]  cagr  1year	|
-|	62	|	psh	|	last	|	[Operating Cash Flow]  psh	|
-|	63	|	high	|	15year	|	[Free Cash Flow]  high  15year	|
-|	63	|	high	|	5year	|	[Free Cash Flow]  high  5year	|
-|	63	|	high	|	7year	|	[Free Cash Flow]  high  7year	|
-|	63	|	high	|	10year	|	[Free Cash Flow]  high  10year	|
-|	63	|	high	|	3year	|	[Free Cash Flow]  high  3year	|
-|	63	|	high	|	1year	|	[Free Cash Flow]  high  1year	|
-|	63	|	low	|	15year	|	[Free Cash Flow]  low  15year	|
-|	63	|	low	|	5year	|	[Free Cash Flow]  low  5year	|
-|	63	|	low	|	7year	|	[Free Cash Flow]  low  7year	|
-|	63	|	low	|	10year	|	[Free Cash Flow]  low  10year	|
-|	63	|	low	|	3year	|	[Free Cash Flow]  low  3year	|
-|	63	|	low	|	1year	|	[Free Cash Flow]  low  1year	|
-|	63	|	latest	|	last	|	[Free Cash Flow]  latest	|
-|	63	|	mean	|	15year	|	[Free Cash Flow]  mean  15year	|
-|	63	|	mean	|	5year	|	[Free Cash Flow]  mean  5year	|
-|	63	|	mean	|	7year	|	[Free Cash Flow]  mean  7year	|
-|	63	|	mean	|	10year	|	[Free Cash Flow]  mean  10year	|
-|	63	|	mean	|	3year	|	[Free Cash Flow]  mean  3year	|
-|	63	|	mean	|	1year	|	[Free Cash Flow]  mean  1year	|
-|	63	|	sum	|	15year	|	[Free Cash Flow]  sum  15year	|
-|	63	|	sum	|	5year	|	[Free Cash Flow]  sum  5year	|
-|	63	|	sum	|	7year	|	[Free Cash Flow]  sum  7year	|
-|	63	|	sum	|	10year	|	[Free Cash Flow]  sum  10year	|
-|	63	|	sum	|	3year	|	[Free Cash Flow]  sum  3year	|
-|	63	|	sum	|	1year	|	[Free Cash Flow]  sum  1year	|
-|	63	|	cagr	|	15year	|	[Free Cash Flow]  cagr  15year	|
-|	63	|	cagr	|	5year	|	[Free Cash Flow]  cagr  5year	|
-|	63	|	cagr	|	7year	|	[Free Cash Flow]  cagr  7year	|
-|	63	|	cagr	|	10year	|	[Free Cash Flow]  cagr  10year	|
-|	63	|	cagr	|	3year	|	[Free Cash Flow]  cagr  3year	|
-|	63	|	cagr	|	1year	|	[Free Cash Flow]  cagr  1year	|
-|	63	|	psh	|	last	|	[Free Cash Flow]  psh	|
-|	64	|	high	|	15year	|	[Capex]  high  15year	|
-|	64	|	high	|	5year	|	[Capex]  high  5year	|
-|	64	|	high	|	7year	|	[Capex]  high  7year	|
-|	64	|	high	|	10year	|	[Capex]  high  10year	|
-|	64	|	high	|	3year	|	[Capex]  high  3year	|
-|	64	|	high	|	1year	|	[Capex]  high  1year	|
-|	64	|	low	|	15year	|	[Capex]  low  15year	|
-|	64	|	low	|	5year	|	[Capex]  low  5year	|
-|	64	|	low	|	7year	|	[Capex]  low  7year	|
-|	64	|	low	|	10year	|	[Capex]  low  10year	|
-|	64	|	low	|	3year	|	[Capex]  low  3year	|
-|	64	|	low	|	1year	|	[Capex]  low  1year	|
-|	64	|	latest	|	last	|	[Capex]  latest	|
-|	64	|	mean	|	15year	|	[Capex]  mean  15year	|
-|	64	|	mean	|	5year	|	[Capex]  mean  5year	|
-|	64	|	mean	|	7year	|	[Capex]  mean  7year	|
-|	64	|	mean	|	10year	|	[Capex]  mean  10year	|
-|	64	|	mean	|	3year	|	[Capex]  mean  3year	|
-|	64	|	mean	|	1year	|	[Capex]  mean  1year	|
-|	64	|	sum	|	15year	|	[Capex]  sum  15year	|
-|	64	|	sum	|	5year	|	[Capex]  sum  5year	|
-|	64	|	sum	|	7year	|	[Capex]  sum  7year	|
-|	64	|	sum	|	10year	|	[Capex]  sum  10year	|
-|	64	|	sum	|	3year	|	[Capex]  sum  3year	|
-|	64	|	sum	|	1year	|	[Capex]  sum  1year	|
-|	64	|	cagr	|	15year	|	[Capex]  cagr  15year	|
-|	64	|	cagr	|	5year	|	[Capex]  cagr  5year	|
-|	64	|	cagr	|	7year	|	[Capex]  cagr  7year	|
-|	64	|	cagr	|	10year	|	[Capex]  cagr  10year	|
-|	64	|	cagr	|	3year	|	[Capex]  cagr  3year	|
-|	64	|	cagr	|	1year	|	[Capex]  cagr  1year	|
-|	64	|	psh	|	last	|	[Capex]  psh	|
-|	65	|	high	|	15year	|	[Cash flow for the year]  high  15year	|
-|	65	|	high	|	5year	|	[Cash flow for the year]  high  5year	|
-|	65	|	high	|	7year	|	[Cash flow for the year]  high  7year	|
-|	65	|	high	|	10year	|	[Cash flow for the year]  high  10year	|
-|	65	|	high	|	3year	|	[Cash flow for the year]  high  3year	|
-|	65	|	high	|	1year	|	[Cash flow for the year]  high  1year	|
-|	65	|	low	|	15year	|	[Cash flow for the year]  low  15year	|
-|	65	|	low	|	5year	|	[Cash flow for the year]  low  5year	|
-|	65	|	low	|	7year	|	[Cash flow for the year]  low  7year	|
-|	65	|	low	|	10year	|	[Cash flow for the year]  low  10year	|
-|	65	|	low	|	3year	|	[Cash flow for the year]  low  3year	|
-|	65	|	low	|	1year	|	[Cash flow for the year]  low  1year	|
-|	65	|	latest	|	last	|	[Cash flow for the year]  latest	|
-|	65	|	mean	|	15year	|	[Cash flow for the year]  mean  15year	|
-|	65	|	mean	|	5year	|	[Cash flow for the year]  mean  5year	|
-|	65	|	mean	|	7year	|	[Cash flow for the year]  mean  7year	|
-|	65	|	mean	|	10year	|	[Cash flow for the year]  mean  10year	|
-|	65	|	mean	|	3year	|	[Cash flow for the year]  mean  3year	|
-|	65	|	mean	|	1year	|	[Cash flow for the year]  mean  1year	|
-|	65	|	sum	|	15year	|	[Cash flow for the year]  sum  15year	|
-|	65	|	sum	|	5year	|	[Cash flow for the year]  sum  5year	|
-|	65	|	sum	|	7year	|	[Cash flow for the year]  sum  7year	|
-|	65	|	sum	|	10year	|	[Cash flow for the year]  sum  10year	|
-|	65	|	sum	|	3year	|	[Cash flow for the year]  sum  3year	|
-|	65	|	sum	|	1year	|	[Cash flow for the year]  sum  1year	|
-|	65	|	cagr	|	15year	|	[Cash flow for the year]  cagr  15year	|
-|	65	|	cagr	|	5year	|	[Cash flow for the year]  cagr  5year	|
-|	65	|	cagr	|	7year	|	[Cash flow for the year]  cagr  7year	|
-|	65	|	cagr	|	10year	|	[Cash flow for the year]  cagr  10year	|
-|	65	|	cagr	|	3year	|	[Cash flow for the year]  cagr  3year	|
-|	65	|	cagr	|	1year	|	[Cash flow for the year]  cagr  1year	|
-|	65	|	psh	|	last	|	[Cash flow for the year]  psh	|
-|	66	|	high	|	15year	|	[Ordinary Dividend]  high  15year	|
-|	66	|	high	|	5year	|	[Ordinary Dividend]  high  5year	|
-|	66	|	high	|	7year	|	[Ordinary Dividend]  high  7year	|
-|	66	|	high	|	10year	|	[Ordinary Dividend]  high  10year	|
-|	66	|	high	|	3year	|	[Ordinary Dividend]  high  3year	|
-|	66	|	high	|	1year	|	[Ordinary Dividend]  high  1year	|
-|	66	|	latest	|	last	|	[Ordinary Dividend]  latest	|
-|	66	|	low	|	15year	|	[Ordinary Dividend]  low  15year	|
-|	66	|	low	|	5year	|	[Ordinary Dividend]  low  5year	|
-|	66	|	low	|	7year	|	[Ordinary Dividend]  low  7year	|
-|	66	|	low	|	10year	|	[Ordinary Dividend]  low  10year	|
-|	66	|	low	|	3year	|	[Ordinary Dividend]  low  3year	|
-|	66	|	low	|	1year	|	[Ordinary Dividend]  low  1year	|
-|	66	|	mean	|	15year	|	[Ordinary Dividend]  mean  15year	|
-|	66	|	mean	|	5year	|	[Ordinary Dividend]  mean  5year	|
-|	66	|	mean	|	7year	|	[Ordinary Dividend]  mean  7year	|
-|	66	|	mean	|	10year	|	[Ordinary Dividend]  mean  10year	|
-|	66	|	mean	|	3year	|	[Ordinary Dividend]  mean  3year	|
-|	66	|	mean	|	1year	|	[Ordinary Dividend]  mean  1year	|
-|	66	|	sum	|	15year	|	[Ordinary Dividend]  sum  15year	|
-|	66	|	sum	|	5year	|	[Ordinary Dividend]  sum  5year	|
-|	66	|	sum	|	7year	|	[Ordinary Dividend]  sum  7year	|
-|	66	|	sum	|	10year	|	[Ordinary Dividend]  sum  10year	|
-|	66	|	sum	|	3year	|	[Ordinary Dividend]  sum  3year	|
-|	66	|	sum	|	1year	|	[Ordinary Dividend]  sum  1year	|
-|	66	|	cagr	|	15year	|	[Ordinary Dividend]  cagr  15year	|
-|	66	|	cagr	|	5year	|	[Ordinary Dividend]  cagr  5year	|
-|	66	|	cagr	|	7year	|	[Ordinary Dividend]  cagr  7year	|
-|	66	|	cagr	|	10year	|	[Ordinary Dividend]  cagr  10year	|
-|	66	|	cagr	|	3year	|	[Ordinary Dividend]  cagr  3year	|
-|	66	|	cagr	|	1year	|	[Ordinary Dividend]  cagr  1year	|
-|	7	|	high	|	15year	|	[Dividend]  high  15year	|
-|	7	|	high	|	5year	|	[Dividend]  high  5year	|
-|	7	|	high	|	7year	|	[Dividend]  high  7year	|
-|	7	|	high	|	10year	|	[Dividend]  high  10year	|
-|	7	|	high	|	3year	|	[Dividend]  high  3year	|
-|	7	|	high	|	1year	|	[Dividend]  high  1year	|
-|	7	|	latest	|	last	|	[Dividend]  latest	|
-|	7	|	low	|	15year	|	[Dividend]  low  15year	|
-|	7	|	low	|	5year	|	[Dividend]  low  5year	|
-|	7	|	low	|	7year	|	[Dividend]  low  7year	|
-|	7	|	low	|	10year	|	[Dividend]  low  10year	|
-|	7	|	low	|	3year	|	[Dividend]  low  3year	|
-|	7	|	low	|	1year	|	[Dividend]  low  1year	|
-|	7	|	mean	|	15year	|	[Dividend]  mean  15year	|
-|	7	|	mean	|	5year	|	[Dividend]  mean  5year	|
-|	7	|	mean	|	7year	|	[Dividend]  mean  7year	|
-|	7	|	mean	|	10year	|	[Dividend]  mean  10year	|
-|	7	|	mean	|	3year	|	[Dividend]  mean  3year	|
-|	7	|	mean	|	1year	|	[Dividend]  mean  1year	|
-|	7	|	sum	|	15year	|	[Dividend]  sum  15year	|
-|	7	|	sum	|	5year	|	[Dividend]  sum  5year	|
-|	7	|	sum	|	7year	|	[Dividend]  sum  7year	|
-|	7	|	sum	|	10year	|	[Dividend]  sum  10year	|
-|	7	|	sum	|	3year	|	[Dividend]  sum  3year	|
-|	7	|	sum	|	1year	|	[Dividend]  sum  1year	|
-|	7	|	cagr	|	15year	|	[Dividend]  cagr  15year	|
-|	7	|	cagr	|	5year	|	[Dividend]  cagr  5year	|
-|	7	|	cagr	|	7year	|	[Dividend]  cagr  7year	|
-|	7	|	cagr	|	10year	|	[Dividend]  cagr  10year	|
-|	7	|	cagr	|	3year	|	[Dividend]  cagr  3year	|
-|	7	|	cagr	|	1year	|	[Dividend]  cagr  1year	|
-|	74	|	high	|	15year	|	[P/EBITDA]  high  15year	|
-|	74	|	high	|	5year	|	[P/EBITDA]  high  5year	|
-|	74	|	high	|	7year	|	[P/EBITDA]  high  7year	|
-|	74	|	high	|	10year	|	[P/EBITDA]  high  10year	|
-|	74	|	high	|	3year	|	[P/EBITDA]  high  3year	|
-|	74	|	high	|	1year	|	[P/EBITDA]  high  1year	|
-|	74	|	latest	|	last	|	[P/EBITDA]  latest	|
-|	74	|	low	|	15year	|	[P/EBITDA]  low  15year	|
-|	74	|	low	|	5year	|	[P/EBITDA]  low  5year	|
-|	74	|	low	|	7year	|	[P/EBITDA]  low  7year	|
-|	74	|	low	|	10year	|	[P/EBITDA]  low  10year	|
-|	74	|	low	|	3year	|	[P/EBITDA]  low  3year	|
-|	74	|	low	|	1year	|	[P/EBITDA]  low  1year	|
-|	74	|	mean	|	15year	|	[P/EBITDA]  mean  15year	|
-|	74	|	mean	|	5year	|	[P/EBITDA]  mean  5year	|
-|	74	|	mean	|	7year	|	[P/EBITDA]  mean  7year	|
-|	74	|	mean	|	10year	|	[P/EBITDA]  mean  10year	|
-|	74	|	mean	|	3year	|	[P/EBITDA]  mean  3year	|
-|	74	|	mean	|	1year	|	[P/EBITDA]  mean  1year	|
-|	74	|	cagr	|	15year	|	[P/EBITDA]  cagr  15year	|
-|	74	|	cagr	|	5year	|	[P/EBITDA]  cagr  5year	|
-|	74	|	cagr	|	7year	|	[P/EBITDA]  cagr  7year	|
-|	74	|	cagr	|	10year	|	[P/EBITDA]  cagr  10year	|
-|	74	|	cagr	|	3year	|	[P/EBITDA]  cagr  3year	|
-|	74	|	cagr	|	1year	|	[P/EBITDA]  cagr  1year	|
-|	75	|	high	|	15year	|	[P/EBIT]  high  15year	|
-|	75	|	high	|	5year	|	[P/EBIT]  high  5year	|
-|	75	|	high	|	7year	|	[P/EBIT]  high  7year	|
-|	75	|	high	|	10year	|	[P/EBIT]  high  10year	|
-|	75	|	high	|	3year	|	[P/EBIT]  high  3year	|
-|	75	|	high	|	1year	|	[P/EBIT]  high  1year	|
-|	75	|	latest	|	last	|	[P/EBIT]  latest	|
-|	75	|	low	|	15year	|	[P/EBIT]  low  15year	|
-|	75	|	low	|	5year	|	[P/EBIT]  low  5year	|
-|	75	|	low	|	7year	|	[P/EBIT]  low  7year	|
-|	75	|	low	|	10year	|	[P/EBIT]  low  10year	|
-|	75	|	low	|	3year	|	[P/EBIT]  low  3year	|
-|	75	|	low	|	1year	|	[P/EBIT]  low  1year	|
-|	75	|	mean	|	15year	|	[P/EBIT]  mean  15year	|
-|	75	|	mean	|	5year	|	[P/EBIT]  mean  5year	|
-|	75	|	mean	|	7year	|	[P/EBIT]  mean  7year	|
-|	75	|	mean	|	10year	|	[P/EBIT]  mean  10year	|
-|	75	|	mean	|	3year	|	[P/EBIT]  mean  3year	|
-|	75	|	mean	|	1year	|	[P/EBIT]  mean  1year	|
-|	75	|	cagr	|	15year	|	[P/EBIT]  cagr  15year	|
-|	75	|	cagr	|	5year	|	[P/EBIT]  cagr  5year	|
-|	75	|	cagr	|	7year	|	[P/EBIT]  cagr  7year	|
-|	75	|	cagr	|	10year	|	[P/EBIT]  cagr  10year	|
-|	75	|	cagr	|	3year	|	[P/EBIT]  cagr  3year	|
-|	75	|	cagr	|	1year	|	[P/EBIT]  cagr  1year	|
-|	76	|	high	|	15year	|	[P/FCF]  high  15year	|
-|	76	|	high	|	5year	|	[P/FCF]  high  5year	|
-|	76	|	high	|	7year	|	[P/FCF]  high  7year	|
-|	76	|	high	|	10year	|	[P/FCF]  high  10year	|
-|	76	|	high	|	3year	|	[P/FCF]  high  3year	|
-|	76	|	high	|	1year	|	[P/FCF]  high  1year	|
-|	76	|	latest	|	last	|	[P/FCF]  latest	|
-|	76	|	low	|	15year	|	[P/FCF]  low  15year	|
-|	76	|	low	|	5year	|	[P/FCF]  low  5year	|
-|	76	|	low	|	7year	|	[P/FCF]  low  7year	|
-|	76	|	low	|	10year	|	[P/FCF]  low  10year	|
-|	76	|	low	|	3year	|	[P/FCF]  low  3year	|
-|	76	|	low	|	1year	|	[P/FCF]  low  1year	|
-|	76	|	mean	|	15year	|	[P/FCF]  mean  15year	|
-|	76	|	mean	|	5year	|	[P/FCF]  mean  5year	|
-|	76	|	mean	|	7year	|	[P/FCF]  mean  7year	|
-|	76	|	mean	|	10year	|	[P/FCF]  mean  10year	|
-|	76	|	mean	|	3year	|	[P/FCF]  mean  3year	|
-|	76	|	mean	|	1year	|	[P/FCF]  mean  1year	|
-|	76	|	cagr	|	15year	|	[P/FCF]  cagr  15year	|
-|	76	|	cagr	|	5year	|	[P/FCF]  cagr  5year	|
-|	76	|	cagr	|	7year	|	[P/FCF]  cagr  7year	|
-|	76	|	cagr	|	10year	|	[P/FCF]  cagr  10year	|
-|	76	|	cagr	|	3year	|	[P/FCF]  cagr  3year	|
-|	76	|	cagr	|	1year	|	[P/FCF]  cagr  1year	|
-|	78	|	high	|	15year	|	[EV/OCF]  high  15year	|
-|	78	|	high	|	5year	|	[EV/OCF]  high  5year	|
-|	78	|	high	|	7year	|	[EV/OCF]  high  7year	|
-|	78	|	high	|	10year	|	[EV/OCF]  high  10year	|
-|	78	|	high	|	3year	|	[EV/OCF]  high  3year	|
-|	78	|	high	|	1year	|	[EV/OCF]  high  1year	|
-|	78	|	latest	|	last	|	[EV/OCF]  latest	|
-|	78	|	low	|	15year	|	[EV/OCF]  low  15year	|
-|	78	|	low	|	5year	|	[EV/OCF]  low  5year	|
-|	78	|	low	|	7year	|	[EV/OCF]  low  7year	|
-|	78	|	low	|	10year	|	[EV/OCF]  low  10year	|
-|	78	|	low	|	3year	|	[EV/OCF]  low  3year	|
-|	78	|	low	|	1year	|	[EV/OCF]  low  1year	|
-|	78	|	mean	|	15year	|	[EV/OCF]  mean  15year	|
-|	78	|	mean	|	5year	|	[EV/OCF]  mean  5year	|
-|	78	|	mean	|	7year	|	[EV/OCF]  mean  7year	|
-|	78	|	mean	|	10year	|	[EV/OCF]  mean  10year	|
-|	78	|	mean	|	3year	|	[EV/OCF]  mean  3year	|
-|	78	|	mean	|	1year	|	[EV/OCF]  mean  1year	|
-|	78	|	cagr	|	15year	|	[EV/OCF]  cagr  15year	|
-|	78	|	cagr	|	5year	|	[EV/OCF]  cagr  5year	|
-|	78	|	cagr	|	7year	|	[EV/OCF]  cagr  7year	|
-|	78	|	cagr	|	10year	|	[EV/OCF]  cagr  10year	|
-|	78	|	cagr	|	3year	|	[EV/OCF]  cagr  3year	|
-|	78	|	cagr	|	1year	|	[EV/OCF]  cagr  1year	|
-|	8	|	high	|	15year	|	[Book value/share]  high  15year	|
-|	8	|	high	|	5year	|	[Book value/share]  high  5year	|
-|	8	|	high	|	7year	|	[Book value/share]  high  7year	|
-|	8	|	high	|	10year	|	[Book value/share]  high  10year	|
-|	8	|	high	|	3year	|	[Book value/share]  high  3year	|
-|	8	|	high	|	1year	|	[Book value/share]  high  1year	|
-|	8	|	latest	|	last	|	[Book value/share]  latest	|
-|	8	|	low	|	15year	|	[Book value/share]  low  15year	|
-|	8	|	low	|	5year	|	[Book value/share]  low  5year	|
-|	8	|	low	|	7year	|	[Book value/share]  low  7year	|
-|	8	|	low	|	10year	|	[Book value/share]  low  10year	|
-|	8	|	low	|	3year	|	[Book value/share]  low  3year	|
-|	8	|	low	|	1year	|	[Book value/share]  low  1year	|
-|	8	|	mean	|	15year	|	[Book value/share]  mean  15year	|
-|	8	|	mean	|	5year	|	[Book value/share]  mean  5year	|
-|	8	|	mean	|	7year	|	[Book value/share]  mean  7year	|
-|	8	|	mean	|	10year	|	[Book value/share]  mean  10year	|
-|	8	|	mean	|	3year	|	[Book value/share]  mean  3year	|
-|	8	|	mean	|	1year	|	[Book value/share]  mean  1year	|
-|	8	|	sum	|	15year	|	[Book value/share]  sum  15year	|
-|	8	|	sum	|	5year	|	[Book value/share]  sum  5year	|
-|	8	|	sum	|	7year	|	[Book value/share]  sum  7year	|
-|	8	|	sum	|	10year	|	[Book value/share]  sum  10year	|
-|	8	|	sum	|	3year	|	[Book value/share]  sum  3year	|
-|	8	|	sum	|	1year	|	[Book value/share]  sum  1year	|
-|	8	|	cagr	|	15year	|	[Book value/share]  cagr  15year	|
-|	8	|	cagr	|	5year	|	[Book value/share]  cagr  5year	|
-|	8	|	cagr	|	7year	|	[Book value/share]  cagr  7year	|
-|	8	|	cagr	|	10year	|	[Book value/share]  cagr  10year	|
-|	8	|	cagr	|	3year	|	[Book value/share]  cagr  3year	|
-|	8	|	cagr	|	1year	|	[Book value/share]  cagr  1year	|
-|	9	|	high	|	15year	|	[P/(E)x]  high  15year	|
-|	9	|	high	|	5year	|	[P/(E)x]  high  5year	|
-|	9	|	high	|	7year	|	[P/(E)x]  high  7year	|
-|	9	|	high	|	10year	|	[P/(E)x]  high  10year	|
-|	9	|	high	|	3year	|	[P/(E)x]  high  3year	|
-|	9	|	latest	|	last	|	[P/(E)x]  latest	|
-|	9	|	low	|	15year	|	[P/(E)x]  low  15year	|
-|	9	|	low	|	5year	|	[P/(E)x]  low  5year	|
-|	9	|	low	|	7year	|	[P/(E)x]  low  7year	|
-|	9	|	low	|	10year	|	[P/(E)x]  low  10year	|
-|	9	|	low	|	3year	|	[P/(E)x]  low  3year	|
-|	9	|	mean	|	15year	|	[P/(E)x]  mean  15year	|
-|	9	|	mean	|	5year	|	[P/(E)x]  mean  5year	|
-|	9	|	mean	|	7year	|	[P/(E)x]  mean  7year	|
-|	9	|	mean	|	10year	|	[P/(E)x]  mean  10year	|
-|	9	|	mean	|	3year	|	[P/(E)x]  mean  3year	|
-|	92	|	high	|	15year	|	[Intang.assets-%]  high  15year	|
-|	92	|	high	|	5year	|	[Intang.assets-%]  high  5year	|
-|	92	|	high	|	7year	|	[Intang.assets-%]  high  7year	|
-|	92	|	high	|	10year	|	[Intang.assets-%]  high  10year	|
-|	92	|	high	|	3year	|	[Intang.assets-%]  high  3year	|
-|	92	|	high	|	1year	|	[Intang.assets-%]  high  1year	|
-|	92	|	latest	|	last	|	[Intang.assets-%]  latest 	|
-|	92	|	low	|	15year	|	[Intang.assets-%]  low  15year	|
-|	92	|	low	|	5year	|	[Intang.assets-%]  low  5year	|
-|	92	|	low	|	7year	|	[Intang.assets-%]  low  7year	|
-|	92	|	low	|	10year	|	[Intang.assets-%]  low  10year	|
-|	92	|	low	|	3year	|	[Intang.assets-%]  low  3year	|
-|	92	|	low	|	1year	|	[Intang.assets-%]  low  1year	|
-|	92	|	mean	|	15year	|	[Intang.assets-%]  mean  15year	|
-|	92	|	mean	|	5year	|	[Intang.assets-%]  mean  5year	|
-|	92	|	mean	|	7year	|	[Intang.assets-%]  mean  7year	|
-|	92	|	mean	|	10year	|	[Intang.assets-%]  mean  10year	|
-|	92	|	mean	|	3year	|	[Intang.assets-%]  mean  3year	|
-|	92	|	mean	|	1year	|	[Intang.assets-%]  mean  1year	|
-|	92	|	cagr	|	15year	|	[Intang.assets-%]  cagr  15year	|
-|	92	|	cagr	|	5year	|	[Intang.assets-%]  cagr  5year	|
-|	92	|	cagr	|	7year	|	[Intang.assets-%]  cagr  7year	|
-|	92	|	cagr	|	10year	|	[Intang.assets-%]  cagr  10year	|
-|	92	|	cagr	|	3year	|	[Intang.assets-%]  cagr  3year	|
-|	92	|	cagr	|	1year	|	[Intang.assets-%]  cagr  1year	|
-|	93	|	high	|	15year	|	[Workingcapital-%]  high  15year	|
-|	93	|	high	|	5year	|	[Workingcapital-%]  high  5year	|
-|	93	|	high	|	7year	|	[Workingcapital-%]  high  7year	|
-|	93	|	high	|	10year	|	[Workingcapital-%]  high  10year	|
-|	93	|	high	|	3year	|	[Workingcapital-%]  high  3year	|
-|	93	|	high	|	1year	|	[Workingcapital-%]  high  1year	|
-|	93	|	latest	|	last	|	[Workingcapital-%]  latest	|
-|	93	|	low	|	15year	|	[Workingcapital-%]  low  15year	|
-|	93	|	low	|	5year	|	[Workingcapital-%]  low  5year	|
-|	93	|	low	|	7year	|	[Workingcapital-%]  low  7year	|
-|	93	|	low	|	10year	|	[Workingcapital-%]  low  10year	|
-|	93	|	low	|	3year	|	[Workingcapital-%]  low  3year	|
-|	93	|	low	|	1year	|	[Workingcapital-%]  low  1year	|
-|	93	|	mean	|	15year	|	[Workingcapital-%]  mean  15year	|
-|	93	|	mean	|	5year	|	[Workingcapital-%]  mean  5year	|
-|	93	|	mean	|	7year	|	[Workingcapital-%]  mean  7year	|
-|	93	|	mean	|	10year	|	[Workingcapital-%]  mean  10year	|
-|	93	|	mean	|	3year	|	[Workingcapital-%]  mean  3year	|
-|	93	|	mean	|	1year	|	[Workingcapital-%]  mean  1year	|
-|	93	|	cagr	|	15year	|	[Workingcapital-%]  cagr  15year	|
-|	93	|	cagr	|	5year	|	[Workingcapital-%]  cagr  5year	|
-|	93	|	cagr	|	7year	|	[Workingcapital-%]  cagr  7year	|
-|	93	|	cagr	|	10year	|	[Workingcapital-%]  cagr  10year	|
-|	93	|	cagr	|	3year	|	[Workingcapital-%]  cagr  3year	|
-|	93	|	cagr	|	1year	|	[Workingcapital-%]  cagr  1year	|
-|	94	|	high	|	15year	|	[Revenue growth]  high  15year	|
-|	94	|	high	|	5year	|	[Revenue growth]  high  5year	|
-|	94	|	high	|	7year	|	[Revenue growth]  high  7year	|
-|	94	|	high	|	10year	|	[Revenue growth]  high  10year	|
-|	94	|	high	|	3year	|	[Revenue growth]  high  3year	|
-|	94	|	high	|	1year	|	[Revenue growth]  high  1year	|
-|	94	|	low	|	15year	|	[Revenue growth]  low  15year	|
-|	94	|	low	|	5year	|	[Revenue growth]  low  5year	|
-|	94	|	low	|	7year	|	[Revenue growth]  low  7year	|
-|	94	|	low	|	10year	|	[Revenue growth]  low  10year	|
-|	94	|	low	|	3year	|	[Revenue growth]  low  3year	|
-|	94	|	low	|	1year	|	[Revenue growth]  low  1year	|
-|	94	|	quarter	|	last	|	[Revenue growth]  quarter	|
-|	94	|	mean	|	15year	|	[Revenue growth]  mean  15year	|
-|	94	|	mean	|	5year	|	[Revenue growth]  mean  5year	|
-|	94	|	mean	|	7year	|	[Revenue growth]  mean  7year	|
-|	94	|	mean	|	10year	|	[Revenue growth]  mean  10year	|
-|	94	|	mean	|	3year	|	[Revenue growth]  mean  3year	|
-|	94	|	mean	|	1year	|	[Revenue growth]  mean  1year	|
-|	94	|	cagr	|	15year	|	[Revenue growth]  cagr  15year	|
-|	94	|	cagr	|	5year	|	[Revenue growth]  cagr  5year	|
-|	94	|	cagr	|	7year	|	[Revenue growth]  cagr  7year	|
-|	94	|	cagr	|	10year	|	[Revenue growth]  cagr  10year	|
-|	94	|	cagr	|	3year	|	[Revenue growth]  cagr  3year	|
-|	94	|	cagr	|	1year	|	[Revenue growth]  cagr  1year	|
-|	97	|	high	|	15year	|	[Earnings growth]  high  15year	|
-|	97	|	high	|	5year	|	[Earnings growth]  high  5year	|
-|	97	|	high	|	7year	|	[Earnings growth]  high  7year	|
-|	97	|	high	|	10year	|	[Earnings growth]  high  10year	|
-|	97	|	high	|	3year	|	[Earnings growth]  high  3year	|
-|	97	|	high	|	1year	|	[Earnings growth]  high  1year	|
-|	97	|	low	|	15year	|	[Earnings growth]  low  15year	|
-|	97	|	low	|	5year	|	[Earnings growth]  low  5year	|
-|	97	|	low	|	7year	|	[Earnings growth]  low  7year	|
-|	97	|	low	|	10year	|	[Earnings growth]  low  10year	|
-|	97	|	low	|	3year	|	[Earnings growth]  low  3year	|
-|	97	|	low	|	1year	|	[Earnings growth]  low  1year	|
-|	97	|	quarter	|	last	|	[Earnings growth]  quarter	|
-|	97	|	mean	|	15year	|	[Earnings growth]  mean  15year	|
-|	97	|	mean	|	5year	|	[Earnings growth]  mean  5year	|
-|	97	|	mean	|	7year	|	[Earnings growth]  mean  7year	|
-|	97	|	mean	|	10year	|	[Earnings growth]  mean  10year	|
-|	97	|	mean	|	3year	|	[Earnings growth]  mean  3year	|
-|	97	|	mean	|	1year	|	[Earnings growth]  mean  1year	|
-|	97	|	cagr	|	15year	|	[Earnings growth]  cagr  15year	|
-|	97	|	cagr	|	5year	|	[Earnings growth]  cagr  5year	|
-|	97	|	cagr	|	7year	|	[Earnings growth]  cagr  7year	|
-|	97	|	cagr	|	10year	|	[Earnings growth]  cagr  10year	|
-|	97	|	cagr	|	3year	|	[Earnings growth]  cagr  3year	|
-|	97	|	cagr	|	1year	|	[Earnings growth]  cagr  1year	|
-|	98	|	high	|	15year	|	[Dividend growth]  high  15year	|
-|	98	|	high	|	5year	|	[Dividend growth]  high  5year	|
-|	98	|	high	|	7year	|	[Dividend growth]  high  7year	|
-|	98	|	high	|	10year	|	[Dividend growth]  high  10year	|
-|	98	|	high	|	3year	|	[Dividend growth]  high  3year	|
-|	98	|	high	|	1year	|	[Dividend growth]  high  1year	|
-|	98	|	low	|	15year	|	[Dividend growth]  low  15year	|
-|	98	|	low	|	5year	|	[Dividend growth]  low  5year	|
-|	98	|	low	|	7year	|	[Dividend growth]  low  7year	|
-|	98	|	low	|	10year	|	[Dividend growth]  low  10year	|
-|	98	|	low	|	3year	|	[Dividend growth]  low  3year	|
-|	98	|	low	|	1year	|	[Dividend growth]  low  1year	|
-|	98	|	cagr	|	15year	|	[Dividend growth]  cagr  15year	|
-|	98	|	cagr	|	5year	|	[Dividend growth]  cagr  5year	|
-|	98	|	cagr	|	7year	|	[Dividend growth]  cagr  7year	|
-|	98	|	cagr	|	10year	|	[Dividend growth]  cagr  10year	|
-|	98	|	cagr	|	3year	|	[Dividend growth]  cagr  3year	|
-|	98	|	cagr	|	1year	|	[Dividend growth]  cagr  1year	|
-|	99	|	high	|	15year	|	[Book Value growth]  high  15year	|
-|	99	|	high	|	5year	|	[Book Value growth]  high  5year	|
-|	99	|	high	|	7year	|	[Book Value growth]  high  7year	|
-|	99	|	high	|	10year	|	[Book Value growth]  high  10year	|
-|	99	|	high	|	3year	|	[Book Value growth]  high  3year	|
-|	99	|	high	|	1year	|	[Book Value growth]  high  1year	|
-|	99	|	low	|	15year	|	[Book Value growth]  low  15year	|
-|	99	|	low	|	5year	|	[Book Value growth]  low  5year	|
-|	99	|	low	|	7year	|	[Book Value growth]  low  7year	|
-|	99	|	low	|	10year	|	[Book Value growth]  low  10year	|
-|	99	|	low	|	3year	|	[Book Value growth]  low  3year	|
-|	99	|	low	|	1year	|	[Book Value growth]  low  1year	|
-|	99	|	quarter	|	last	|	[Book Value growth]  quarter	|
-|	99	|	mean	|	15year	|	[Book Value growth]  mean  15year	|
-|	99	|	mean	|	5year	|	[Book Value growth]  mean  5year	|
-|	99	|	mean	|	7year	|	[Book Value growth]  mean  7year	|
-|	99	|	mean	|	10year	|	[Book Value growth]  mean  10year	|
-|	99	|	mean	|	3year	|	[Book Value growth]  mean  3year	|
-|	99	|	mean	|	1year	|	[Book Value growth]  mean  1year	|
-|	99	|	cagr	|	15year	|	[Book Value growth]  cagr  15year	|
-|	99	|	cagr	|	5year	|	[Book Value growth]  cagr  5year	|
-|	99	|	cagr	|	7year	|	[Book Value growth]  cagr  7year	|
-|	99	|	cagr	|	10year	|	[Book Value growth]  cagr  10year	|
-|	99	|	cagr	|	3year	|	[Book Value growth]  cagr  3year	|
-|	99	|	cagr	|	1year	|	[Book Value growth]  cagr  1year	|
-
-
-
+|	KpiId	|	Time	|	Calc	|	Description	|
+|  ---          | ----          | -----         | -----                 |  
+|	1	|	15year	|	high	|	[Dividend Yield]  high  15year	|
+|	1	|	5year	|	high	|	[Dividend Yield]  high  5year	|
+|	1	|	7year	|	high	|	[Dividend Yield]  high  7year	|
+|	1	|	10year	|	high	|	[Dividend Yield]  high  10year	|
+|	1	|	3year	|	high	|	[Dividend Yield]  high  3year	|
+|	1	|	1year	|	high	|	[Dividend Yield]  high  1year	|
+|	1	|	last	|	latest	|	[Dividend Yield]  latest	|
+|	1	|	15year	|	low	|	[Dividend Yield]  low  15year	|
+|	1	|	5year	|	low	|	[Dividend Yield]  low  5year	|
+|	1	|	7year	|	low	|	[Dividend Yield]  low  7year	|
+|	1	|	10year	|	low	|	[Dividend Yield]  low  10year	|
+|	1	|	3year	|	low	|	[Dividend Yield]  low  3year	|
+|	1	|	1year	|	low	|	[Dividend Yield]  low  1year	|
+|	1	|	15year	|	mean	|	[Dividend Yield]  mean  15year	|
+|	1	|	5year	|	mean	|	[Dividend Yield]  mean  5year	|
+|	1	|	7year	|	mean	|	[Dividend Yield]  mean  7year	|
+|	1	|	10year	|	mean	|	[Dividend Yield]  mean  10year	|
+|	1	|	3year	|	mean	|	[Dividend Yield]  mean  3year	|
+|	1	|	1year	|	mean	|	[Dividend Yield]  mean  1year	|
+|	1	|	15year	|	sum	|	[Dividend Yield]  sum  15year	|
+|	1	|	5year	|	sum	|	[Dividend Yield]  sum  5year	|
+|	1	|	7year	|	sum	|	[Dividend Yield]  sum  7year	|
+|	1	|	10year	|	sum	|	[Dividend Yield]  sum  10year	|
+|	1	|	3year	|	sum	|	[Dividend Yield]  sum  3year	|
+|	1	|	1year	|	sum	|	[Dividend Yield]  sum  1year	|
+|	1	|	15year	|	cagr	|	[Dividend Yield]  cagr  15year	|
+|	1	|	5year	|	cagr	|	[Dividend Yield]  cagr  5year	|
+|	1	|	7year	|	cagr	|	[Dividend Yield]  cagr  7year	|
+|	1	|	10year	|	cagr	|	[Dividend Yield]  cagr  10year	|
+|	1	|	3year	|	cagr	|	[Dividend Yield]  cagr  3year	|
+|	1	|	1year	|	cagr	|	[Dividend Yield]  cagr  1year	|
+|	10	|	15year	|	high	|	[EV/EBIT]  high  15year	|
+|	10	|	5year	|	high	|	[EV/EBIT]  high  5year	|
+|	10	|	7year	|	high	|	[EV/EBIT]  high  7year	|
+|	10	|	10year	|	high	|	[EV/EBIT]  high  10year	|
+|	10	|	3year	|	high	|	[EV/EBIT]  high  3year	|
+|	10	|	1year	|	high	|	[EV/EBIT]  high  1year	|
+|	10	|	last	|	latest	|	[EV/EBIT]  latest	|
+|	10	|	15year	|	low	|	[EV/EBIT]  low  15year	|
+|	10	|	5year	|	low	|	[EV/EBIT]  low  5year	|
+|	10	|	7year	|	low	|	[EV/EBIT]  low  7year	|
+|	10	|	10year	|	low	|	[EV/EBIT]  low  10year	|
+|	10	|	3year	|	low	|	[EV/EBIT]  low  3year	|
+|	10	|	1year	|	low	|	[EV/EBIT]  low  1year	|
+|	10	|	15year	|	mean	|	[EV/EBIT]  mean  15year	|
+|	10	|	5year	|	mean	|	[EV/EBIT]  mean  5year	|
+|	10	|	7year	|	mean	|	[EV/EBIT]  mean  7year	|
+|	10	|	10year	|	mean	|	[EV/EBIT]  mean  10year	|
+|	10	|	3year	|	mean	|	[EV/EBIT]  mean  3year	|
+|	10	|	1year	|	mean	|	[EV/EBIT]  mean  1year	|
+|	10	|	15year	|	cagr	|	[EV/EBIT]  cagr  15year	|
+|	10	|	5year	|	cagr	|	[EV/EBIT]  cagr  5year	|
+|	10	|	7year	|	cagr	|	[EV/EBIT]  cagr  7year	|
+|	10	|	10year	|	cagr	|	[EV/EBIT]  cagr  10year	|
+|	10	|	3year	|	cagr	|	[EV/EBIT]  cagr  3year	|
+|	10	|	1year	|	cagr	|	[EV/EBIT]  cagr  1year	|
+|	100	|	15year	|	high	|	[Assets growth]  high  15year	|
+|	100	|	5year	|	high	|	[Assets growth]  high  5year	|
+|	100	|	7year	|	high	|	[Assets growth]  high  7year	|
+|	100	|	10year	|	high	|	[Assets growth]  high  10year	|
+|	100	|	3year	|	high	|	[Assets growth]  high  3year	|
+|	100	|	1year	|	high	|	[Assets growth]  high  1year	|
+|	100	|	15year	|	low	|	[Assets growth]  low  15year	|
+|	100	|	5year	|	low	|	[Assets growth]  low  5year	|
+|	100	|	7year	|	low	|	[Assets growth]  low  7year	|
+|	100	|	10year	|	low	|	[Assets growth]  low  10year	|
+|	100	|	3year	|	low	|	[Assets growth]  low  3year	|
+|	100	|	1year	|	low	|	[Assets growth]  low  1year	|
+|	100	|	last	|	latest	|	[Assets growth]  latest	|
+|	100	|	15year	|	mean	|	[Assets growth]  mean  15year	|
+|	100	|	5year	|	mean	|	[Assets growth]  mean  5year	|
+|	100	|	7year	|	mean	|	[Assets growth]  mean  7year	|
+|	100	|	10year	|	mean	|	[Assets growth]  mean  10year	|
+|	100	|	3year	|	mean	|	[Assets growth]  mean  3year	|
+|	100	|	1year	|	mean	|	[Assets growth]  mean  1year	|
+|	100	|	15year	|	cagr	|	[Assets growth]  cagr  15year	|
+|	100	|	5year	|	cagr	|	[Assets growth]  cagr  5year	|
+|	100	|	7year	|	cagr	|	[Assets growth]  cagr  7year	|
+|	100	|	10year	|	cagr	|	[Assets growth]  cagr  10year	|
+|	100	|	3year	|	cagr	|	[Assets growth]  cagr  3year	|
+|	100	|	1year	|	cagr	|	[Assets growth]  cagr  1year	|
+|	11	|	15year	|	high	|	[EV/EBITDA]  high  15year	|
+|	11	|	5year	|	high	|	[EV/EBITDA]  high  5year	|
+|	11	|	7year	|	high	|	[EV/EBITDA]  high  7year	|
+|	11	|	10year	|	high	|	[EV/EBITDA]  high  10year	|
+|	11	|	3year	|	high	|	[EV/EBITDA]  high  3year	|
+|	11	|	1year	|	high	|	[EV/EBITDA]  high  1year	|
+|	11	|	last	|	latest	|	[EV/EBITDA]  latest	|
+|	11	|	15year	|	low	|	[EV/EBITDA]  low  15year	|
+|	11	|	5year	|	low	|	[EV/EBITDA]  low  5year	|
+|	11	|	7year	|	low	|	[EV/EBITDA]  low  7year	|
+|	11	|	10year	|	low	|	[EV/EBITDA]  low  10year	|
+|	11	|	3year	|	low	|	[EV/EBITDA]  low  3year	|
+|	11	|	1year	|	low	|	[EV/EBITDA]  low  1year	|
+|	11	|	15year	|	mean	|	[EV/EBITDA]  mean  15year	|
+|	11	|	5year	|	mean	|	[EV/EBITDA]  mean  5year	|
+|	11	|	7year	|	mean	|	[EV/EBITDA]  mean  7year	|
+|	11	|	10year	|	mean	|	[EV/EBITDA]  mean  10year	|
+|	11	|	3year	|	mean	|	[EV/EBITDA]  mean  3year	|
+|	11	|	1year	|	mean	|	[EV/EBITDA]  mean  1year	|
+|	11	|	15year	|	cagr	|	[EV/EBITDA]  cagr  15year	|
+|	11	|	5year	|	cagr	|	[EV/EBITDA]  cagr  5year	|
+|	11	|	7year	|	cagr	|	[EV/EBITDA]  cagr  7year	|
+|	11	|	10year	|	cagr	|	[EV/EBITDA]  cagr  10year	|
+|	11	|	3year	|	cagr	|	[EV/EBITDA]  cagr  3year	|
+|	11	|	1year	|	cagr	|	[EV/EBITDA]  cagr  1year	|
+|	12	|	15year	|	high	|	[EV/E]  high  15year	|
+|	12	|	5year	|	high	|	[EV/E]  high  5year	|
+|	12	|	7year	|	high	|	[EV/E]  high  7year	|
+|	12	|	10year	|	high	|	[EV/E]  high  10year	|
+|	12	|	3year	|	high	|	[EV/E]  high  3year	|
+|	12	|	1year	|	high	|	[EV/E]  high  1year	|
+|	12	|	last	|	latest	|	[EV/E]  latest	|
+|	12	|	15year	|	low	|	[EV/E]  low  15year	|
+|	12	|	5year	|	low	|	[EV/E]  low  5year	|
+|	12	|	7year	|	low	|	[EV/E]  low  7year	|
+|	12	|	10year	|	low	|	[EV/E]  low  10year	|
+|	12	|	3year	|	low	|	[EV/E]  low  3year	|
+|	12	|	1year	|	low	|	[EV/E]  low  1year	|
+|	12	|	15year	|	mean	|	[EV/E]  mean  15year	|
+|	12	|	5year	|	mean	|	[EV/E]  mean  5year	|
+|	12	|	7year	|	mean	|	[EV/E]  mean  7year	|
+|	12	|	10year	|	mean	|	[EV/E]  mean  10year	|
+|	12	|	3year	|	mean	|	[EV/E]  mean  3year	|
+|	12	|	1year	|	mean	|	[EV/E]  mean  1year	|
+|	12	|	15year	|	cagr	|	[EV/E]  cagr  15year	|
+|	12	|	5year	|	cagr	|	[EV/E]  cagr  5year	|
+|	12	|	7year	|	cagr	|	[EV/E]  cagr  7year	|
+|	12	|	10year	|	cagr	|	[EV/E]  cagr  10year	|
+|	12	|	3year	|	cagr	|	[EV/E]  cagr  3year	|
+|	12	|	1year	|	cagr	|	[EV/E]  cagr  1year	|
+|	125	|	15year	|	high	|	[Profit  before tax]  high  15year	|
+|	125	|	5year	|	high	|	[Profit  before tax]  high  5year	|
+|	125	|	7year	|	high	|	[Profit  before tax]  high  7year	|
+|	125	|	10year	|	high	|	[Profit  before tax]  high  10year	|
+|	125	|	3year	|	high	|	[Profit  before tax]  high  3year	|
+|	125	|	1year	|	high	|	[Profit  before tax]  high  1year	|
+|	125	|	15year	|	low	|	[Profit  before tax]  low  15year	|
+|	125	|	5year	|	low	|	[Profit  before tax]  low  5year	|
+|	125	|	7year	|	low	|	[Profit  before tax]  low  7year	|
+|	125	|	10year	|	low	|	[Profit  before tax]  low  10year	|
+|	125	|	3year	|	low	|	[Profit  before tax]  low  3year	|
+|	125	|	1year	|	low	|	[Profit  before tax]  low  1year	|
+|	125	|	last	|	latest	|	[Profit  before tax] latest	|
+|	125	|	15year	|	mean	|	[Profit  before tax]  mean  15year	|
+|	125	|	5year	|	mean	|	[Profit  before tax]  mean  5year	|
+|	125	|	7year	|	mean	|	[Profit  before tax]  mean  7year	|
+|	125	|	10year	|	mean	|	[Profit  before tax]  mean  10year	|
+|	125	|	3year	|	mean	|	[Profit  before tax]  mean  3year	|
+|	125	|	1year	|	mean	|	[Profit  before tax]  mean  1year	|
+|	125	|	15year	|	sum	|	[Profit  before tax]  sum  15year	|
+|	125	|	5year	|	sum	|	[Profit  before tax]  sum  5year	|
+|	125	|	7year	|	sum	|	[Profit  before tax]  sum  7year	|
+|	125	|	10year	|	sum	|	[Profit  before tax]  sum  10year	|
+|	125	|	3year	|	sum	|	[Profit  before tax]  sum  3year	|
+|	125	|	1year	|	sum	|	[Profit  before tax]  sum  1year	|
+|	125	|	15year	|	cagr	|	[Profit  before tax]  cagr  15year	|
+|	125	|	5year	|	cagr	|	[Profit  before tax]  cagr  5year	|
+|	125	|	7year	|	cagr	|	[Profit  before tax]  cagr  7year	|
+|	125	|	10year	|	cagr	|	[Profit  before tax]  cagr  10year	|
+|	125	|	3year	|	cagr	|	[Profit  before tax]  cagr  3year	|
+|	125	|	1year	|	cagr	|	[Profit  before tax]  cagr  1year	|
+|	125	|	last	|	psh	|	[Profit  before tax]  psh	|
+|	126	|	15year	|	high	|	[Intangible assets]  high  15year	|
+|	126	|	5year	|	high	|	[Intangible assets]  high  5year	|
+|	126	|	7year	|	high	|	[Intangible assets]  high  7year	|
+|	126	|	10year	|	high	|	[Intangible assets]  high  10year	|
+|	126	|	3year	|	high	|	[Intangible assets]  high  3year	|
+|	126	|	1year	|	high	|	[Intangible assets]  high  1year	|
+|	126	|	15year	|	low	|	[Intangible assets]  low  15year	|
+|	126	|	5year	|	low	|	[Intangible assets]  low  5year	|
+|	126	|	7year	|	low	|	[Intangible assets]  low  7year	|
+|	126	|	10year	|	low	|	[Intangible assets]  low  10year	|
+|	126	|	3year	|	low	|	[Intangible assets]  low  3year	|
+|	126	|	1year	|	low	|	[Intangible assets]  low  1year	|
+|	126	|	last	|	latest	|	[Intangible assets] latest	|
+|	126	|	15year	|	mean	|	[Intangible assets]  mean  15year	|
+|	126	|	5year	|	mean	|	[Intangible assets]  mean  5year	|
+|	126	|	7year	|	mean	|	[Intangible assets]  mean  7year	|
+|	126	|	10year	|	mean	|	[Intangible assets]  mean  10year	|
+|	126	|	3year	|	mean	|	[Intangible assets]  mean  3year	|
+|	126	|	1year	|	mean	|	[Intangible assets]  mean  1year	|
+|	126	|	15year	|	sum	|	[Intangible assets]  sum  15year	|
+|	126	|	5year	|	sum	|	[Intangible assets]  sum  5year	|
+|	126	|	7year	|	sum	|	[Intangible assets]  sum  7year	|
+|	126	|	10year	|	sum	|	[Intangible assets]  sum  10year	|
+|	126	|	3year	|	sum	|	[Intangible assets]  sum  3year	|
+|	126	|	1year	|	sum	|	[Intangible assets]  sum  1year	|
+|	126	|	15year	|	cagr	|	[Intangible assets]  cagr  15year	|
+|	126	|	5year	|	cagr	|	[Intangible assets]  cagr  5year	|
+|	126	|	7year	|	cagr	|	[Intangible assets]  cagr  7year	|
+|	126	|	10year	|	cagr	|	[Intangible assets]  cagr  10year	|
+|	126	|	3year	|	cagr	|	[Intangible assets]  cagr  3year	|
+|	126	|	1year	|	cagr	|	[Intangible assets]  cagr  1year	|
+|	126	|	last	|	psh	|	[Intangible assets]  psh	|
+|	127	|	15year	|	high	|	[Tangible assets]  high  15year	|
+|	127	|	5year	|	high	|	[Tangible assets]  high  5year	|
+|	127	|	7year	|	high	|	[Tangible assets]  high  7year	|
+|	127	|	10year	|	high	|	[Tangible assets]  high  10year	|
+|	127	|	3year	|	high	|	[Tangible assets]  high  3year	|
+|	127	|	1year	|	high	|	[Tangible assets]  high  1year	|
+|	127	|	15year	|	low	|	[Tangible assets]  low  15year	|
+|	127	|	5year	|	low	|	[Tangible assets]  low  5year	|
+|	127	|	7year	|	low	|	[Tangible assets]  low  7year	|
+|	127	|	10year	|	low	|	[Tangible assets]  low  10year	|
+|	127	|	3year	|	low	|	[Tangible assets]  low  3year	|
+|	127	|	1year	|	low	|	[Tangible assets]  low  1year	|
+|	127	|	last	|	latest	|	[Tangible assets]  latest	|
+|	127	|	15year	|	mean	|	[Tangible assets]  mean  15year	|
+|	127	|	5year	|	mean	|	[Tangible assets]  mean  5year	|
+|	127	|	7year	|	mean	|	[Tangible assets]  mean  7year	|
+|	127	|	10year	|	mean	|	[Tangible assets]  mean  10year	|
+|	127	|	3year	|	mean	|	[Tangible assets]  mean  3year	|
+|	127	|	1year	|	mean	|	[Tangible assets]  mean  1year	|
+|	127	|	15year	|	sum	|	[Tangible assets]  sum  15year	|
+|	127	|	5year	|	sum	|	[Tangible assets]  sum  5year	|
+|	127	|	7year	|	sum	|	[Tangible assets]  sum  7year	|
+|	127	|	10year	|	sum	|	[Tangible assets]  sum  10year	|
+|	127	|	3year	|	sum	|	[Tangible assets]  sum  3year	|
+|	127	|	1year	|	sum	|	[Tangible assets]  sum  1year	|
+|	127	|	15year	|	cagr	|	[Tangible assets]  cagr  15year	|
+|	127	|	5year	|	cagr	|	[Tangible assets]  cagr  5year	|
+|	127	|	7year	|	cagr	|	[Tangible assets]  cagr  7year	|
+|	127	|	10year	|	cagr	|	[Tangible assets]  cagr  10year	|
+|	127	|	3year	|	cagr	|	[Tangible assets]  cagr  3year	|
+|	127	|	1year	|	cagr	|	[Tangible assets]  cagr  1year	|
+|	127	|	last	|	psh	|	[Tangible assets]  psh	|
+|	129	|	15year	|	high	|	[Non-current assets]  high  15year	|
+|	129	|	5year	|	high	|	[Non-current assets]  high  5year	|
+|	129	|	7year	|	high	|	[Non-current assets]  high  7year	|
+|	129	|	10year	|	high	|	[Non-current assets]  high  10year	|
+|	129	|	3year	|	high	|	[Non-current assets]  high  3year	|
+|	129	|	1year	|	high	|	[Non-current assets]  high  1year	|
+|	129	|	15year	|	low	|	[Non-current assets]  low  15year	|
+|	129	|	5year	|	low	|	[Non-current assets]  low  5year	|
+|	129	|	7year	|	low	|	[Non-current assets]  low  7year	|
+|	129	|	10year	|	low	|	[Non-current assets]  low  10year	|
+|	129	|	3year	|	low	|	[Non-current assets]  low  3year	|
+|	129	|	1year	|	low	|	[Non-current assets]  low  1year	|
+|	129	|	last	|	latest	|	[Non-current assets]  latest	|
+|	129	|	15year	|	mean	|	[Non-current assets]  mean  15year	|
+|	129	|	5year	|	mean	|	[Non-current assets]  mean  5year	|
+|	129	|	7year	|	mean	|	[Non-current assets]  mean  7year	|
+|	129	|	10year	|	mean	|	[Non-current assets]  mean  10year	|
+|	129	|	3year	|	mean	|	[Non-current assets]  mean  3year	|
+|	129	|	1year	|	mean	|	[Non-current assets]  mean  1year	|
+|	129	|	15year	|	sum	|	[Non-current assets]  sum  15year	|
+|	129	|	5year	|	sum	|	[Non-current assets]  sum  5year	|
+|	129	|	7year	|	sum	|	[Non-current assets]  sum  7year	|
+|	129	|	10year	|	sum	|	[Non-current assets]  sum  10year	|
+|	129	|	3year	|	sum	|	[Non-current assets]  sum  3year	|
+|	129	|	1year	|	sum	|	[Non-current assets]  sum  1year	|
+|	129	|	15year	|	cagr	|	[Non-current assets]  cagr  15year	|
+|	129	|	5year	|	cagr	|	[Non-current assets]  cagr  5year	|
+|	129	|	7year	|	cagr	|	[Non-current assets]  cagr  7year	|
+|	129	|	10year	|	cagr	|	[Non-current assets]  cagr  10year	|
+|	129	|	3year	|	cagr	|	[Non-current assets]  cagr  3year	|
+|	129	|	1year	|	cagr	|	[Non-current assets]  cagr  1year	|
+|	129	|	last	|	psh	|	[Non-current assets]  psh	|
+|	13	|	15year	|	high	|	[EV/FCF]  high  15year	|
+|	13	|	5year	|	high	|	[EV/FCF]  high  5year	|
+|	13	|	7year	|	high	|	[EV/FCF]  high  7year	|
+|	13	|	10year	|	high	|	[EV/FCF]  high  10year	|
+|	13	|	3year	|	high	|	[EV/FCF]  high  3year	|
+|	13	|	1year	|	high	|	[EV/FCF]  high  1year	|
+|	13	|	last	|	latest	|	[EV/FCF]  latest	|
+|	13	|	15year	|	low	|	[EV/FCF]  low  15year	|
+|	13	|	5year	|	low	|	[EV/FCF]  low  5year	|
+|	13	|	7year	|	low	|	[EV/FCF]  low  7year	|
+|	13	|	10year	|	low	|	[EV/FCF]  low  10year	|
+|	13	|	3year	|	low	|	[EV/FCF]  low  3year	|
+|	13	|	1year	|	low	|	[EV/FCF]  low  1year	|
+|	13	|	15year	|	mean	|	[EV/FCF]  mean  15year	|
+|	13	|	5year	|	mean	|	[EV/FCF]  mean  5year	|
+|	13	|	7year	|	mean	|	[EV/FCF]  mean  7year	|
+|	13	|	10year	|	mean	|	[EV/FCF]  mean  10year	|
+|	13	|	3year	|	mean	|	[EV/FCF]  mean  3year	|
+|	13	|	1year	|	mean	|	[EV/FCF]  mean  1year	|
+|	13	|	15year	|	cagr	|	[EV/FCF]  cagr  15year	|
+|	13	|	5year	|	cagr	|	[EV/FCF]  cagr  5year	|
+|	13	|	7year	|	cagr	|	[EV/FCF]  cagr  7year	|
+|	13	|	10year	|	cagr	|	[EV/FCF]  cagr  10year	|
+|	13	|	3year	|	cagr	|	[EV/FCF]  cagr  3year	|
+|	13	|	1year	|	cagr	|	[EV/FCF]  cagr  1year	|
+|	130	|	15year	|	high	|	[Cash]  high  15year	|
+|	130	|	5year	|	high	|	[Cash]  high  5year	|
+|	130	|	7year	|	high	|	[Cash]  high  7year	|
+|	130	|	10year	|	high	|	[Cash]  high  10year	|
+|	130	|	3year	|	high	|	[Cash]  high  3year	|
+|	130	|	1year	|	high	|	[Cash]  high  1year	|
+|	130	|	15year	|	low	|	[Cash]  low  15year	|
+|	130	|	5year	|	low	|	[Cash]  low  5year	|
+|	130	|	7year	|	low	|	[Cash]  low  7year	|
+|	130	|	10year	|	low	|	[Cash]  low  10year	|
+|	130	|	3year	|	low	|	[Cash]  low  3year	|
+|	130	|	1year	|	low	|	[Cash]  low  1year	|
+|	130	|	last	|	latest	|	[Cash]  latest	|
+|	130	|	15year	|	mean	|	[Cash]  mean  15year	|
+|	130	|	5year	|	mean	|	[Cash]  mean  5year	|
+|	130	|	7year	|	mean	|	[Cash]  mean  7year	|
+|	130	|	10year	|	mean	|	[Cash]  mean  10year	|
+|	130	|	3year	|	mean	|	[Cash]  mean  3year	|
+|	130	|	1year	|	mean	|	[Cash]  mean  1year	|
+|	130	|	15year	|	sum	|	[Cash]  sum  15year	|
+|	130	|	5year	|	sum	|	[Cash]  sum  5year	|
+|	130	|	7year	|	sum	|	[Cash]  sum  7year	|
+|	130	|	10year	|	sum	|	[Cash]  sum  10year	|
+|	130	|	3year	|	sum	|	[Cash]  sum  3year	|
+|	130	|	1year	|	sum	|	[Cash]  sum  1year	|
+|	130	|	15year	|	cagr	|	[Cash]  cagr  15year	|
+|	130	|	5year	|	cagr	|	[Cash]  cagr  5year	|
+|	130	|	7year	|	cagr	|	[Cash]  cagr  7year	|
+|	130	|	10year	|	cagr	|	[Cash]  cagr  10year	|
+|	130	|	3year	|	cagr	|	[Cash]  cagr  3year	|
+|	130	|	1year	|	cagr	|	[Cash]  cagr  1year	|
+|	130	|	last	|	psh	|	[Cash]  psh	|
+|	131	|	15year	|	high	|	[Current assets]  high  15year	|
+|	131	|	5year	|	high	|	[Current assets]  high  5year	|
+|	131	|	7year	|	high	|	[Current assets]  high  7year	|
+|	131	|	10year	|	high	|	[Current assets]  high  10year	|
+|	131	|	3year	|	high	|	[Current assets]  high  3year	|
+|	131	|	1year	|	high	|	[Current assets]  high  1year	|
+|	131	|	15year	|	low	|	[Current assets]  low  15year	|
+|	131	|	5year	|	low	|	[Current assets]  low  5year	|
+|	131	|	7year	|	low	|	[Current assets]  low  7year	|
+|	131	|	10year	|	low	|	[Current assets]  low  10year	|
+|	131	|	3year	|	low	|	[Current assets]  low  3year	|
+|	131	|	1year	|	low	|	[Current assets]  low  1year	|
+|	131	|	last	|	latest	|	[Current assets]  latest	|
+|	131	|	15year	|	mean	|	[Current assets]  mean  15year	|
+|	131	|	5year	|	mean	|	[Current assets]  mean  5year	|
+|	131	|	7year	|	mean	|	[Current assets]  mean  7year	|
+|	131	|	10year	|	mean	|	[Current assets]  mean  10year	|
+|	131	|	3year	|	mean	|	[Current assets]  mean  3year	|
+|	131	|	1year	|	mean	|	[Current assets]  mean  1year	|
+|	131	|	15year	|	sum	|	[Current assets]  sum  15year	|
+|	131	|	5year	|	sum	|	[Current assets]  sum  5year	|
+|	131	|	7year	|	sum	|	[Current assets]  sum  7year	|
+|	131	|	10year	|	sum	|	[Current assets]  sum  10year	|
+|	131	|	3year	|	sum	|	[Current assets]  sum  3year	|
+|	131	|	1year	|	sum	|	[Current assets]  sum  1year	|
+|	131	|	15year	|	cagr	|	[Current assets]  cagr  15year	|
+|	131	|	5year	|	cagr	|	[Current assets]  cagr  5year	|
+|	131	|	7year	|	cagr	|	[Current assets]  cagr  7year	|
+|	131	|	10year	|	cagr	|	[Current assets]  cagr  10year	|
+|	131	|	3year	|	cagr	|	[Current assets]  cagr  3year	|
+|	131	|	1year	|	cagr	|	[Current assets]  cagr  1year	|
+|	131	|	last	|	psh	|	[Current assets]  psh	|
+|	132	|	15year	|	high	|	[Non-current liabilities]  high  15year	|
+|	132	|	5year	|	high	|	[Non-current liabilities]  high  5year	|
+|	132	|	7year	|	high	|	[Non-current liabilities]  high  7year	|
+|	132	|	10year	|	high	|	[Non-current liabilities]  high  10year	|
+|	132	|	3year	|	high	|	[Non-current liabilities]  high  3year	|
+|	132	|	1year	|	high	|	[Non-current liabilities]  high  1year	|
+|	132	|	15year	|	low	|	[Non-current liabilities]  low  15year	|
+|	132	|	5year	|	low	|	[Non-current liabilities]  low  5year	|
+|	132	|	7year	|	low	|	[Non-current liabilities]  low  7year	|
+|	132	|	10year	|	low	|	[Non-current liabilities]  low  10year	|
+|	132	|	3year	|	low	|	[Non-current liabilities]  low  3year	|
+|	132	|	1year	|	low	|	[Non-current liabilities]  low  1year	|
+|	132	|	last	|	latest	|	[Non-current liabilities]  latest	|
+|	132	|	15year	|	mean	|	[Non-current liabilities]  mean  15year	|
+|	132	|	5year	|	mean	|	[Non-current liabilities]  mean  5year	|
+|	132	|	7year	|	mean	|	[Non-current liabilities]  mean  7year	|
+|	132	|	10year	|	mean	|	[Non-current liabilities]  mean  10year	|
+|	132	|	3year	|	mean	|	[Non-current liabilities]  mean  3year	|
+|	132	|	1year	|	mean	|	[Non-current liabilities]  mean  1year	|
+|	132	|	15year	|	sum	|	[Non-current liabilities]  sum  15year	|
+|	132	|	5year	|	sum	|	[Non-current liabilities]  sum  5year	|
+|	132	|	7year	|	sum	|	[Non-current liabilities]  sum  7year	|
+|	132	|	10year	|	sum	|	[Non-current liabilities]  sum  10year	|
+|	132	|	3year	|	sum	|	[Non-current liabilities]  sum  3year	|
+|	132	|	1year	|	sum	|	[Non-current liabilities]  sum  1year	|
+|	132	|	15year	|	cagr	|	[Non-current liabilities]  cagr  15year	|
+|	132	|	5year	|	cagr	|	[Non-current liabilities]  cagr  5year	|
+|	132	|	7year	|	cagr	|	[Non-current liabilities]  cagr  7year	|
+|	132	|	10year	|	cagr	|	[Non-current liabilities]  cagr  10year	|
+|	132	|	3year	|	cagr	|	[Non-current liabilities]  cagr  3year	|
+|	132	|	1year	|	cagr	|	[Non-current liabilities]  cagr  1year	|
+|	132	|	last	|	psh	|	[Non-current liabilities]  psh	|
+|	133	|	15year	|	high	|	[Current liabilities]  high  15year	|
+|	133	|	5year	|	high	|	[Current liabilities]  high  5year	|
+|	133	|	7year	|	high	|	[Current liabilities]  high  7year	|
+|	133	|	10year	|	high	|	[Current liabilities]  high  10year	|
+|	133	|	3year	|	high	|	[Current liabilities]  high  3year	|
+|	133	|	1year	|	high	|	[Current liabilities]  high  1year	|
+|	133	|	15year	|	low	|	[Current liabilities]  low  15year	|
+|	133	|	5year	|	low	|	[Current liabilities]  low  5year	|
+|	133	|	7year	|	low	|	[Current liabilities]  low  7year	|
+|	133	|	10year	|	low	|	[Current liabilities]  low  10year	|
+|	133	|	3year	|	low	|	[Current liabilities]  low  3year	|
+|	133	|	1year	|	low	|	[Current liabilities]  low  1year	|
+|	133	|	last	|	latest	|	[Current liabilities]  latest	|
+|	133	|	15year	|	mean	|	[Current liabilities]  mean  15year	|
+|	133	|	5year	|	mean	|	[Current liabilities]  mean  5year	|
+|	133	|	7year	|	mean	|	[Current liabilities]  mean  7year	|
+|	133	|	10year	|	mean	|	[Current liabilities]  mean  10year	|
+|	133	|	3year	|	mean	|	[Current liabilities]  mean  3year	|
+|	133	|	1year	|	mean	|	[Current liabilities]  mean  1year	|
+|	133	|	15year	|	sum	|	[Current liabilities]  sum  15year	|
+|	133	|	5year	|	sum	|	[Current liabilities]  sum  5year	|
+|	133	|	7year	|	sum	|	[Current liabilities]  sum  7year	|
+|	133	|	10year	|	sum	|	[Current liabilities]  sum  10year	|
+|	133	|	3year	|	sum	|	[Current liabilities]  sum  3year	|
+|	133	|	1year	|	sum	|	[Current liabilities]  sum  1year	|
+|	133	|	15year	|	cagr	|	[Current liabilities]  cagr  15year	|
+|	133	|	5year	|	cagr	|	[Current liabilities]  cagr  5year	|
+|	133	|	7year	|	cagr	|	[Current liabilities]  cagr  7year	|
+|	133	|	10year	|	cagr	|	[Current liabilities]  cagr  10year	|
+|	133	|	3year	|	cagr	|	[Current liabilities]  cagr  3year	|
+|	133	|	1year	|	cagr	|	[Current liabilities]  cagr  1year	|
+|	133	|	last	|	psh	|	[Current liabilities]  psh	|
+|	134	|	15year	|	high	|	[Total Equity and Liabilities]  high  15year	|
+|	134	|	5year	|	high	|	[Total Equity and Liabilities]  high  5year	|
+|	134	|	7year	|	high	|	[Total Equity and Liabilities]  high  7year	|
+|	134	|	10year	|	high	|	[Total Equity and Liabilities]  high  10year	|
+|	134	|	3year	|	high	|	[Total Equity and Liabilities]  high  3year	|
+|	134	|	1year	|	high	|	[Total Equity and Liabilities]  high  1year	|
+|	134	|	15year	|	low	|	[Total Equity and Liabilities]  low  15year	|
+|	134	|	5year	|	low	|	[Total Equity and Liabilities]  low  5year	|
+|	134	|	7year	|	low	|	[Total Equity and Liabilities]  low  7year	|
+|	134	|	10year	|	low	|	[Total Equity and Liabilities]  low  10year	|
+|	134	|	3year	|	low	|	[Total Equity and Liabilities]  low  3year	|
+|	134	|	1year	|	low	|	[Total Equity and Liabilities]  low  1year	|
+|	134	|	last	|	latest	|	[Total Equity and Liabilities]  latest	|
+|	134	|	15year	|	mean	|	[Total Equity and Liabilities]  mean  15year	|
+|	134	|	5year	|	mean	|	[Total Equity and Liabilities]  mean  5year	|
+|	134	|	7year	|	mean	|	[Total Equity and Liabilities]  mean  7year	|
+|	134	|	10year	|	mean	|	[Total Equity and Liabilities]  mean  10year	|
+|	134	|	3year	|	mean	|	[Total Equity and Liabilities]  mean  3year	|
+|	134	|	1year	|	mean	|	[Total Equity and Liabilities]  mean  1year	|
+|	134	|	15year	|	sum	|	[Total Equity and Liabilities]  sum  15year	|
+|	134	|	5year	|	sum	|	[Total Equity and Liabilities]  sum  5year	|
+|	134	|	7year	|	sum	|	[Total Equity and Liabilities]  sum  7year	|
+|	134	|	10year	|	sum	|	[Total Equity and Liabilities]  sum  10year	|
+|	134	|	3year	|	sum	|	[Total Equity and Liabilities]  sum  3year	|
+|	134	|	1year	|	sum	|	[Total Equity and Liabilities]  sum  1year	|
+|	134	|	15year	|	cagr	|	[Total Equity and Liabilities]  cagr  15year	|
+|	134	|	5year	|	cagr	|	[Total Equity and Liabilities]  cagr  5year	|
+|	134	|	7year	|	cagr	|	[Total Equity and Liabilities]  cagr  7year	|
+|	134	|	10year	|	cagr	|	[Total Equity and Liabilities]  cagr  10year	|
+|	134	|	3year	|	cagr	|	[Total Equity and Liabilities]  cagr  3year	|
+|	134	|	1year	|	cagr	|	[Total Equity and Liabilities]  cagr  1year	|
+|	134	|	last	|	psh	|	[Total Equity and Liabilities]  psh	|
+|	135	|	15year	|	high	|	[Gross profit]  high  15year	|
+|	135	|	5year	|	high	|	[Gross profit]  high  5year	|
+|	135	|	7year	|	high	|	[Gross profit]  high  7year	|
+|	135	|	10year	|	high	|	[Gross profit]  high  10year	|
+|	135	|	3year	|	high	|	[Gross profit]  high  3year	|
+|	135	|	1year	|	high	|	[Gross profit]  high  1year	|
+|	135	|	15year	|	low	|	[Gross profit]  low  15year	|
+|	135	|	5year	|	low	|	[Gross profit]  low  5year	|
+|	135	|	7year	|	low	|	[Gross profit]  low  7year	|
+|	135	|	10year	|	low	|	[Gross profit]  low  10year	|
+|	135	|	3year	|	low	|	[Gross profit]  low  3year	|
+|	135	|	1year	|	low	|	[Gross profit]  low  1year	|
+|	135	|	last	|	latest	|	[Gross profit]  latest	|
+|	135	|	15year	|	mean	|	[Gross profit]  mean  15year	|
+|	135	|	5year	|	mean	|	[Gross profit]  mean  5year	|
+|	135	|	7year	|	mean	|	[Gross profit]  mean  7year	|
+|	135	|	10year	|	mean	|	[Gross profit]  mean  10year	|
+|	135	|	3year	|	mean	|	[Gross profit]  mean  3year	|
+|	135	|	1year	|	mean	|	[Gross profit]  mean  1year	|
+|	135	|	15year	|	sum	|	[Gross profit]  sum  15year	|
+|	135	|	5year	|	sum	|	[Gross profit]  sum  5year	|
+|	135	|	7year	|	sum	|	[Gross profit]  sum  7year	|
+|	135	|	10year	|	sum	|	[Gross profit]  sum  10year	|
+|	135	|	3year	|	sum	|	[Gross profit]  sum  3year	|
+|	135	|	1year	|	sum	|	[Gross profit]  sum  1year	|
+|	135	|	15year	|	cagr	|	[Gross profit]  cagr  15year	|
+|	135	|	5year	|	cagr	|	[Gross profit]  cagr  5year	|
+|	135	|	7year	|	cagr	|	[Gross profit]  cagr  7year	|
+|	135	|	10year	|	cagr	|	[Gross profit]  cagr  10year	|
+|	135	|	3year	|	cagr	|	[Gross profit]  cagr  3year	|
+|	135	|	1year	|	cagr	|	[Gross profit]  cagr  1year	|
+|	135	|	last	|	psh	|	[Gross profit]  psh	|
+|	137	|	15year	|	high	|	[Total liabilities]  high  15year	|
+|	137	|	5year	|	high	|	[Total liabilities]  high  5year	|
+|	137	|	7year	|	high	|	[Total liabilities]  high  7year	|
+|	137	|	10year	|	high	|	[Total liabilities]  high  10year	|
+|	137	|	3year	|	high	|	[Total liabilities]  high  3year	|
+|	137	|	1year	|	high	|	[Total liabilities]  high  1year	|
+|	137	|	15year	|	low	|	[Total liabilities]  low  15year	|
+|	137	|	5year	|	low	|	[Total liabilities]  low  5year	|
+|	137	|	7year	|	low	|	[Total liabilities]  low  7year	|
+|	137	|	10year	|	low	|	[Total liabilities]  low  10year	|
+|	137	|	3year	|	low	|	[Total liabilities]  low  3year	|
+|	137	|	1year	|	low	|	[Total liabilities]  low  1year	|
+|	137	|	last	|	latest	|	[Total liabilities]  latest	|
+|	137	|	15year	|	mean	|	[Total liabilities]  mean  15year	|
+|	137	|	5year	|	mean	|	[Total liabilities]  mean  5year	|
+|	137	|	7year	|	mean	|	[Total liabilities]  mean  7year	|
+|	137	|	10year	|	mean	|	[Total liabilities]  mean  10year	|
+|	137	|	3year	|	mean	|	[Total liabilities]  mean  3year	|
+|	137	|	1year	|	mean	|	[Total liabilities]  mean  1year	|
+|	137	|	15year	|	sum	|	[Total liabilities]  sum  15year	|
+|	137	|	5year	|	sum	|	[Total liabilities]  sum  5year	|
+|	137	|	7year	|	sum	|	[Total liabilities]  sum  7year	|
+|	137	|	10year	|	sum	|	[Total liabilities]  sum  10year	|
+|	137	|	3year	|	sum	|	[Total liabilities]  sum  3year	|
+|	137	|	1year	|	sum	|	[Total liabilities]  sum  1year	|
+|	137	|	15year	|	cagr	|	[Total liabilities]  cagr  15year	|
+|	137	|	5year	|	cagr	|	[Total liabilities]  cagr  5year	|
+|	137	|	7year	|	cagr	|	[Total liabilities]  cagr  7year	|
+|	137	|	10year	|	cagr	|	[Total liabilities]  cagr  10year	|
+|	137	|	3year	|	cagr	|	[Total liabilities]  cagr  3year	|
+|	137	|	1year	|	cagr	|	[Total liabilities]  cagr  1year	|
+|	137	|	last	|	psh	|	[Total liabilities]  psh	|
+|	138	|	15year	|	high	|	[Cash flow - Financing ]  high  15year	|
+|	138	|	5year	|	high	|	[Cash flow - Financing ]  high  5year	|
+|	138	|	7year	|	high	|	[Cash flow - Financing ]  high  7year	|
+|	138	|	10year	|	high	|	[Cash flow - Financing ]  high  10year	|
+|	138	|	3year	|	high	|	[Cash flow - Financing ]  high  3year	|
+|	138	|	1year	|	high	|	[Cash flow - Financing ]  high  1year	|
+|	138	|	15year	|	low	|	[Cash flow - Financing ]  low  15year	|
+|	138	|	5year	|	low	|	[Cash flow - Financing ]  low  5year	|
+|	138	|	7year	|	low	|	[Cash flow - Financing ]  low  7year	|
+|	138	|	10year	|	low	|	[Cash flow - Financing ]  low  10year	|
+|	138	|	3year	|	low	|	[Cash flow - Financing ]  low  3year	|
+|	138	|	1year	|	low	|	[Cash flow - Financing ]  low  1year	|
+|	138	|	last	|	latest	|	[Cash flow - Financing ]  latest	|
+|	138	|	15year	|	mean	|	[Cash flow - Financing ]  mean  15year	|
+|	138	|	5year	|	mean	|	[Cash flow - Financing ]  mean  5year	|
+|	138	|	7year	|	mean	|	[Cash flow - Financing ]  mean  7year	|
+|	138	|	10year	|	mean	|	[Cash flow - Financing ]  mean  10year	|
+|	138	|	3year	|	mean	|	[Cash flow - Financing ]  mean  3year	|
+|	138	|	1year	|	mean	|	[Cash flow - Financing ]  mean  1year	|
+|	138	|	15year	|	sum	|	[Cash flow - Financing ]  sum  15year	|
+|	138	|	5year	|	sum	|	[Cash flow - Financing ]  sum  5year	|
+|	138	|	7year	|	sum	|	[Cash flow - Financing ]  sum  7year	|
+|	138	|	10year	|	sum	|	[Cash flow - Financing ]  sum  10year	|
+|	138	|	3year	|	sum	|	[Cash flow - Financing ]  sum  3year	|
+|	138	|	1year	|	sum	|	[Cash flow - Financing ]  sum  1year	|
+|	138	|	15year	|	cagr	|	[Cash flow - Financing ]  cagr  15year	|
+|	138	|	5year	|	cagr	|	[Cash flow - Financing ]  cagr  5year	|
+|	138	|	7year	|	cagr	|	[Cash flow - Financing ]  cagr  7year	|
+|	138	|	10year	|	cagr	|	[Cash flow - Financing ]  cagr  10year	|
+|	138	|	3year	|	cagr	|	[Cash flow - Financing ]  cagr  3year	|
+|	138	|	1year	|	cagr	|	[Cash flow - Financing ]  cagr  1year	|
+|	138	|	last	|	psh	|	[Cash flow - Financing ]  psh	|
+|	148	|	15year	|	high	|	[Ordinary Dividend Yield]  high  15year	|
+|	148	|	5year	|	high	|	[Ordinary Dividend Yield]  high  5year	|
+|	148	|	7year	|	high	|	[Ordinary Dividend Yield]  high  7year	|
+|	148	|	10year	|	high	|	[Ordinary Dividend Yield]  high  10year	|
+|	148	|	3year	|	high	|	[Ordinary Dividend Yield]  high  3year	|
+|	148	|	1year	|	high	|	[Ordinary Dividend Yield]  high  1year	|
+|	148	|	last	|	latest	|	[Ordinary Dividend Yield]  latest	|
+|	148	|	15year	|	low	|	[Ordinary Dividend Yield]  low  15year	|
+|	148	|	5year	|	low	|	[Ordinary Dividend Yield]  low  5year	|
+|	148	|	7year	|	low	|	[Ordinary Dividend Yield]  low  7year	|
+|	148	|	10year	|	low	|	[Ordinary Dividend Yield]  low  10year	|
+|	148	|	3year	|	low	|	[Ordinary Dividend Yield]  low  3year	|
+|	148	|	1year	|	low	|	[Ordinary Dividend Yield]  low  1year	|
+|	148	|	15year	|	mean	|	[Ordinary Dividend Yield]  mean  15year	|
+|	148	|	5year	|	mean	|	[Ordinary Dividend Yield]  mean  5year	|
+|	148	|	7year	|	mean	|	[Ordinary Dividend Yield]  mean  7year	|
+|	148	|	10year	|	mean	|	[Ordinary Dividend Yield]  mean  10year	|
+|	148	|	3year	|	mean	|	[Ordinary Dividend Yield]  mean  3year	|
+|	148	|	1year	|	mean	|	[Ordinary Dividend Yield]  mean  1year	|
+|	148	|	15year	|	sum	|	[Ordinary Dividend Yield]  sum  15year	|
+|	148	|	5year	|	sum	|	[Ordinary Dividend Yield]  sum  5year	|
+|	148	|	7year	|	sum	|	[Ordinary Dividend Yield]  sum  7year	|
+|	148	|	10year	|	sum	|	[Ordinary Dividend Yield]  sum  10year	|
+|	148	|	3year	|	sum	|	[Ordinary Dividend Yield]  sum  3year	|
+|	148	|	1year	|	sum	|	[Ordinary Dividend Yield]  sum  1year	|
+|	148	|	15year	|	cagr	|	[Ordinary Dividend Yield]  cagr  15year	|
+|	148	|	5year	|	cagr	|	[Ordinary Dividend Yield]  cagr  5year	|
+|	148	|	7year	|	cagr	|	[Ordinary Dividend Yield]  cagr  7year	|
+|	148	|	10year	|	cagr	|	[Ordinary Dividend Yield]  cagr  10year	|
+|	148	|	3year	|	cagr	|	[Ordinary Dividend Yield]  cagr  3year	|
+|	148	|	1year	|	cagr	|	[Ordinary Dividend Yield]  cagr  1year	|
+|	15	|	15year	|	high	|	[EV/S]  high  15year	|
+|	15	|	5year	|	high	|	[EV/S]  high  5year	|
+|	15	|	7year	|	high	|	[EV/S]  high  7year	|
+|	15	|	10year	|	high	|	[EV/S]  high  10year	|
+|	15	|	3year	|	high	|	[EV/S]  high  3year	|
+|	15	|	1year	|	high	|	[EV/S]  high  1year	|
+|	15	|	last	|	latest	|	[EV/S]  latest	|
+|	15	|	15year	|	low	|	[EV/S]  low  15year	|
+|	15	|	5year	|	low	|	[EV/S]  low  5year	|
+|	15	|	7year	|	low	|	[EV/S]  low  7year	|
+|	15	|	10year	|	low	|	[EV/S]  low  10year	|
+|	15	|	3year	|	low	|	[EV/S]  low  3year	|
+|	15	|	1year	|	low	|	[EV/S]  low  1year	|
+|	15	|	15year	|	mean	|	[EV/S]  mean  15year	|
+|	15	|	5year	|	mean	|	[EV/S]  mean  5year	|
+|	15	|	7year	|	mean	|	[EV/S]  mean  7year	|
+|	15	|	10year	|	mean	|	[EV/S]  mean  10year	|
+|	15	|	3year	|	mean	|	[EV/S]  mean  3year	|
+|	15	|	1year	|	mean	|	[EV/S]  mean  1year	|
+|	15	|	15year	|	cagr	|	[EV/S]  cagr  15year	|
+|	15	|	5year	|	cagr	|	[EV/S]  cagr  5year	|
+|	15	|	7year	|	cagr	|	[EV/S]  cagr  7year	|
+|	15	|	10year	|	cagr	|	[EV/S]  cagr  10year	|
+|	15	|	3year	|	cagr	|	[EV/S]  cagr  3year	|
+|	15	|	1year	|	cagr	|	[EV/S]  cagr  1year	|
+|	151	|	last	|	default	|	[Stock price] lastest close	|
+|	151	|	1day	|	return	|	[Stock price] Performance 1day	|
+|	151	|	15year	|	return	|	[Stock price] Performance 15year	|
+|	151	|	5year	|	return	|	[Stock price] Performance 5year	|
+|	151	|	1month	|	return	|	[Stock price] Performance 1month	|
+|	151	|	7year	|	return	|	[Stock price] Performance 7year	|
+|	151	|	6month	|	return	|	[Stock price] Performance 6month	|
+|	151	|	10year	|	return	|	[Stock price] Performance 10year	|
+|	151	|	3month	|	return	|	[Stock price] Performance 3month	|
+|	151	|	3year	|	return	|	[Stock price] Performance 3year	|
+|	151	|	1week	|	return	|	[Stock price] Performance 1week	|
+|	151	|	1year	|	return	|	[Stock price] Performance 1year	|
+|	152	|	15year	|	default	|	[Stock price] Total return 15year	|
+|	152	|	5year	|	default	|	[Stock price] Total return 5year	|
+|	152	|	7year	|	default	|	[Stock price] Total return 7year	|
+|	152	|	10year	|	default	|	[Stock price] Total return 10year	|
+|	152	|	3year	|	default	|	[Stock price] Total return 3year	|
+|	152	|	1year	|	default	|	[Stock price] Total return 1year	|
+|	153	|	1day	|	default	|	[Latest Price / High-Low]    1day	|
+|	153	|	5year	|	default	|	[Latest Price / High-Low]    5year	|
+|	153	|	1month	|	default	|	[Latest Price / High-Low]    1month	|
+|	153	|	6month	|	default	|	[Latest Price / High-Low]    6month	|
+|	153	|	3month	|	default	|	[Latest Price / High-Low]    3month	|
+|	153	|	3year	|	default	|	[Latest Price / High-Low]    3year	|
+|	153	|	1week	|	default	|	[Latest Price / High-Low]    1week	|
+|	153	|	1year	|	default	|	[Latest Price / High-Low]    1year	|
+|	153	|	1day	|	high	|	[Stock price] lastest high	|
+|	153	|	5year	|	high	|	[Stock price] high 5year	|
+|	153	|	1month	|	high	|	[Stock price] high 1month	|
+|	153	|	6month	|	high	|	[Stock price] high 6month	|
+|	153	|	3month	|	high	|	[Stock price] high 3month	|
+|	153	|	3year	|	high	|	[Stock price] high 3year	|
+|	153	|	1week	|	high	|	[Stock price] high 1week	|
+|	153	|	1year	|	high	|	[Stock price] high 1 year	|
+|	153	|	1day	|	low	|	[Stock price] lastest low	|
+|	153	|	5year	|	low	|	[Stock price] low 5 year	|
+|	153	|	1month	|	low	|	[Stock price] low 1 month	|
+|	153	|	6month	|	low	|	[Stock price] low 6month	|
+|	153	|	3month	|	low	|	[Stock price] low 3 month	|
+|	153	|	3year	|	low	|	[Stock price] low 3year	|
+|	153	|	1week	|	low	|	[Stock price] low 1week	|
+|	153	|	1year	|	low	|	[Stock price] low 1year	|
+|	311	|	50day	|	default	|	[Volatility H-L %]    50day	|
+|	311	|	100day	|	default	|	[Volatility H-L %]    100day	|
+|	311	|	10day	|	default	|	[Volatility H-L %]    10day	|
+|	311	|	30day	|	default	|	[Volatility H-L %]    30day	|
+|	311	|	20day	|	default	|	[Volatility H-L %]    20day	|
+|	312	|	50day	|	default	|	[Volatility Standard deviation]  50day	|
+|	312	|	100day	|	default	|	[Volatility Standard deviation]  100day	|
+|	312	|	10day	|	default	|	[Volatility Standard deviation]  10day	|
+|	312	|	30day	|	default	|	[Volatility Standard deviation]  30day	|
+|	312	|	20day	|	default	|	[Volatility Standard deviation]  20day	|
+|	313	|	last	|	mean	|	[Volume] latest	|
+|	313	|	50day	|	mean	|	[Volume]  mean  50day	|
+|	313	|	5day	|	mean	|	[Volume]  mean  5day	|
+|	313	|	100day	|	mean	|	[Volume]  mean  100day	|
+|	313	|	10day	|	mean	|	[Volume]  mean  10day	|
+|	313	|	20day	|	mean	|	[Volume]  mean  20day	|
+|	314	|	50day	|	growth	|	[Volume] trend 50day	|
+|	314	|	5day	|	growth	|	[Volume] trend 5day	|
+|	314	|	100day	|	growth	|	[Volume] trend 100day	|
+|	314	|	10day	|	growth	|	[Volume] trend 10day	|
+|	314	|	20day	|	growth	|	[Volume] trend 20day	|
+|	315	|	1day	|	diff	|	[Price Gap] down 1day	|
+|	315	|	50day	|	diff	|	[Price Gap] down 50day	|
+|	315	|	5day	|	diff	|	[Price Gap] down 5day	|
+|	315	|	100day	|	diff	|	[Price Gap] down 100day	|
+|	315	|	10day	|	diff	|	[Price Gap] down 10day	|
+|	315	|	30day	|	diff	|	[Price Gap] down 30day	|
+|	316	|	1day	|	diff	|	[Price Gap] up 1day	|
+|	316	|	50day	|	diff	|	[Price Gap] up 50day	|
+|	316	|	5day	|	diff	|	[Price Gap] up 5day	|
+|	316	|	100day	|	diff	|	[Price Gap] up 100day	|
+|	316	|	10day	|	diff	|	[Price Gap] up 10day	|
+|	316	|	30day	|	diff	|	[Price Gap] up 30day	|
+|	317	|	50day	|	mean	|	[Moving Average]  mean  50day	|
+|	317	|	5day	|	mean	|	[Moving Average]  mean  5day	|
+|	317	|	100day	|	mean	|	[Moving Average]  mean  100day	|
+|	317	|	70day	|	mean	|	[Moving Average]  mean  70day	|
+|	317	|	10day	|	mean	|	[Moving Average]  mean  10day	|
+|	317	|	20day	|	mean	|	[Moving Average]  mean  20day	|
+|	317	|	200day	|	mean	|	[Moving Average]  mean  200day	|
+|	318	|	50day	|	diff	|	[Last Stock Price / MA]  diff  50day	|
+|	318	|	5day	|	diff	|	[Last Stock Price / MA]  diff  5day	|
+|	318	|	100day	|	diff	|	[Last Stock Price / MA]  diff  100day	|
+|	318	|	70day	|	diff	|	[Last Stock Price / MA]  diff  70day	|
+|	318	|	10day	|	diff	|	[Last Stock Price / MA]  diff  10day	|
+|	318	|	20day	|	diff	|	[Last Stock Price / MA]  diff  20day	|
+|	318	|	200day	|	diff	|	[Last Stock Price / MA]  diff  200day	|
+|	158	|	ma20ma50	|	diff	|	[MA / MA]  diff  ma20ma50	|
+|	158	|	ma20ma70	|	diff	|	[MA / MA]  diff  ma20ma70	|
+|	158	|	ma50ma200	|	diff	|	[MA / MA]  diff  ma50ma200	|
+|	158	|	ma5ma20	|	diff	|	[MA / MA]  diff  ma5ma20	|
+|	159	|	last	|	default	|	[RSI] 14day	|
+|	16	|	15year	|	high	|	[E/EV (%)]  high  15year	|
+|	16	|	5year	|	high	|	[E/EV (%)]  high  5year	|
+|	16	|	7year	|	high	|	[E/EV (%)]  high  7year	|
+|	16	|	10year	|	high	|	[E/EV (%)]  high  10year	|
+|	16	|	3year	|	high	|	[E/EV (%)]  high  3year	|
+|	16	|	1year	|	high	|	[E/EV (%)]  high  1year	|
+|	16	|	last	|	latest	|	[E/EV (%)]  latest	|
+|	16	|	15year	|	low	|	[E/EV (%)]  low  15year	|
+|	16	|	5year	|	low	|	[E/EV (%)]  low  5year	|
+|	16	|	7year	|	low	|	[E/EV (%)]  low  7year	|
+|	16	|	10year	|	low	|	[E/EV (%)]  low  10year	|
+|	16	|	3year	|	low	|	[E/EV (%)]  low  3year	|
+|	16	|	1year	|	low	|	[E/EV (%)]  low  1year	|
+|	16	|	15year	|	mean	|	[E/EV (%)]  mean  15year	|
+|	16	|	5year	|	mean	|	[E/EV (%)]  mean  5year	|
+|	16	|	7year	|	mean	|	[E/EV (%)]  mean  7year	|
+|	16	|	10year	|	mean	|	[E/EV (%)]  mean  10year	|
+|	16	|	3year	|	mean	|	[E/EV (%)]  mean  3year	|
+|	16	|	1year	|	mean	|	[E/EV (%)]  mean  1year	|
+|	16	|	15year	|	cagr	|	[E/EV (%)]  cagr  15year	|
+|	16	|	5year	|	cagr	|	[E/EV (%)]  cagr  5year	|
+|	16	|	7year	|	cagr	|	[E/EV (%)]  cagr  7year	|
+|	16	|	10year	|	cagr	|	[E/EV (%)]  cagr  10year	|
+|	16	|	3year	|	cagr	|	[E/EV (%)]  cagr  3year	|
+|	16	|	1year	|	cagr	|	[E/EV (%)]  cagr  1year	|
+|	160	|	1day	|	trend	|	[RSI]  trend  1day	|
+|	160	|	5day	|	trend	|	[RSI]  trend  5day	|
+|	160	|	7day	|	trend	|	[RSI]  trend  7day	|
+|	160	|	3day	|	trend	|	[RSI]  trend  3day	|
+|	161	|	last	|	mean	|	[Bollinger band]  middle	|
+|	161	|	last	|	diff	|	[Bollinger band]  distance	|
+|	161	|	last	|	over	|	[Bollinger band]  over	|
+|	161	|	last	|	under	|	[Bollinger band]  under	|
+|	321	|	last	|	diff	|	[Bollinger band]  diff	|
+|	322	|	last	|	diff	|	[Last Stock Price / BB]  diff	|
+|	163	|	last	|	rank	|	[Magic Formula]  rank	|
+|	164	|	last	|	point	|	[Graham Strategy]  point 	|
+|	165	|	last	|	point	|	[Dividend strategy]  point	|
+|	307	|	last	|	default	|	[Adj. NCAV / share]	|
+|	308	|	last	|	default	|	[NCAV/share]	|
+|	309	|	last	|	default	|	[Adj. Price / NCAV]	|
+|	310	|	last	|	default	|	[Price/NCAV]	|
+|	167	|	last	|	point	|	[F-Score]  point	|
+|	168	|	last	|	default	|	[Listing history] months	|
+|	169	|	1day	|	return	|	[Stock price]  Relative performance  1day	|
+|	169	|	15year	|	return	|	[Stock price]  Relative performance  15year	|
+|	169	|	5year	|	return	|	[Stock price]  Relative performance  5year	|
+|	169	|	1month	|	return	|	[Stock price]  Relative performance  1month	|
+|	169	|	7year	|	return	|	[Stock price]  Relative performance  7year	|
+|	169	|	6month	|	return	|	[Stock price]  Relative performance  6month	|
+|	169	|	10year	|	return	|	[Stock price]  Relative performance  10year	|
+|	169	|	3month	|	return	|	[Stock price]  Relative performance  3month	|
+|	169	|	3year	|	return	|	[Stock price]  Relative performance  3year	|
+|	169	|	1week	|	return	|	[Stock price]  Relative performance  1week	|
+|	169	|	1year	|	return	|	[Stock price]  Relative performance  1year	|
+|	17	|	15year	|	high	|	[EBIT/EV (%)]  high  15year	|
+|	17	|	5year	|	high	|	[EBIT/EV (%)]  high  5year	|
+|	17	|	7year	|	high	|	[EBIT/EV (%)]  high  7year	|
+|	17	|	10year	|	high	|	[EBIT/EV (%)]  high  10year	|
+|	17	|	3year	|	high	|	[EBIT/EV (%)]  high  3year	|
+|	17	|	1year	|	high	|	[EBIT/EV (%)]  high  1year	|
+|	17	|	last	|	latest	|	[EBIT/EV (%)]  latest	|
+|	17	|	15year	|	low	|	[EBIT/EV (%)]  low  15year	|
+|	17	|	5year	|	low	|	[EBIT/EV (%)]  low  5year	|
+|	17	|	7year	|	low	|	[EBIT/EV (%)]  low  7year	|
+|	17	|	10year	|	low	|	[EBIT/EV (%)]  low  10year	|
+|	17	|	3year	|	low	|	[EBIT/EV (%)]  low  3year	|
+|	17	|	1year	|	low	|	[EBIT/EV (%)]  low  1year	|
+|	17	|	15year	|	mean	|	[EBIT/EV (%)]  mean  15year	|
+|	17	|	5year	|	mean	|	[EBIT/EV (%)]  mean  5year	|
+|	17	|	7year	|	mean	|	[EBIT/EV (%)]  mean  7year	|
+|	17	|	10year	|	mean	|	[EBIT/EV (%)]  mean  10year	|
+|	17	|	3year	|	mean	|	[EBIT/EV (%)]  mean  3year	|
+|	17	|	1year	|	mean	|	[EBIT/EV (%)]  mean  1year	|
+|	17	|	15year	|	cagr	|	[EBIT/EV (%)]  cagr  15year	|
+|	17	|	5year	|	cagr	|	[EBIT/EV (%)]  cagr  5year	|
+|	17	|	7year	|	cagr	|	[EBIT/EV (%)]  cagr  7year	|
+|	17	|	10year	|	cagr	|	[EBIT/EV (%)]  cagr  10year	|
+|	17	|	3year	|	cagr	|	[EBIT/EV (%)]  cagr  3year	|
+|	17	|	1year	|	cagr	|	[EBIT/EV (%)]  cagr  1year	|
+|	170	|	1day	|	diff	|	[Volume]  Relative volume  1day	|
+|	170	|	50day	|	diff	|	[Volume]  Relative volume  50day	|
+|	170	|	5day	|	diff	|	[Volume]  Relative volume  5day	|
+|	170	|	10day	|	diff	|	[Volume]  Relative volume  10day	|
+|	170	|	20day	|	diff	|	[Volume]  Relative volume  20day	|
+|	171	|	last	|	sum	|	[F-Score & Graham]  sum	|
+|	172	|	last	|	sum	|	[F-Score & Dividend]  sum	|
+|	173	|	last	|	sum	|	[F-Score & Graham & Dividend]  sum	|
+|	174	|	15year	|	stabil	|	[Earnings]   stabil  15year	|
+|	174	|	5year	|	stabil	|	[Earnings]   stabil  5year	|
+|	174	|	7year	|	stabil	|	[Earnings]   stabil  7year	|
+|	174	|	10year	|	stabil	|	[Earnings]   stabil  10year	|
+|	174	|	3year	|	stabil	|	[Earnings]   stabil  3year	|
+|	175	|	15year	|	stabil	|	[EBIT]  stabil  15year	|
+|	175	|	5year	|	stabil	|	[EBIT]  stabil  5year	|
+|	175	|	7year	|	stabil	|	[EBIT]  stabil  7year	|
+|	175	|	10year	|	stabil	|	[EBIT]  stabil  10year	|
+|	175	|	3year	|	stabil	|	[EBIT]  stabil  3year	|
+|	176	|	15year	|	stabil	|	[EBITDA]  stabil  15year	|
+|	176	|	5year	|	stabil	|	[EBITDA]  stabil  5year	|
+|	176	|	7year	|	stabil	|	[EBITDA]  stabil  7year	|
+|	176	|	10year	|	stabil	|	[EBITDA]  stabil  10year	|
+|	176	|	3year	|	stabil	|	[EBITDA]  stabil  3year	|
+|	177	|	15year	|	stabil	|	[Dividends]   stabil  15year	|
+|	177	|	5year	|	stabil	|	[Dividends]   stabil  5year	|
+|	177	|	7year	|	stabil	|	[Dividends]   stabil  7year	|
+|	177	|	10year	|	stabil	|	[Dividends]   stabil  10year	|
+|	177	|	3year	|	stabil	|	[Dividends]   stabil  3year	|
+|	178	|	15year	|	stabil	|	[Cash Flow Stability]  stabil  15year	|
+|	178	|	5year	|	stabil	|	[Cash Flow Stability]  stabil  5year	|
+|	178	|	7year	|	stabil	|	[Cash Flow Stability]  stabil  7year	|
+|	178	|	10year	|	stabil	|	[Cash Flow Stability]  stabil  10year	|
+|	178	|	3year	|	stabil	|	[Cash Flow Stability]  stabil  3year	|
+|	179	|	15year	|	stabil	|	[Free Cash Flow]  stabil  15year	|
+|	179	|	5year	|	stabil	|	[Free Cash Flow]  stabil  5year	|
+|	179	|	7year	|	stabil	|	[Free Cash Flow]  stabil  7year	|
+|	179	|	10year	|	stabil	|	[Free Cash Flow]  stabil  10year	|
+|	179	|	3year	|	stabil	|	[Free Cash Flow]  stabil  3year	|
+|	18	|	15year	|	high	|	[P/B-tang]  high  15year	|
+|	18	|	5year	|	high	|	[P/B-tang]  high  5year	|
+|	18	|	7year	|	high	|	[P/B-tang]  high  7year	|
+|	18	|	10year	|	high	|	[P/B-tang]  high  10year	|
+|	18	|	3year	|	high	|	[P/B-tang]  high  3year	|
+|	18	|	1year	|	high	|	[P/B-tang]  high  1year	|
+|	18	|	last	|	latest	|	[P/B-tang]  latest	|
+|	18	|	15year	|	low	|	[P/B-tang]  low  15year	|
+|	18	|	5year	|	low	|	[P/B-tang]  low  5year	|
+|	18	|	7year	|	low	|	[P/B-tang]  low  7year	|
+|	18	|	10year	|	low	|	[P/B-tang]  low  10year	|
+|	18	|	3year	|	low	|	[P/B-tang]  low  3year	|
+|	18	|	1year	|	low	|	[P/B-tang]  low  1year	|
+|	18	|	15year	|	mean	|	[P/B-tang]  mean  15year	|
+|	18	|	5year	|	mean	|	[P/B-tang]  mean  5year	|
+|	18	|	7year	|	mean	|	[P/B-tang]  mean  7year	|
+|	18	|	10year	|	mean	|	[P/B-tang]  mean  10year	|
+|	18	|	3year	|	mean	|	[P/B-tang]  mean  3year	|
+|	18	|	1year	|	mean	|	[P/B-tang]  mean  1year	|
+|	18	|	15year	|	cagr	|	[P/B-tang]  cagr  15year	|
+|	18	|	5year	|	cagr	|	[P/B-tang]  cagr  5year	|
+|	18	|	7year	|	cagr	|	[P/B-tang]  cagr  7year	|
+|	18	|	10year	|	cagr	|	[P/B-tang]  cagr  10year	|
+|	18	|	3year	|	cagr	|	[P/B-tang]  cagr  3year	|
+|	18	|	1year	|	cagr	|	[P/B-tang]  cagr  1year	|
+|	180	|	last	|	default	|	[Number of days to next report]	|
+|	181	|	last	|	default	|	[Number of days after update]	|
+|	19	|	15year	|	high	|	[PEG]  high  15year	|
+|	19	|	5year	|	high	|	[PEG]  high  5year	|
+|	19	|	7year	|	high	|	[PEG]  high  7year	|
+|	19	|	10year	|	high	|	[PEG]  high  10year	|
+|	19	|	3year	|	high	|	[PEG]  high  3year	|
+|	19	|	1year	|	high	|	[PEG]  high  1year	|
+|	19	|	last	|	latest	|	[PEG]  latest	|
+|	19	|	15year	|	low	|	[PEG]  low  15year	|
+|	19	|	5year	|	low	|	[PEG]  low  5year	|
+|	19	|	7year	|	low	|	[PEG]  low  7year	|
+|	19	|	10year	|	low	|	[PEG]  low  10year	|
+|	19	|	3year	|	low	|	[PEG]  low  3year	|
+|	19	|	1year	|	low	|	[PEG]  low  1year	|
+|	19	|	15year	|	mean	|	[PEG]  mean  15year	|
+|	19	|	5year	|	mean	|	[PEG]  mean  5year	|
+|	19	|	7year	|	mean	|	[PEG]  mean  7year	|
+|	19	|	10year	|	mean	|	[PEG]  mean  10year	|
+|	19	|	3year	|	mean	|	[PEG]  mean  3year	|
+|	19	|	1year	|	mean	|	[PEG]  mean  1year	|
+|	19	|	15year	|	cagr	|	[PEG]  cagr  15year	|
+|	19	|	5year	|	cagr	|	[PEG]  cagr  5year	|
+|	19	|	7year	|	cagr	|	[PEG]  cagr  7year	|
+|	19	|	10year	|	cagr	|	[PEG]  cagr  10year	|
+|	19	|	3year	|	cagr	|	[PEG]  cagr  3year	|
+|	19	|	1year	|	cagr	|	[PEG]  cagr  1year	|
+|	190	|	last	|	rank	|	[Net-nets]  rank	|
+|	2	|	15year	|	high	|	[P/E]  high  15year	|
+|	2	|	5year	|	high	|	[P/E]  high  5year	|
+|	2	|	7year	|	high	|	[P/E]  high  7year	|
+|	2	|	10year	|	high	|	[P/E]  high  10year	|
+|	2	|	3year	|	high	|	[P/E]  high  3year	|
+|	2	|	1year	|	high	|	[P/E]  high  1year	|
+|	2	|	last	|	latest	|	[P/E]  latest	|
+|	2	|	15year	|	low	|	[P/E]  low  15year	|
+|	2	|	5year	|	low	|	[P/E]  low  5year	|
+|	2	|	7year	|	low	|	[P/E]  low  7year	|
+|	2	|	10year	|	low	|	[P/E]  low  10year	|
+|	2	|	3year	|	low	|	[P/E]  low  3year	|
+|	2	|	1year	|	low	|	[P/E]  low  1year	|
+|	2	|	15year	|	mean	|	[P/E]  mean  15year	|
+|	2	|	5year	|	mean	|	[P/E]  mean  5year	|
+|	2	|	7year	|	mean	|	[P/E]  mean  7year	|
+|	2	|	10year	|	mean	|	[P/E]  mean  10year	|
+|	2	|	3year	|	mean	|	[P/E]  mean  3year	|
+|	2	|	1year	|	mean	|	[P/E]  mean  1year	|
+|	2	|	15year	|	cagr	|	[P/E]  cagr  15year	|
+|	2	|	5year	|	cagr	|	[P/E]  cagr  5year	|
+|	2	|	7year	|	cagr	|	[P/E]  cagr  7year	|
+|	2	|	10year	|	cagr	|	[P/E]  cagr  10year	|
+|	2	|	3year	|	cagr	|	[P/E]  cagr  3year	|
+|	2	|	1year	|	cagr	|	[P/E]  cagr  1year	|
+|	20	|	15year	|	high	|	[Dividend Payout]  high  15year	|
+|	20	|	5year	|	high	|	[Dividend Payout]  high  5year	|
+|	20	|	7year	|	high	|	[Dividend Payout]  high  7year	|
+|	20	|	10year	|	high	|	[Dividend Payout]  high  10year	|
+|	20	|	3year	|	high	|	[Dividend Payout]  high  3year	|
+|	20	|	1year	|	high	|	[Dividend Payout]  high  1year	|
+|	20	|	last	|	latest	|	[Dividend Payout]  latest	|
+|	20	|	15year	|	low	|	[Dividend Payout]  low  15year	|
+|	20	|	5year	|	low	|	[Dividend Payout]  low  5year	|
+|	20	|	7year	|	low	|	[Dividend Payout]  low  7year	|
+|	20	|	10year	|	low	|	[Dividend Payout]  low  10year	|
+|	20	|	3year	|	low	|	[Dividend Payout]  low  3year	|
+|	20	|	1year	|	low	|	[Dividend Payout]  low  1year	|
+|	20	|	15year	|	mean	|	[Dividend Payout]  mean  15year	|
+|	20	|	5year	|	mean	|	[Dividend Payout]  mean  5year	|
+|	20	|	7year	|	mean	|	[Dividend Payout]  mean  7year	|
+|	20	|	10year	|	mean	|	[Dividend Payout]  mean  10year	|
+|	20	|	3year	|	mean	|	[Dividend Payout]  mean  3year	|
+|	20	|	1year	|	mean	|	[Dividend Payout]  mean  1year	|
+|	20	|	15year	|	cagr	|	[Dividend Payout]  cagr  15year	|
+|	20	|	5year	|	cagr	|	[Dividend Payout]  cagr  5year	|
+|	20	|	7year	|	cagr	|	[Dividend Payout]  cagr  7year	|
+|	20	|	10year	|	cagr	|	[Dividend Payout]  cagr  10year	|
+|	20	|	3year	|	cagr	|	[Dividend Payout]  cagr  3year	|
+|	20	|	1year	|	cagr	|	[Dividend Payout]  cagr  1year	|
+|	201	|	last	|	latest	|	[Next Reportdate]  latest	|
+|	202	|	last	|	latest	|	[Updated Reportdate]  latest	|
+|	203	|	last	|	latest	|	[OMXS30 Stockholm]  latest	|
+|	204	|	last	|	latest	|	[OMXH25 Helsingfors]  latest	|
+|	205	|	last	|	latest	|	[OMXC20 Köpenhamn]  latest	|
+|	206	|	last	|	latest	|	[OSEBX25 Oslo]  latest	|
+|	207	|	last	|	latest	|	[Short-Selling]  latest	|
+|	208	|	last	|	mean	|	[Short-Selling]  average 1 week	|
+|	209	|	last	|	mean	|	[Short-Selling]  average 2 weeks	|
+|	21	|	15year	|	sum	|	[YieldOnCost]  sum  15year	|
+|	21	|	5year	|	sum	|	[YieldOnCost]  sum  5year	|
+|	21	|	7year	|	sum	|	[YieldOnCost]  sum  7year	|
+|	21	|	10year	|	sum	|	[YieldOnCost]  sum  10year	|
+|	21	|	3year	|	sum	|	[YieldOnCost]  sum  3year	|
+|	21	|	1year	|	sum	|	[YieldOnCost]  sum  1year	|
+|	210	|	last	|	mean	|	[Short-Selling]  average 1 months	|
+|	211	|	last	|	diff	|	[Short-Selling]  change 1 week	|
+|	212	|	last	|	diff	|	[Short-Selling]  change 1 months	|
+|	213	|	last	|	sum	|	[Buyback] 1 month 	|
+|	214	|	last	|	sum	|	[Buyback] 3 months	|
+|	215	|	last	|	sum	|	[Buyback] 1 year	|
+|	216	|	last	|	latest	|	[Investor]  holdings	|
+|	217	|	last	|	latest	|	[Industrivärden]  holdings	|
+|	218	|	last	|	latest	|	[Lundbergs]  holdings	|
+|	219	|	last	|	latest	|	[Kinnevik]  holdings	|
+|	220	|	last	|	latest	|	[Latour]  holdings	|
+|	221	|	last	|	latest	|	[Svolder]  holdings	|
+|	223	|	last	|	latest	|	[Creades]  holdings	|
+|	224	|	last	|	latest	|	[Öresund]  holdings	|
+|	225	|	last	|	latest	|	[Traction]  holdings	|
+|	226	|	last	|	latest	|	[AllBright]  latest	|
+|	227	|	last	|	latest	|	[AllBright]  previous	|
+|	228	|	last	|	diff	|	[AllBright]  change	|
+|	229	|	last	|	latest	|	[Insider] buy 1 week	|
+|	23	|	last	|	latest	|	[FCF growth]  latest	|
+|	23	|	last	|	quarter	|	[FCF growth]  quarter	|
+|	23	|	15year	|	mean	|	[FCF growth]  mean  15year	|
+|	23	|	5year	|	mean	|	[FCF growth]  mean  5year	|
+|	23	|	7year	|	mean	|	[FCF growth]  mean  7year	|
+|	23	|	10year	|	mean	|	[FCF growth]  mean  10year	|
+|	23	|	3year	|	mean	|	[FCF growth]  mean  3year	|
+|	23	|	1year	|	mean	|	[FCF growth]  mean  1year	|
+|	23	|	15year	|	cagr	|	[FCF growth]  cagr  15year	|
+|	23	|	5year	|	cagr	|	[FCF growth]  cagr  5year	|
+|	23	|	7year	|	cagr	|	[FCF growth]  cagr  7year	|
+|	23	|	10year	|	cagr	|	[FCF growth]  cagr  10year	|
+|	23	|	3year	|	cagr	|	[FCF growth]  cagr  3year	|
+|	23	|	1year	|	cagr	|	[FCF growth]  cagr  1year	|
+|	230	|	last	|	latest	|	[Insider] buy 1 month	|
+|	231	|	last	|	latest	|	[Insider] buy 3 months	|
+|	232	|	last	|	latest	|	[Insider] buy 1 year	|
+|	233	|	last	|	latest	|	[Insider] sell 1 week	|
+|	234	|	last	|	latest	|	[Insider] sell 1 month	|
+|	235	|	last	|	latest	|	[Insider] sell 3 months	|
+|	236	|	last	|	latest	|	[Insider] sell 1 year	|
+|	237	|	last	|	latest	|	[Insider] net 1 week	|
+|	238	|	last	|	latest	|	[Insider] net 1 month	|
+|	239	|	last	|	latest	|	[Insider] net 3 months	|
+|	24	|	last	|	latest	|	[FCF margin]  latest	|
+|	24	|	15year	|	mean	|	[FCF margin]  mean  15year	|
+|	24	|	5year	|	mean	|	[FCF margin]  mean  5year	|
+|	24	|	7year	|	mean	|	[FCF margin]  mean  7year	|
+|	24	|	10year	|	mean	|	[FCF margin]  mean  10year	|
+|	24	|	3year	|	mean	|	[FCF margin]  mean  3year	|
+|	24	|	1year	|	mean	|	[FCF margin]  mean  1year	|
+|	24	|	15year	|	cagr	|	[FCF margin]  cagr  15year	|
+|	24	|	5year	|	cagr	|	[FCF margin]  cagr  5year	|
+|	24	|	7year	|	cagr	|	[FCF margin]  cagr  7year	|
+|	24	|	10year	|	cagr	|	[FCF margin]  cagr  10year	|
+|	24	|	3year	|	cagr	|	[FCF margin]  cagr  3year	|
+|	24	|	1year	|	cagr	|	[FCF margin]  cagr  1year	|
+|	240	|	last	|	latest	|	[Insider] net 1 year	|
+|	241	|	last	|	latest	|	[Shareholders]  largest holders	|
+|	242	|	last	|	latest	|	[Shareholders]  second largest 	|
+|	243	|	last	|	latest	|	[Shareholders]  third largest	|
+|	244	|	last	|	latest	|	[Shareholders]  largest holders votes	|
+|	245	|	last	|	latest	|	[Shareholders]  second largest votes	|
+|	246	|	last	|	latest	|	[Shareholders]  third largest votes	|
+|	247	|	last	|	latest	|	[Shareholders]  largest holders name	|
+|	248	|	last	|	latest	|	[Shareholders]  second largest name	|
+|	249	|	last	|	latest	|	[Shareholders]  third largest name	|
+|	25	|	15year	|	high	|	[Capex %]  high  15year	|
+|	25	|	5year	|	high	|	[Capex %]  high  5year	|
+|	25	|	7year	|	high	|	[Capex %]  high  7year	|
+|	25	|	10year	|	high	|	[Capex %]  high  10year	|
+|	25	|	3year	|	high	|	[Capex %]  high  3year	|
+|	25	|	1year	|	high	|	[Capex %]  high  1year	|
+|	25	|	last	|	latest	|	[Capex %]  latest	|
+|	25	|	15year	|	low	|	[Capex %]  low  15year	|
+|	25	|	5year	|	low	|	[Capex %]  low  5year	|
+|	25	|	7year	|	low	|	[Capex %]  low  7year	|
+|	25	|	10year	|	low	|	[Capex %]  low  10year	|
+|	25	|	3year	|	low	|	[Capex %]  low  3year	|
+|	25	|	1year	|	low	|	[Capex %]  low  1year	|
+|	25	|	15year	|	mean	|	[Capex %]  mean  15year	|
+|	25	|	5year	|	mean	|	[Capex %]  mean  5year	|
+|	25	|	7year	|	mean	|	[Capex %]  mean  7year	|
+|	25	|	10year	|	mean	|	[Capex %]  mean  10year	|
+|	25	|	3year	|	mean	|	[Capex %]  mean  3year	|
+|	25	|	1year	|	mean	|	[Capex %]  mean  1year	|
+|	25	|	15year	|	cagr	|	[Capex %]  cagr  15year	|
+|	25	|	5year	|	cagr	|	[Capex %]  cagr  5year	|
+|	25	|	7year	|	cagr	|	[Capex %]  cagr  7year	|
+|	25	|	10year	|	cagr	|	[Capex %]  cagr  10year	|
+|	25	|	3year	|	cagr	|	[Capex %]  cagr  3year	|
+|	25	|	1year	|	cagr	|	[Capex %]  cagr  1year	|
+|	250	|	last	|	latest	|	[Lannebo Sweden]  holdings	|
+|	251	|	last	|	diff	|	[Lannebo Sweden]  change	|
+|	252	|	last	|	latest	|	[Lannebo Smallcap]   holdings	|
+|	253	|	last	|	diff	|	[Lannebo Smallcap]   change	|
+|	254	|	last	|	latest	|	[Carnegie Sweden] holdings	|
+|	255	|	last	|	diff	|	[Carnegie Sweden]  change	|
+|	256	|	last	|	latest	|	[Carnegie Smallcap]  holdings	|
+|	257	|	last	|	diff	|	[Carnegie Smallcap]  change	|
+|	258	|	last	|	latest	|	[Didner & Gerge Aktiefond]  holdings	|
+|	259	|	last	|	diff	|	[Didner & Gerge Aktiefond]  change	|
+|	26	|	15year	|	high	|	[Dividend/FCF]  high  15year	|
+|	26	|	5year	|	high	|	[Dividend/FCF]  high  5year	|
+|	26	|	7year	|	high	|	[Dividend/FCF]  high  7year	|
+|	26	|	10year	|	high	|	[Dividend/FCF]  high  10year	|
+|	26	|	3year	|	high	|	[Dividend/FCF]  high  3year	|
+|	26	|	1year	|	high	|	[Dividend/FCF]  high  1year	|
+|	26	|	last	|	latest	|	[Dividend/FCF]  latest	|
+|	26	|	15year	|	low	|	[Dividend/FCF]  low  15year	|
+|	26	|	5year	|	low	|	[Dividend/FCF]  low  5year	|
+|	26	|	7year	|	low	|	[Dividend/FCF]  low  7year	|
+|	26	|	10year	|	low	|	[Dividend/FCF]  low  10year	|
+|	26	|	3year	|	low	|	[Dividend/FCF]  low  3year	|
+|	26	|	1year	|	low	|	[Dividend/FCF]  low  1year	|
+|	26	|	15year	|	mean	|	[Dividend/FCF]  mean  15year	|
+|	26	|	5year	|	mean	|	[Dividend/FCF]  mean  5year	|
+|	26	|	7year	|	mean	|	[Dividend/FCF]  mean  7year	|
+|	26	|	10year	|	mean	|	[Dividend/FCF]  mean  10year	|
+|	26	|	3year	|	mean	|	[Dividend/FCF]  mean  3year	|
+|	26	|	1year	|	mean	|	[Dividend/FCF]  mean  1year	|
+|	26	|	15year	|	cagr	|	[Dividend/FCF]  cagr  15year	|
+|	26	|	5year	|	cagr	|	[Dividend/FCF]  cagr  5year	|
+|	26	|	7year	|	cagr	|	[Dividend/FCF]  cagr  7year	|
+|	26	|	10year	|	cagr	|	[Dividend/FCF]  cagr  10year	|
+|	26	|	3year	|	cagr	|	[Dividend/FCF]  cagr  3year	|
+|	26	|	1year	|	cagr	|	[Dividend/FCF]  cagr  1year	|
+|	260	|	last	|	latest	|	[Didner & Gerge Smallcap]  holdings	|
+|	261	|	last	|	latest	|	[Didner & Gerge Smallcap]  change	|
+|	262	|	last	|	latest	|	[Didner & Gerge Microcap]  holdings	|
+|	263	|	last	|	latest	|	[Didner & Gerge Microcap]  change	|
+|	264	|	last	|	latest	|	[Spiltan Sweden] holdings	|
+|	265	|	last	|	latest	|	[Spiltan Sweden]  change	|
+|	266	|	last	|	latest	|	[Spiltan Dalarna] holdings	|
+|	267	|	last	|	latest	|	[Spiltan Dalarna]  change	|
+|	268	|	last	|	latest	|	[Spiltan Smaland] holdings	|
+|	269	|	last	|	latest	|	[Spiltan Smaland]  change	|
+|	27	|	15year	|	high	|	[Earnings/FCF]  high  15year	|
+|	27	|	5year	|	high	|	[Earnings/FCF]  high  5year	|
+|	27	|	7year	|	high	|	[Earnings/FCF]  high  7year	|
+|	27	|	10year	|	high	|	[Earnings/FCF]  high  10year	|
+|	27	|	3year	|	high	|	[Earnings/FCF]  high  3year	|
+|	27	|	1year	|	high	|	[Earnings/FCF]  high  1year	|
+|	27	|	last	|	latest	|	[Earnings/FCF]  latest	|
+|	27	|	15year	|	low	|	[Earnings/FCF]  low  15year	|
+|	27	|	5year	|	low	|	[Earnings/FCF]  low  5year	|
+|	27	|	7year	|	low	|	[Earnings/FCF]  low  7year	|
+|	27	|	10year	|	low	|	[Earnings/FCF]  low  10year	|
+|	27	|	3year	|	low	|	[Earnings/FCF]  low  3year	|
+|	27	|	1year	|	low	|	[Earnings/FCF]  low  1year	|
+|	27	|	15year	|	mean	|	[Earnings/FCF]  mean  15year	|
+|	27	|	5year	|	mean	|	[Earnings/FCF]  mean  5year	|
+|	27	|	7year	|	mean	|	[Earnings/FCF]  mean  7year	|
+|	27	|	10year	|	mean	|	[Earnings/FCF]  mean  10year	|
+|	27	|	3year	|	mean	|	[Earnings/FCF]  mean  3year	|
+|	27	|	1year	|	mean	|	[Earnings/FCF]  mean  1year	|
+|	27	|	15year	|	cagr	|	[Earnings/FCF]  cagr  15year	|
+|	27	|	5year	|	cagr	|	[Earnings/FCF]  cagr  5year	|
+|	27	|	7year	|	cagr	|	[Earnings/FCF]  cagr  7year	|
+|	27	|	10year	|	cagr	|	[Earnings/FCF]  cagr  10year	|
+|	27	|	3year	|	cagr	|	[Earnings/FCF]  cagr  3year	|
+|	27	|	1year	|	cagr	|	[Earnings/FCF]  cagr  1year	|
+|	270	|	last	|	latest	|	[Avanza Zero]  holdings	|
+|	271	|	last	|	latest	|	[Avanza Zero]  change	|
+|	272	|	last	|	latest	|	[Nordnet Superfond]  holdings	|
+|	273	|	last	|	latest	|	[Nordnet Superfond]  change	|
+|	274	|	last	|	latest	|	[Investmentcompany]  net assets value	|
+|	275	|	last	|	latest	|	[Investmentcompany]  discount	|
+|	276	|	last	|	latest	|	[Investmentcompany]  discount change 3 month	|
+|	277	|	last	|	latest	|	[Real Estate] net assets value	|
+|	278	|	last	|	latest	|	[Real Estate] interest coverage ratio	|
+|	279	|	last	|	latest	|	[Real Estate]  loan-to-value-ratio	|
+|	28	|	15year	|	high	|	[Gross margin]  high  15year	|
+|	28	|	5year	|	high	|	[Gross margin]  high  5year	|
+|	28	|	7year	|	high	|	[Gross margin]  high  7year	|
+|	28	|	10year	|	high	|	[Gross margin]  high  10year	|
+|	28	|	3year	|	high	|	[Gross margin]  high  3year	|
+|	28	|	1year	|	high	|	[Gross margin]  high  1year	|
+|	28	|	last	|	latest	|	[Gross margin]  latest	|
+|	28	|	15year	|	low	|	[Gross margin]  low  15year	|
+|	28	|	5year	|	low	|	[Gross margin]  low  5year	|
+|	28	|	7year	|	low	|	[Gross margin]  low  7year	|
+|	28	|	10year	|	low	|	[Gross margin]  low  10year	|
+|	28	|	3year	|	low	|	[Gross margin]  low  3year	|
+|	28	|	1year	|	low	|	[Gross margin]  low  1year	|
+|	28	|	15year	|	mean	|	[Gross margin]  mean  15year	|
+|	28	|	5year	|	mean	|	[Gross margin]  mean  5year	|
+|	28	|	7year	|	mean	|	[Gross margin]  mean  7year	|
+|	28	|	10year	|	mean	|	[Gross margin]  mean  10year	|
+|	28	|	3year	|	mean	|	[Gross margin]  mean  3year	|
+|	28	|	1year	|	mean	|	[Gross margin]  mean  1year	|
+|	28	|	15year	|	cagr	|	[Gross margin]  cagr  15year	|
+|	28	|	5year	|	cagr	|	[Gross margin]  cagr  5year	|
+|	28	|	7year	|	cagr	|	[Gross margin]  cagr  7year	|
+|	28	|	10year	|	cagr	|	[Gross margin]  cagr  10year	|
+|	28	|	3year	|	cagr	|	[Gross margin]  cagr  3year	|
+|	28	|	1year	|	cagr	|	[Gross margin]  cagr  1year	|
+|	280	|	last	|	latest	|	[Real Estate]  occupancy rate	|
+|	281	|	last	|	latest	|	[Real Estate] net operating income million	|
+|	282	|	last	|	latest	|	[Real Estate] net operating income per share	|
+|	283	|	last	|	latest	|	[Real Estate] net operating margin	|
+|	284	|	last	|	latest	|	[Real Estate]  property profit million	|
+|	285	|	last	|	latest	|	[Real Estate]  property profit per share	|
+|	286	|	last	|	latest	|	[Real Estate]  property profit margin	|
+|	287	|	last	|	latest	|	[Real Estate]  nav discount	|
+|	288	|	last	|	latest	|	[Real Estate]  P / net operating	|
+|	289	|	last	|	latest	|	[Real Estate]  P / property profit	|
+|	29	|	15year	|	high	|	[Operating margin]  high  15year	|
+|	29	|	5year	|	high	|	[Operating margin]  high  5year	|
+|	29	|	7year	|	high	|	[Operating margin]  high  7year	|
+|	29	|	10year	|	high	|	[Operating margin]  high  10year	|
+|	29	|	3year	|	high	|	[Operating margin]  high  3year	|
+|	29	|	1year	|	high	|	[Operating margin]  high  1year	|
+|	29	|	last	|	latest	|	[Operating margin]  latest	|
+|	29	|	15year	|	low	|	[Operating margin]  low  15year	|
+|	29	|	5year	|	low	|	[Operating margin]  low  5year	|
+|	29	|	7year	|	low	|	[Operating margin]  low  7year	|
+|	29	|	10year	|	low	|	[Operating margin]  low  10year	|
+|	29	|	3year	|	low	|	[Operating margin]  low  3year	|
+|	29	|	1year	|	low	|	[Operating margin]  low  1year	|
+|	29	|	15year	|	mean	|	[Operating margin]  mean  15year	|
+|	29	|	5year	|	mean	|	[Operating margin]  mean  5year	|
+|	29	|	7year	|	mean	|	[Operating margin]  mean  7year	|
+|	29	|	10year	|	mean	|	[Operating margin]  mean  10year	|
+|	29	|	3year	|	mean	|	[Operating margin]  mean  3year	|
+|	29	|	1year	|	mean	|	[Operating margin]  mean  1year	|
+|	29	|	15year	|	cagr	|	[Operating margin]  cagr  15year	|
+|	29	|	5year	|	cagr	|	[Operating margin]  cagr  5year	|
+|	29	|	7year	|	cagr	|	[Operating margin]  cagr  7year	|
+|	29	|	10year	|	cagr	|	[Operating margin]  cagr  10year	|
+|	29	|	3year	|	cagr	|	[Operating margin]  cagr  3year	|
+|	29	|	1year	|	cagr	|	[Operating margin]  cagr  1year	|
+|	290	|	last	|	latest	|	[Banks]  C/I-Ratio	|
+|	291	|	last	|	latest	|	[Banks]  Credit losses	|
+|	292	|	last	|	latest	|	[Banks]  Common Equity Tier 1	|
+|	293	|	last	|	latest	|	[Banks]  Tier 1 capital	|
+|	294	|	last	|	latest	|	[Banks]  Capital adequacy	|
+|	295	|	last	|	latest	|	[Banks]  Deposits / Lendings	|
+|	296	|	last	|	latest	|	[Banks]  Liquidity Coverage Ratio (LCR)	|
+|	3	|	15year	|	high	|	[P/S]  high  15year	|
+|	3	|	5year	|	high	|	[P/S]  high  5year	|
+|	3	|	7year	|	high	|	[P/S]  high  7year	|
+|	3	|	10year	|	high	|	[P/S]  high  10year	|
+|	3	|	3year	|	high	|	[P/S]  high  3year	|
+|	3	|	1year	|	high	|	[P/S]  high  1year	|
+|	3	|	last	|	latest	|	[P/S]  latest	|
+|	3	|	15year	|	low	|	[P/S]  low  15year	|
+|	3	|	5year	|	low	|	[P/S]  low  5year	|
+|	3	|	7year	|	low	|	[P/S]  low  7year	|
+|	3	|	10year	|	low	|	[P/S]  low  10year	|
+|	3	|	3year	|	low	|	[P/S]  low  3year	|
+|	3	|	1year	|	low	|	[P/S]  low  1year	|
+|	3	|	15year	|	mean	|	[P/S]  mean  15year	|
+|	3	|	5year	|	mean	|	[P/S]  mean  5year	|
+|	3	|	7year	|	mean	|	[P/S]  mean  7year	|
+|	3	|	10year	|	mean	|	[P/S]  mean  10year	|
+|	3	|	3year	|	mean	|	[P/S]  mean  3year	|
+|	3	|	1year	|	mean	|	[P/S]  mean  1year	|
+|	3	|	15year	|	cagr	|	[P/S]  cagr  15year	|
+|	3	|	5year	|	cagr	|	[P/S]  cagr  5year	|
+|	3	|	7year	|	cagr	|	[P/S]  cagr  7year	|
+|	3	|	10year	|	cagr	|	[P/S]  cagr  10year	|
+|	3	|	3year	|	cagr	|	[P/S]  cagr  3year	|
+|	3	|	1year	|	cagr	|	[P/S]  cagr  1year	|
+|	30	|	15year	|	high	|	[Profit margin]  high  15year	|
+|	30	|	5year	|	high	|	[Profit margin]  high  5year	|
+|	30	|	7year	|	high	|	[Profit margin]  high  7year	|
+|	30	|	10year	|	high	|	[Profit margin]  high  10year	|
+|	30	|	3year	|	high	|	[Profit margin]  high  3year	|
+|	30	|	1year	|	high	|	[Profit margin]  high  1year	|
+|	30	|	last	|	latest	|	[Profit margin]  latest	|
+|	30	|	15year	|	low	|	[Profit margin]  low  15year	|
+|	30	|	5year	|	low	|	[Profit margin]  low  5year	|
+|	30	|	7year	|	low	|	[Profit margin]  low  7year	|
+|	30	|	10year	|	low	|	[Profit margin]  low  10year	|
+|	30	|	3year	|	low	|	[Profit margin]  low  3year	|
+|	30	|	1year	|	low	|	[Profit margin]  low  1year	|
+|	30	|	15year	|	mean	|	[Profit margin]  mean  15year	|
+|	30	|	5year	|	mean	|	[Profit margin]  mean  5year	|
+|	30	|	7year	|	mean	|	[Profit margin]  mean  7year	|
+|	30	|	10year	|	mean	|	[Profit margin]  mean  10year	|
+|	30	|	3year	|	mean	|	[Profit margin]  mean  3year	|
+|	30	|	1year	|	mean	|	[Profit margin]  mean  1year	|
+|	30	|	15year	|	cagr	|	[Profit margin]  cagr  15year	|
+|	30	|	5year	|	cagr	|	[Profit margin]  cagr  5year	|
+|	30	|	7year	|	cagr	|	[Profit margin]  cagr  7year	|
+|	30	|	10year	|	cagr	|	[Profit margin]  cagr  10year	|
+|	30	|	3year	|	cagr	|	[Profit margin]  cagr  3year	|
+|	30	|	1year	|	cagr	|	[Profit margin]  cagr  1year	|
+|	31	|	15year	|	high	|	[FCF margin]  high  15year	|
+|	31	|	5year	|	high	|	[FCF margin]  high  5year	|
+|	31	|	7year	|	high	|	[FCF margin]  high  7year	|
+|	31	|	10year	|	high	|	[FCF margin]  high  10year	|
+|	31	|	3year	|	high	|	[FCF margin]  high  3year	|
+|	31	|	1year	|	high	|	[FCF margin]  high  1year	|
+|	31	|	last	|	latest	|	[FCF margin]  latest	|
+|	31	|	15year	|	low	|	[FCF margin]  low  15year	|
+|	31	|	5year	|	low	|	[FCF margin]  low  5year	|
+|	31	|	7year	|	low	|	[FCF margin]  low  7year	|
+|	31	|	10year	|	low	|	[FCF margin]  low  10year	|
+|	31	|	3year	|	low	|	[FCF margin]  low  3year	|
+|	31	|	1year	|	low	|	[FCF margin]  low  1year	|
+|	31	|	15year	|	mean	|	[FCF margin]  mean  15year	|
+|	31	|	5year	|	mean	|	[FCF margin]  mean  5year	|
+|	31	|	7year	|	mean	|	[FCF margin]  mean  7year	|
+|	31	|	10year	|	mean	|	[FCF margin]  mean  10year	|
+|	31	|	3year	|	mean	|	[FCF margin]  mean  3year	|
+|	31	|	1year	|	mean	|	[FCF margin]  mean  1year	|
+|	31	|	15year	|	cagr	|	[FCF margin]  cagr  15year	|
+|	31	|	5year	|	cagr	|	[FCF margin]  cagr  5year	|
+|	31	|	7year	|	cagr	|	[FCF margin]  cagr  7year	|
+|	31	|	10year	|	cagr	|	[FCF margin]  cagr  10year	|
+|	31	|	3year	|	cagr	|	[FCF margin]  cagr  3year	|
+|	31	|	1year	|	cagr	|	[FCF margin]  cagr  1year	|
+|	32	|	15year	|	high	|	[EBITDA margin]  high  15year	|
+|	32	|	5year	|	high	|	[EBITDA margin]  high  5year	|
+|	32	|	7year	|	high	|	[EBITDA margin]  high  7year	|
+|	32	|	10year	|	high	|	[EBITDA margin]  high  10year	|
+|	32	|	3year	|	high	|	[EBITDA margin]  high  3year	|
+|	32	|	1year	|	high	|	[EBITDA margin]  high  1year	|
+|	32	|	last	|	latest	|	[EBITDA margin]  latest	|
+|	32	|	15year	|	low	|	[EBITDA margin]  low  15year	|
+|	32	|	5year	|	low	|	[EBITDA margin]  low  5year	|
+|	32	|	7year	|	low	|	[EBITDA margin]  low  7year	|
+|	32	|	10year	|	low	|	[EBITDA margin]  low  10year	|
+|	32	|	3year	|	low	|	[EBITDA margin]  low  3year	|
+|	32	|	1year	|	low	|	[EBITDA margin]  low  1year	|
+|	32	|	15year	|	mean	|	[EBITDA margin]  mean  15year	|
+|	32	|	5year	|	mean	|	[EBITDA margin]  mean  5year	|
+|	32	|	7year	|	mean	|	[EBITDA margin]  mean  7year	|
+|	32	|	10year	|	mean	|	[EBITDA margin]  mean  10year	|
+|	32	|	3year	|	mean	|	[EBITDA margin]  mean  3year	|
+|	32	|	1year	|	mean	|	[EBITDA margin]  mean  1year	|
+|	32	|	15year	|	cagr	|	[EBITDA margin]  cagr  15year	|
+|	32	|	5year	|	cagr	|	[EBITDA margin]  cagr  5year	|
+|	32	|	7year	|	cagr	|	[EBITDA margin]  cagr  7year	|
+|	32	|	10year	|	cagr	|	[EBITDA margin]  cagr  10year	|
+|	32	|	3year	|	cagr	|	[EBITDA margin]  cagr  3year	|
+|	32	|	1year	|	cagr	|	[EBITDA margin]  cagr  1year	|
+|	33	|	15year	|	high	|	[Return on Equity ]  high  15year	|
+|	33	|	5year	|	high	|	[Return on Equity ]  high  5year	|
+|	33	|	7year	|	high	|	[Return on Equity ]  high  7year	|
+|	33	|	10year	|	high	|	[Return on Equity ]  high  10year	|
+|	33	|	3year	|	high	|	[Return on Equity ]  high  3year	|
+|	33	|	1year	|	high	|	[Return on Equity ]  high  1year	|
+|	33	|	last	|	latest	|	[Return on Equity ]  latest	|
+|	33	|	15year	|	low	|	[Return on Equity ]  low  15year	|
+|	33	|	5year	|	low	|	[Return on Equity ]  low  5year	|
+|	33	|	7year	|	low	|	[Return on Equity ]  low  7year	|
+|	33	|	10year	|	low	|	[Return on Equity ]  low  10year	|
+|	33	|	3year	|	low	|	[Return on Equity ]  low  3year	|
+|	33	|	1year	|	low	|	[Return on Equity ]  low  1year	|
+|	33	|	15year	|	mean	|	[Return on Equity ]  mean  15year	|
+|	33	|	5year	|	mean	|	[Return on Equity ]  mean  5year	|
+|	33	|	7year	|	mean	|	[Return on Equity ]  mean  7year	|
+|	33	|	10year	|	mean	|	[Return on Equity ]  mean  10year	|
+|	33	|	3year	|	mean	|	[Return on Equity ]  mean  3year	|
+|	33	|	1year	|	mean	|	[Return on Equity ]  mean  1year	|
+|	33	|	15year	|	cagr	|	[Return on Equity ]  cagr  15year	|
+|	33	|	5year	|	cagr	|	[Return on Equity ]  cagr  5year	|
+|	33	|	7year	|	cagr	|	[Return on Equity ]  cagr  7year	|
+|	33	|	10year	|	cagr	|	[Return on Equity ]  cagr  10year	|
+|	33	|	3year	|	cagr	|	[Return on Equity ]  cagr  3year	|
+|	33	|	1year	|	cagr	|	[Return on Equity ]  cagr  1year	|
+|	34	|	15year	|	high	|	[Return on Assets]  high  15year	|
+|	34	|	5year	|	high	|	[Return on Assets]  high  5year	|
+|	34	|	7year	|	high	|	[Return on Assets]  high  7year	|
+|	34	|	10year	|	high	|	[Return on Assets]  high  10year	|
+|	34	|	3year	|	high	|	[Return on Assets]  high  3year	|
+|	34	|	1year	|	high	|	[Return on Assets]  high  1year	|
+|	34	|	last	|	latest	|	[Return on Assets]  latest	|
+|	34	|	15year	|	low	|	[Return on Assets]  low  15year	|
+|	34	|	5year	|	low	|	[Return on Assets]  low  5year	|
+|	34	|	7year	|	low	|	[Return on Assets]  low  7year	|
+|	34	|	10year	|	low	|	[Return on Assets]  low  10year	|
+|	34	|	3year	|	low	|	[Return on Assets]  low  3year	|
+|	34	|	1year	|	low	|	[Return on Assets]  low  1year	|
+|	34	|	15year	|	mean	|	[Return on Assets]  mean  15year	|
+|	34	|	5year	|	mean	|	[Return on Assets]  mean  5year	|
+|	34	|	7year	|	mean	|	[Return on Assets]  mean  7year	|
+|	34	|	10year	|	mean	|	[Return on Assets]  mean  10year	|
+|	34	|	3year	|	mean	|	[Return on Assets]  mean  3year	|
+|	34	|	1year	|	mean	|	[Return on Assets]  mean  1year	|
+|	34	|	15year	|	cagr	|	[Return on Assets]  cagr  15year	|
+|	34	|	5year	|	cagr	|	[Return on Assets]  cagr  5year	|
+|	34	|	7year	|	cagr	|	[Return on Assets]  cagr  7year	|
+|	34	|	10year	|	cagr	|	[Return on Assets]  cagr  10year	|
+|	34	|	3year	|	cagr	|	[Return on Assets]  cagr  3year	|
+|	34	|	1year	|	cagr	|	[Return on Assets]  cagr  1year	|
+|	35	|	15year	|	high	|	[Return on tangible assets ]  high  15year	|
+|	35	|	5year	|	high	|	[Return on tangible assets ]  high  5year	|
+|	35	|	7year	|	high	|	[Return on tangible assets ]  high  7year	|
+|	35	|	10year	|	high	|	[Return on tangible assets ]  high  10year	|
+|	35	|	3year	|	high	|	[Return on tangible assets ]  high  3year	|
+|	35	|	1year	|	high	|	[Return on tangible assets ]  high  1year	|
+|	35	|	last	|	latest	|	[Return on tangible assets ]  latest	|
+|	35	|	15year	|	low	|	[Return on tangible assets ]  low  15year	|
+|	35	|	5year	|	low	|	[Return on tangible assets ]  low  5year	|
+|	35	|	7year	|	low	|	[Return on tangible assets ]  low  7year	|
+|	35	|	10year	|	low	|	[Return on tangible assets ]  low  10year	|
+|	35	|	3year	|	low	|	[Return on tangible assets ]  low  3year	|
+|	35	|	1year	|	low	|	[Return on tangible assets ]  low  1year	|
+|	35	|	15year	|	mean	|	[Return on tangible assets ]  mean  15year	|
+|	35	|	5year	|	mean	|	[Return on tangible assets ]  mean  5year	|
+|	35	|	7year	|	mean	|	[Return on tangible assets ]  mean  7year	|
+|	35	|	10year	|	mean	|	[Return on tangible assets ]  mean  10year	|
+|	35	|	3year	|	mean	|	[Return on tangible assets ]  mean  3year	|
+|	35	|	1year	|	mean	|	[Return on tangible assets ]  mean  1year	|
+|	35	|	15year	|	cagr	|	[Return on tangible assets ]  cagr  15year	|
+|	35	|	5year	|	cagr	|	[Return on tangible assets ]  cagr  5year	|
+|	35	|	7year	|	cagr	|	[Return on tangible assets ]  cagr  7year	|
+|	35	|	10year	|	cagr	|	[Return on tangible assets ]  cagr  10year	|
+|	35	|	3year	|	cagr	|	[Return on tangible assets ]  cagr  3year	|
+|	35	|	1year	|	cagr	|	[Return on tangible assets ]  cagr  1year	|
+|	36	|	15year	|	high	|	[Return on Capital]  high  15year	|
+|	36	|	5year	|	high	|	[Return on Capital]  high  5year	|
+|	36	|	7year	|	high	|	[Return on Capital]  high  7year	|
+|	36	|	10year	|	high	|	[Return on Capital]  high  10year	|
+|	36	|	3year	|	high	|	[Return on Capital]  high  3year	|
+|	36	|	1year	|	high	|	[Return on Capital]  high  1year	|
+|	36	|	last	|	latest	|	[Return on Capital]  latest	|
+|	36	|	15year	|	low	|	[Return on Capital]  low  15year	|
+|	36	|	5year	|	low	|	[Return on Capital]  low  5year	|
+|	36	|	7year	|	low	|	[Return on Capital]  low  7year	|
+|	36	|	10year	|	low	|	[Return on Capital]  low  10year	|
+|	36	|	3year	|	low	|	[Return on Capital]  low  3year	|
+|	36	|	1year	|	low	|	[Return on Capital]  low  1year	|
+|	36	|	15year	|	mean	|	[Return on Capital]  mean  15year	|
+|	36	|	5year	|	mean	|	[Return on Capital]  mean  5year	|
+|	36	|	7year	|	mean	|	[Return on Capital]  mean  7year	|
+|	36	|	10year	|	mean	|	[Return on Capital]  mean  10year	|
+|	36	|	3year	|	mean	|	[Return on Capital]  mean  3year	|
+|	36	|	1year	|	mean	|	[Return on Capital]  mean  1year	|
+|	36	|	15year	|	cagr	|	[Return on Capital]  cagr  15year	|
+|	36	|	5year	|	cagr	|	[Return on Capital]  cagr  5year	|
+|	36	|	7year	|	cagr	|	[Return on Capital]  cagr  7year	|
+|	36	|	10year	|	cagr	|	[Return on Capital]  cagr  10year	|
+|	36	|	3year	|	cagr	|	[Return on Capital]  cagr  3year	|
+|	36	|	1year	|	cagr	|	[Return on Capital]  cagr  1year	|
+|	37	|	15year	|	high	|	[Return on Invested capital]  high  15year	|
+|	37	|	5year	|	high	|	[Return on Invested capital]  high  5year	|
+|	37	|	7year	|	high	|	[Return on Invested capital]  high  7year	|
+|	37	|	10year	|	high	|	[Return on Invested capital]  high  10year	|
+|	37	|	3year	|	high	|	[Return on Invested capital]  high  3year	|
+|	37	|	1year	|	high	|	[Return on Invested capital]  high  1year	|
+|	37	|	last	|	latest	|	[Return on Invested capital]  latest	|
+|	37	|	15year	|	low	|	[Return on Invested capital]  low  15year	|
+|	37	|	5year	|	low	|	[Return on Invested capital]  low  5year	|
+|	37	|	7year	|	low	|	[Return on Invested capital]  low  7year	|
+|	37	|	10year	|	low	|	[Return on Invested capital]  low  10year	|
+|	37	|	3year	|	low	|	[Return on Invested capital]  low  3year	|
+|	37	|	1year	|	low	|	[Return on Invested capital]  low  1year	|
+|	37	|	15year	|	mean	|	[Return on Invested capital]  mean  15year	|
+|	37	|	5year	|	mean	|	[Return on Invested capital]  mean  5year	|
+|	37	|	7year	|	mean	|	[Return on Invested capital]  mean  7year	|
+|	37	|	10year	|	mean	|	[Return on Invested capital]  mean  10year	|
+|	37	|	3year	|	mean	|	[Return on Invested capital]  mean  3year	|
+|	37	|	1year	|	mean	|	[Return on Invested capital]  mean  1year	|
+|	37	|	15year	|	cagr	|	[Return on Invested capital]  cagr  15year	|
+|	37	|	5year	|	cagr	|	[Return on Invested capital]  cagr  5year	|
+|	37	|	7year	|	cagr	|	[Return on Invested capital]  cagr  7year	|
+|	37	|	10year	|	cagr	|	[Return on Invested capital]  cagr  10year	|
+|	37	|	3year	|	cagr	|	[Return on Invested capital]  cagr  3year	|
+|	37	|	1year	|	cagr	|	[Return on Invested capital]  cagr  1year	|
+|	38	|	15year	|	high	|	[Assets Turnover]  high  15year	|
+|	38	|	5year	|	high	|	[Assets Turnover]  high  5year	|
+|	38	|	7year	|	high	|	[Assets Turnover]  high  7year	|
+|	38	|	10year	|	high	|	[Assets Turnover]  high  10year	|
+|	38	|	3year	|	high	|	[Assets Turnover]  high  3year	|
+|	38	|	1year	|	high	|	[Assets Turnover]  high  1year	|
+|	38	|	last	|	latest	|	[Assets Turnover]  latest	|
+|	38	|	15year	|	low	|	[Assets Turnover]  low  15year	|
+|	38	|	5year	|	low	|	[Assets Turnover]  low  5year	|
+|	38	|	7year	|	low	|	[Assets Turnover]  low  7year	|
+|	38	|	10year	|	low	|	[Assets Turnover]  low  10year	|
+|	38	|	3year	|	low	|	[Assets Turnover]  low  3year	|
+|	38	|	1year	|	low	|	[Assets Turnover]  low  1year	|
+|	38	|	15year	|	mean	|	[Assets Turnover]  mean  15year	|
+|	38	|	5year	|	mean	|	[Assets Turnover]  mean  5year	|
+|	38	|	7year	|	mean	|	[Assets Turnover]  mean  7year	|
+|	38	|	10year	|	mean	|	[Assets Turnover]  mean  10year	|
+|	38	|	3year	|	mean	|	[Assets Turnover]  mean  3year	|
+|	38	|	1year	|	mean	|	[Assets Turnover]  mean  1year	|
+|	38	|	15year	|	cagr	|	[Assets Turnover]  cagr  15year	|
+|	38	|	5year	|	cagr	|	[Assets Turnover]  cagr  5year	|
+|	38	|	7year	|	cagr	|	[Assets Turnover]  cagr  7year	|
+|	38	|	10year	|	cagr	|	[Assets Turnover]  cagr  10year	|
+|	38	|	3year	|	cagr	|	[Assets Turnover]  cagr  3year	|
+|	38	|	1year	|	cagr	|	[Assets Turnover]  cagr  1year	|
+|	39	|	15year	|	high	|	[Equity ratio]  high  15year	|
+|	39	|	5year	|	high	|	[Equity ratio]  high  5year	|
+|	39	|	7year	|	high	|	[Equity ratio]  high  7year	|
+|	39	|	10year	|	high	|	[Equity ratio]  high  10year	|
+|	39	|	3year	|	high	|	[Equity ratio]  high  3year	|
+|	39	|	1year	|	high	|	[Equity ratio]  high  1year	|
+|	39	|	last	|	latest	|	[Equity ratio]  latest	|
+|	39	|	15year	|	low	|	[Equity ratio]  low  15year	|
+|	39	|	5year	|	low	|	[Equity ratio]  low  5year	|
+|	39	|	7year	|	low	|	[Equity ratio]  low  7year	|
+|	39	|	10year	|	low	|	[Equity ratio]  low  10year	|
+|	39	|	3year	|	low	|	[Equity ratio]  low  3year	|
+|	39	|	1year	|	low	|	[Equity ratio]  low  1year	|
+|	39	|	15year	|	mean	|	[Equity ratio]  mean  15year	|
+|	39	|	5year	|	mean	|	[Equity ratio]  mean  5year	|
+|	39	|	7year	|	mean	|	[Equity ratio]  mean  7year	|
+|	39	|	10year	|	mean	|	[Equity ratio]  mean  10year	|
+|	39	|	3year	|	mean	|	[Equity ratio]  mean  3year	|
+|	39	|	1year	|	mean	|	[Equity ratio]  mean  1year	|
+|	39	|	15year	|	cagr	|	[Equity ratio]  cagr  15year	|
+|	39	|	5year	|	cagr	|	[Equity ratio]  cagr  5year	|
+|	39	|	7year	|	cagr	|	[Equity ratio]  cagr  7year	|
+|	39	|	10year	|	cagr	|	[Equity ratio]  cagr  10year	|
+|	39	|	3year	|	cagr	|	[Equity ratio]  cagr  3year	|
+|	39	|	1year	|	cagr	|	[Equity ratio]  cagr  1year	|
+|	4	|	15year	|	high	|	[P/B]  high  15year	|
+|	4	|	5year	|	high	|	[P/B]  high  5year	|
+|	4	|	7year	|	high	|	[P/B]  high  7year	|
+|	4	|	10year	|	high	|	[P/B]  high  10year	|
+|	4	|	3year	|	high	|	[P/B]  high  3year	|
+|	4	|	1year	|	high	|	[P/B]  high  1year	|
+|	4	|	last	|	latest	|	[P/B]  latest	|
+|	4	|	15year	|	low	|	[P/B]  low  15year	|
+|	4	|	5year	|	low	|	[P/B]  low  5year	|
+|	4	|	7year	|	low	|	[P/B]  low  7year	|
+|	4	|	10year	|	low	|	[P/B]  low  10year	|
+|	4	|	3year	|	low	|	[P/B]  low  3year	|
+|	4	|	1year	|	low	|	[P/B]  low  1year	|
+|	4	|	15year	|	mean	|	[P/B]  mean  15year	|
+|	4	|	5year	|	mean	|	[P/B]  mean  5year	|
+|	4	|	7year	|	mean	|	[P/B]  mean  7year	|
+|	4	|	10year	|	mean	|	[P/B]  mean  10year	|
+|	4	|	3year	|	mean	|	[P/B]  mean  3year	|
+|	4	|	1year	|	mean	|	[P/B]  mean  1year	|
+|	4	|	15year	|	cagr	|	[P/B]  cagr  15year	|
+|	4	|	5year	|	cagr	|	[P/B]  cagr  5year	|
+|	4	|	7year	|	cagr	|	[P/B]  cagr  7year	|
+|	4	|	10year	|	cagr	|	[P/B]  cagr  10year	|
+|	4	|	3year	|	cagr	|	[P/B]  cagr  3year	|
+|	4	|	1year	|	cagr	|	[P/B]  cagr  1year	|
+|	40	|	15year	|	high	|	[Debt to Equity]  high  15year	|
+|	40	|	5year	|	high	|	[Debt to Equity]  high  5year	|
+|	40	|	7year	|	high	|	[Debt to Equity]  high  7year	|
+|	40	|	10year	|	high	|	[Debt to Equity]  high  10year	|
+|	40	|	3year	|	high	|	[Debt to Equity]  high  3year	|
+|	40	|	1year	|	high	|	[Debt to Equity]  high  1year	|
+|	40	|	last	|	latest	|	[Debt to Equity]  latest	|
+|	40	|	15year	|	low	|	[Debt to Equity]  low  15year	|
+|	40	|	5year	|	low	|	[Debt to Equity]  low  5year	|
+|	40	|	7year	|	low	|	[Debt to Equity]  low  7year	|
+|	40	|	10year	|	low	|	[Debt to Equity]  low  10year	|
+|	40	|	3year	|	low	|	[Debt to Equity]  low  3year	|
+|	40	|	1year	|	low	|	[Debt to Equity]  low  1year	|
+|	40	|	15year	|	mean	|	[Debt to Equity]  mean  15year	|
+|	40	|	5year	|	mean	|	[Debt to Equity]  mean  5year	|
+|	40	|	7year	|	mean	|	[Debt to Equity]  mean  7year	|
+|	40	|	10year	|	mean	|	[Debt to Equity]  mean  10year	|
+|	40	|	3year	|	mean	|	[Debt to Equity]  mean  3year	|
+|	40	|	1year	|	mean	|	[Debt to Equity]  mean  1year	|
+|	40	|	15year	|	cagr	|	[Debt to Equity]  cagr  15year	|
+|	40	|	5year	|	cagr	|	[Debt to Equity]  cagr  5year	|
+|	40	|	7year	|	cagr	|	[Debt to Equity]  cagr  7year	|
+|	40	|	10year	|	cagr	|	[Debt to Equity]  cagr  10year	|
+|	40	|	3year	|	cagr	|	[Debt to Equity]  cagr  3year	|
+|	40	|	1year	|	cagr	|	[Debt to Equity]  cagr  1year	|
+|	41	|	15year	|	high	|	[Net Debt]  high  15year	|
+|	41	|	5year	|	high	|	[Net Debt]  high  5year	|
+|	41	|	7year	|	high	|	[Net Debt]  high  7year	|
+|	41	|	10year	|	high	|	[Net Debt]  high  10year	|
+|	41	|	3year	|	high	|	[Net Debt]  high  3year	|
+|	41	|	1year	|	high	|	[Net Debt]  high  1year	|
+|	41	|	last	|	latest	|	[Net Debt]  latest	|
+|	41	|	15year	|	low	|	[Net Debt]  low  15year	|
+|	41	|	5year	|	low	|	[Net Debt]  low  5year	|
+|	41	|	7year	|	low	|	[Net Debt]  low  7year	|
+|	41	|	10year	|	low	|	[Net Debt]  low  10year	|
+|	41	|	3year	|	low	|	[Net Debt]  low  3year	|
+|	41	|	1year	|	low	|	[Net Debt]  low  1year	|
+|	41	|	15year	|	mean	|	[Net Debt]  mean  15year	|
+|	41	|	5year	|	mean	|	[Net Debt]  mean  5year	|
+|	41	|	7year	|	mean	|	[Net Debt]  mean  7year	|
+|	41	|	10year	|	mean	|	[Net Debt]  mean  10year	|
+|	41	|	3year	|	mean	|	[Net Debt]  mean  3year	|
+|	41	|	1year	|	mean	|	[Net Debt]  mean  1year	|
+|	41	|	15year	|	cagr	|	[Net Debt]  cagr  15year	|
+|	41	|	5year	|	cagr	|	[Net Debt]  cagr  5year	|
+|	41	|	7year	|	cagr	|	[Net Debt]  cagr  7year	|
+|	41	|	10year	|	cagr	|	[Net Debt]  cagr  10year	|
+|	41	|	3year	|	cagr	|	[Net Debt]  cagr  3year	|
+|	41	|	1year	|	cagr	|	[Net Debt]  cagr  1year	|
+|	42	|	15year	|	high	|	[Net Debt / EBITDA]  high  15year	|
+|	42	|	5year	|	high	|	[Net Debt / EBITDA]  high  5year	|
+|	42	|	7year	|	high	|	[Net Debt / EBITDA]  high  7year	|
+|	42	|	10year	|	high	|	[Net Debt / EBITDA]  high  10year	|
+|	42	|	3year	|	high	|	[Net Debt / EBITDA]  high  3year	|
+|	42	|	1year	|	high	|	[Net Debt / EBITDA]  high  1year	|
+|	42	|	last	|	latest	|	[Net Debt / EBITDA]  latest	|
+|	42	|	15year	|	low	|	[Net Debt / EBITDA]  low  15year	|
+|	42	|	5year	|	low	|	[Net Debt / EBITDA]  low  5year	|
+|	42	|	7year	|	low	|	[Net Debt / EBITDA]  low  7year	|
+|	42	|	10year	|	low	|	[Net Debt / EBITDA]  low  10year	|
+|	42	|	3year	|	low	|	[Net Debt / EBITDA]  low  3year	|
+|	42	|	1year	|	low	|	[Net Debt / EBITDA]  low  1year	|
+|	42	|	15year	|	mean	|	[Net Debt / EBITDA]  mean  15year	|
+|	42	|	5year	|	mean	|	[Net Debt / EBITDA]  mean  5year	|
+|	42	|	7year	|	mean	|	[Net Debt / EBITDA]  mean  7year	|
+|	42	|	10year	|	mean	|	[Net Debt / EBITDA]  mean  10year	|
+|	42	|	3year	|	mean	|	[Net Debt / EBITDA]  mean  3year	|
+|	42	|	1year	|	mean	|	[Net Debt / EBITDA]  mean  1year	|
+|	42	|	15year	|	cagr	|	[Net Debt / EBITDA]  cagr  15year	|
+|	42	|	5year	|	cagr	|	[Net Debt / EBITDA]  cagr  5year	|
+|	42	|	7year	|	cagr	|	[Net Debt / EBITDA]  cagr  7year	|
+|	42	|	10year	|	cagr	|	[Net Debt / EBITDA]  cagr  10year	|
+|	42	|	3year	|	cagr	|	[Net Debt / EBITDA]  cagr  3year	|
+|	42	|	1year	|	cagr	|	[Net Debt / EBITDA]  cagr  1year	|
+|	44	|	15year	|	high	|	[Current ratio]  high  15year	|
+|	44	|	5year	|	high	|	[Current ratio]  high  5year	|
+|	44	|	7year	|	high	|	[Current ratio]  high  7year	|
+|	44	|	10year	|	high	|	[Current ratio]  high  10year	|
+|	44	|	3year	|	high	|	[Current ratio]  high  3year	|
+|	44	|	1year	|	high	|	[Current ratio]  high  1year	|
+|	44	|	last	|	latest	|	[Current ratio]  latest	|
+|	44	|	15year	|	low	|	[Current ratio]  low  15year	|
+|	44	|	5year	|	low	|	[Current ratio]  low  5year	|
+|	44	|	7year	|	low	|	[Current ratio]  low  7year	|
+|	44	|	10year	|	low	|	[Current ratio]  low  10year	|
+|	44	|	3year	|	low	|	[Current ratio]  low  3year	|
+|	44	|	1year	|	low	|	[Current ratio]  low  1year	|
+|	44	|	15year	|	mean	|	[Current ratio]  mean  15year	|
+|	44	|	5year	|	mean	|	[Current ratio]  mean  5year	|
+|	44	|	7year	|	mean	|	[Current ratio]  mean  7year	|
+|	44	|	10year	|	mean	|	[Current ratio]  mean  10year	|
+|	44	|	3year	|	mean	|	[Current ratio]  mean  3year	|
+|	44	|	1year	|	mean	|	[Current ratio]  mean  1year	|
+|	44	|	15year	|	cagr	|	[Current ratio]  cagr  15year	|
+|	44	|	5year	|	cagr	|	[Current ratio]  cagr  5year	|
+|	44	|	7year	|	cagr	|	[Current ratio]  cagr  7year	|
+|	44	|	10year	|	cagr	|	[Current ratio]  cagr  10year	|
+|	44	|	3year	|	cagr	|	[Current ratio]  cagr  3year	|
+|	44	|	1year	|	cagr	|	[Current ratio]  cagr  1year	|
+|	45	|	15year	|	high	|	[W.Cap/N.C.liab.]  high  15year	|
+|	45	|	5year	|	high	|	[W.Cap/N.C.liab.]  high  5year	|
+|	45	|	7year	|	high	|	[W.Cap/N.C.liab.]  high  7year	|
+|	45	|	10year	|	high	|	[W.Cap/N.C.liab.]  high  10year	|
+|	45	|	3year	|	high	|	[W.Cap/N.C.liab.]  high  3year	|
+|	45	|	1year	|	high	|	[W.Cap/N.C.liab.]  high  1year	|
+|	45	|	last	|	latest	|	[W.Cap/N.C.liab.]  latest	|
+|	45	|	15year	|	low	|	[W.Cap/N.C.liab.]  low  15year	|
+|	45	|	5year	|	low	|	[W.Cap/N.C.liab.]  low  5year	|
+|	45	|	7year	|	low	|	[W.Cap/N.C.liab.]  low  7year	|
+|	45	|	10year	|	low	|	[W.Cap/N.C.liab.]  low  10year	|
+|	45	|	3year	|	low	|	[W.Cap/N.C.liab.]  low  3year	|
+|	45	|	1year	|	low	|	[W.Cap/N.C.liab.]  low  1year	|
+|	45	|	15year	|	mean	|	[W.Cap/N.C.liab.]  mean  15year	|
+|	45	|	5year	|	mean	|	[W.Cap/N.C.liab.]  mean  5year	|
+|	45	|	7year	|	mean	|	[W.Cap/N.C.liab.]  mean  7year	|
+|	45	|	10year	|	mean	|	[W.Cap/N.C.liab.]  mean  10year	|
+|	45	|	3year	|	mean	|	[W.Cap/N.C.liab.]  mean  3year	|
+|	45	|	1year	|	mean	|	[W.Cap/N.C.liab.]  mean  1year	|
+|	45	|	15year	|	cagr	|	[W.Cap/N.C.liab.]  cagr  15year	|
+|	45	|	5year	|	cagr	|	[W.Cap/N.C.liab.]  cagr  5year	|
+|	45	|	7year	|	cagr	|	[W.Cap/N.C.liab.]  cagr  7year	|
+|	45	|	10year	|	cagr	|	[W.Cap/N.C.liab.]  cagr  10year	|
+|	45	|	3year	|	cagr	|	[W.Cap/N.C.liab.]  cagr  3year	|
+|	45	|	1year	|	cagr	|	[W.Cap/N.C.liab.]  cagr  1year	|
+|	46	|	15year	|	high	|	[Cash-%]  high  15year	|
+|	46	|	5year	|	high	|	[Cash-%]  high  5year	|
+|	46	|	7year	|	high	|	[Cash-%]  high  7year	|
+|	46	|	10year	|	high	|	[Cash-%]  high  10year	|
+|	46	|	3year	|	high	|	[Cash-%]  high  3year	|
+|	46	|	1year	|	high	|	[Cash-%]  high  1year	|
+|	46	|	last	|	latest	|	[Cash-%]  latest	|
+|	46	|	15year	|	low	|	[Cash-%]  low  15year	|
+|	46	|	5year	|	low	|	[Cash-%]  low  5year	|
+|	46	|	7year	|	low	|	[Cash-%]  low  7year	|
+|	46	|	10year	|	low	|	[Cash-%]  low  10year	|
+|	46	|	3year	|	low	|	[Cash-%]  low  3year	|
+|	46	|	1year	|	low	|	[Cash-%]  low  1year	|
+|	46	|	15year	|	mean	|	[Cash-%]  mean  15year	|
+|	46	|	5year	|	mean	|	[Cash-%]  mean  5year	|
+|	46	|	7year	|	mean	|	[Cash-%]  mean  7year	|
+|	46	|	10year	|	mean	|	[Cash-%]  mean  10year	|
+|	46	|	3year	|	mean	|	[Cash-%]  mean  3year	|
+|	46	|	1year	|	mean	|	[Cash-%]  mean  1year	|
+|	46	|	15year	|	cagr	|	[Cash-%]  cagr  15year	|
+|	46	|	5year	|	cagr	|	[Cash-%]  cagr  5year	|
+|	46	|	7year	|	cagr	|	[Cash-%]  cagr  7year	|
+|	46	|	10year	|	cagr	|	[Cash-%]  cagr  10year	|
+|	46	|	3year	|	cagr	|	[Cash-%]  cagr  3year	|
+|	46	|	1year	|	cagr	|	[Cash-%]  cagr  1year	|
+|	49	|	15year	|	high	|	[Enterprise Value]  high  15year	|
+|	49	|	5year	|	high	|	[Enterprise Value]  high  5year	|
+|	49	|	7year	|	high	|	[Enterprise Value]  high  7year	|
+|	49	|	10year	|	high	|	[Enterprise Value]  high  10year	|
+|	49	|	3year	|	high	|	[Enterprise Value]  high  3year	|
+|	49	|	1year	|	high	|	[Enterprise Value]  high  1year	|
+|	49	|	last	|	latest	|	[Enterprise Value]  latest	|
+|	49	|	15year	|	low	|	[Enterprise Value]  low  15year	|
+|	49	|	5year	|	low	|	[Enterprise Value]  low  5year	|
+|	49	|	7year	|	low	|	[Enterprise Value]  low  7year	|
+|	49	|	10year	|	low	|	[Enterprise Value]  low  10year	|
+|	49	|	3year	|	low	|	[Enterprise Value]  low  3year	|
+|	49	|	1year	|	low	|	[Enterprise Value]  low  1year	|
+|	49	|	15year	|	mean	|	[Enterprise Value]  mean  15year	|
+|	49	|	5year	|	mean	|	[Enterprise Value]  mean  5year	|
+|	49	|	7year	|	mean	|	[Enterprise Value]  mean  7year	|
+|	49	|	10year	|	mean	|	[Enterprise Value]  mean  10year	|
+|	49	|	3year	|	mean	|	[Enterprise Value]  mean  3year	|
+|	49	|	1year	|	mean	|	[Enterprise Value]  mean  1year	|
+|	49	|	15year	|	cagr	|	[Enterprise Value]  cagr  15year	|
+|	49	|	5year	|	cagr	|	[Enterprise Value]  cagr  5year	|
+|	49	|	7year	|	cagr	|	[Enterprise Value]  cagr  7year	|
+|	49	|	10year	|	cagr	|	[Enterprise Value]  cagr  10year	|
+|	49	|	3year	|	cagr	|	[Enterprise Value]  cagr  3year	|
+|	49	|	1year	|	cagr	|	[Enterprise Value]  cagr  1year	|
+|	5	|	15year	|	high	|	[Revenue/share]  high  15year	|
+|	5	|	5year	|	high	|	[Revenue/share]  high  5year	|
+|	5	|	7year	|	high	|	[Revenue/share]  high  7year	|
+|	5	|	10year	|	high	|	[Revenue/share]  high  10year	|
+|	5	|	3year	|	high	|	[Revenue/share]  high  3year	|
+|	5	|	1year	|	high	|	[Revenue/share]  high  1year	|
+|	5	|	last	|	latest	|	[Revenue/share]  latest	|
+|	5	|	15year	|	low	|	[Revenue/share]  low  15year	|
+|	5	|	5year	|	low	|	[Revenue/share]  low  5year	|
+|	5	|	7year	|	low	|	[Revenue/share]  low  7year	|
+|	5	|	10year	|	low	|	[Revenue/share]  low  10year	|
+|	5	|	3year	|	low	|	[Revenue/share]  low  3year	|
+|	5	|	1year	|	low	|	[Revenue/share]  low  1year	|
+|	5	|	15year	|	mean	|	[Revenue/share]  mean  15year	|
+|	5	|	5year	|	mean	|	[Revenue/share]  mean  5year	|
+|	5	|	7year	|	mean	|	[Revenue/share]  mean  7year	|
+|	5	|	10year	|	mean	|	[Revenue/share]  mean  10year	|
+|	5	|	3year	|	mean	|	[Revenue/share]  mean  3year	|
+|	5	|	1year	|	mean	|	[Revenue/share]  mean  1year	|
+|	5	|	15year	|	sum	|	[Revenue/share]  sum  15year	|
+|	5	|	5year	|	sum	|	[Revenue/share]  sum  5year	|
+|	5	|	7year	|	sum	|	[Revenue/share]  sum  7year	|
+|	5	|	10year	|	sum	|	[Revenue/share]  sum  10year	|
+|	5	|	3year	|	sum	|	[Revenue/share]  sum  3year	|
+|	5	|	1year	|	sum	|	[Revenue/share]  sum  1year	|
+|	5	|	15year	|	cagr	|	[Revenue/share]  cagr  15year	|
+|	5	|	5year	|	cagr	|	[Revenue/share]  cagr  5year	|
+|	5	|	7year	|	cagr	|	[Revenue/share]  cagr  7year	|
+|	5	|	10year	|	cagr	|	[Revenue/share]  cagr  10year	|
+|	5	|	3year	|	cagr	|	[Revenue/share]  cagr  3year	|
+|	5	|	1year	|	cagr	|	[Revenue/share]  cagr  1year	|
+|	50	|	15year	|	high	|	[Market Cap]  high  15year	|
+|	50	|	5year	|	high	|	[Market Cap]  high  5year	|
+|	50	|	7year	|	high	|	[Market Cap]  high  7year	|
+|	50	|	10year	|	high	|	[Market Cap]  high  10year	|
+|	50	|	3year	|	high	|	[Market Cap]  high  3year	|
+|	50	|	1year	|	high	|	[Market Cap]  high  1year	|
+|	50	|	last	|	latest	|	[Market Cap]  latest	|
+|	50	|	15year	|	low	|	[Market Cap]  low  15year	|
+|	50	|	5year	|	low	|	[Market Cap]  low  5year	|
+|	50	|	7year	|	low	|	[Market Cap]  low  7year	|
+|	50	|	10year	|	low	|	[Market Cap]  low  10year	|
+|	50	|	3year	|	low	|	[Market Cap]  low  3year	|
+|	50	|	1year	|	low	|	[Market Cap]  low  1year	|
+|	50	|	15year	|	mean	|	[Market Cap]  mean  15year	|
+|	50	|	5year	|	mean	|	[Market Cap]  mean  5year	|
+|	50	|	7year	|	mean	|	[Market Cap]  mean  7year	|
+|	50	|	10year	|	mean	|	[Market Cap]  mean  10year	|
+|	50	|	3year	|	mean	|	[Market Cap]  mean  3year	|
+|	50	|	1year	|	mean	|	[Market Cap]  mean  1year	|
+|	50	|	15year	|	cagr	|	[Market Cap]  cagr  15year	|
+|	50	|	5year	|	cagr	|	[Market Cap]  cagr  5year	|
+|	50	|	7year	|	cagr	|	[Market Cap]  cagr  7year	|
+|	50	|	10year	|	cagr	|	[Market Cap]  cagr  10year	|
+|	50	|	3year	|	cagr	|	[Market Cap]  cagr  3year	|
+|	50	|	1year	|	cagr	|	[Market Cap]  cagr  1year	|
+|	51	|	15year	|	high	|	[OCF margin]  high  15year	|
+|	51	|	5year	|	high	|	[OCF margin]  high  5year	|
+|	51	|	7year	|	high	|	[OCF margin]  high  7year	|
+|	51	|	10year	|	high	|	[OCF margin]  high  10year	|
+|	51	|	3year	|	high	|	[OCF margin]  high  3year	|
+|	51	|	1year	|	high	|	[OCF margin]  high  1year	|
+|	51	|	last	|	latest	|	[OCF margin]  latest	|
+|	51	|	15year	|	low	|	[OCF margin]  low  15year	|
+|	51	|	5year	|	low	|	[OCF margin]  low  5year	|
+|	51	|	7year	|	low	|	[OCF margin]  low  7year	|
+|	51	|	10year	|	low	|	[OCF margin]  low  10year	|
+|	51	|	3year	|	low	|	[OCF margin]  low  3year	|
+|	51	|	1year	|	low	|	[OCF margin]  low  1year	|
+|	51	|	15year	|	mean	|	[OCF margin]  mean  15year	|
+|	51	|	5year	|	mean	|	[OCF margin]  mean  5year	|
+|	51	|	7year	|	mean	|	[OCF margin]  mean  7year	|
+|	51	|	10year	|	mean	|	[OCF margin]  mean  10year	|
+|	51	|	3year	|	mean	|	[OCF margin]  mean  3year	|
+|	51	|	1year	|	mean	|	[OCF margin]  mean  1year	|
+|	51	|	15year	|	cagr	|	[OCF margin]  cagr  15year	|
+|	51	|	5year	|	cagr	|	[OCF margin]  cagr  5year	|
+|	51	|	7year	|	cagr	|	[OCF margin]  cagr  7year	|
+|	51	|	10year	|	cagr	|	[OCF margin]  cagr  10year	|
+|	51	|	3year	|	cagr	|	[OCF margin]  cagr  3year	|
+|	51	|	1year	|	cagr	|	[OCF margin]  cagr  1year	|
+|	53	|	15year	|	high	|	[Revenue]  high  15year	|
+|	53	|	5year	|	high	|	[Revenue]  high  5year	|
+|	53	|	7year	|	high	|	[Revenue]  high  7year	|
+|	53	|	10year	|	high	|	[Revenue]  high  10year	|
+|	53	|	3year	|	high	|	[Revenue]  high  3year	|
+|	53	|	1year	|	high	|	[Revenue]  high  1year	|
+|	53	|	15year	|	low	|	[Revenue]  low  15year	|
+|	53	|	5year	|	low	|	[Revenue]  low  5year	|
+|	53	|	7year	|	low	|	[Revenue]  low  7year	|
+|	53	|	10year	|	low	|	[Revenue]  low  10year	|
+|	53	|	3year	|	low	|	[Revenue]  low  3year	|
+|	53	|	1year	|	low	|	[Revenue]  low  1year	|
+|	53	|	last	|	latest	|	[Revenue]  latest	|
+|	53	|	15year	|	mean	|	[Revenue]  mean  15year	|
+|	53	|	5year	|	mean	|	[Revenue]  mean  5year	|
+|	53	|	7year	|	mean	|	[Revenue]  mean  7year	|
+|	53	|	10year	|	mean	|	[Revenue]  mean  10year	|
+|	53	|	3year	|	mean	|	[Revenue]  mean  3year	|
+|	53	|	1year	|	mean	|	[Revenue]  mean  1year	|
+|	53	|	15year	|	sum	|	[Revenue]  sum  15year	|
+|	53	|	5year	|	sum	|	[Revenue]  sum  5year	|
+|	53	|	7year	|	sum	|	[Revenue]  sum  7year	|
+|	53	|	10year	|	sum	|	[Revenue]  sum  10year	|
+|	53	|	3year	|	sum	|	[Revenue]  sum  3year	|
+|	53	|	1year	|	sum	|	[Revenue]  sum  1year	|
+|	53	|	15year	|	cagr	|	[Revenue]  cagr  15year	|
+|	53	|	5year	|	cagr	|	[Revenue]  cagr  5year	|
+|	53	|	7year	|	cagr	|	[Revenue]  cagr  7year	|
+|	53	|	10year	|	cagr	|	[Revenue]  cagr  10year	|
+|	53	|	3year	|	cagr	|	[Revenue]  cagr  3year	|
+|	53	|	1year	|	cagr	|	[Revenue]  cagr  1year	|
+|	53	|	last	|	psh	|	[Revenue]  psh	|
+|	54	|	15year	|	high	|	[EBITDA]  high  15year	|
+|	54	|	5year	|	high	|	[EBITDA]  high  5year	|
+|	54	|	7year	|	high	|	[EBITDA]  high  7year	|
+|	54	|	10year	|	high	|	[EBITDA]  high  10year	|
+|	54	|	3year	|	high	|	[EBITDA]  high  3year	|
+|	54	|	1year	|	high	|	[EBITDA]  high  1year	|
+|	54	|	15year	|	low	|	[EBITDA]  low  15year	|
+|	54	|	5year	|	low	|	[EBITDA]  low  5year	|
+|	54	|	7year	|	low	|	[EBITDA]  low  7year	|
+|	54	|	10year	|	low	|	[EBITDA]  low  10year	|
+|	54	|	3year	|	low	|	[EBITDA]  low  3year	|
+|	54	|	1year	|	low	|	[EBITDA]  low  1year	|
+|	54	|	last	|	latest	|	[EBITDA]  latest	|
+|	54	|	last	|	quarter	|	[EBITDA]  quarter	|
+|	54	|	15year	|	mean	|	[EBITDA]  mean  15year	|
+|	54	|	5year	|	mean	|	[EBITDA]  mean  5year	|
+|	54	|	7year	|	mean	|	[EBITDA]  mean  7year	|
+|	54	|	10year	|	mean	|	[EBITDA]  mean  10year	|
+|	54	|	3year	|	mean	|	[EBITDA]  mean  3year	|
+|	54	|	1year	|	mean	|	[EBITDA]  mean  1year	|
+|	54	|	15year	|	sum	|	[EBITDA]  sum  15year	|
+|	54	|	5year	|	sum	|	[EBITDA]  sum  5year	|
+|	54	|	7year	|	sum	|	[EBITDA]  sum  7year	|
+|	54	|	10year	|	sum	|	[EBITDA]  sum  10year	|
+|	54	|	3year	|	sum	|	[EBITDA]  sum  3year	|
+|	54	|	1year	|	sum	|	[EBITDA]  sum  1year	|
+|	54	|	15year	|	cagr	|	[EBITDA]  cagr  15year	|
+|	54	|	5year	|	cagr	|	[EBITDA]  cagr  5year	|
+|	54	|	7year	|	cagr	|	[EBITDA]  cagr  7year	|
+|	54	|	10year	|	cagr	|	[EBITDA]  cagr  10year	|
+|	54	|	3year	|	cagr	|	[EBITDA]  cagr  3year	|
+|	54	|	1year	|	cagr	|	[EBITDA]  cagr  1year	|
+|	54	|	last	|	psh	|	[EBITDA]  psh	|
+|	55	|	15year	|	high	|	[EBIT Operating income]  high  15year	|
+|	55	|	5year	|	high	|	[EBIT Operating income]  high  5year	|
+|	55	|	7year	|	high	|	[EBIT Operating income]  high  7year	|
+|	55	|	10year	|	high	|	[EBIT Operating income]  high  10year	|
+|	55	|	3year	|	high	|	[EBIT Operating income]  high  3year	|
+|	55	|	1year	|	high	|	[EBIT Operating income]  high  1year	|
+|	55	|	15year	|	low	|	[EBIT Operating income]  low  15year	|
+|	55	|	5year	|	low	|	[EBIT Operating income]  low  5year	|
+|	55	|	7year	|	low	|	[EBIT Operating income]  low  7year	|
+|	55	|	10year	|	low	|	[EBIT Operating income]  low  10year	|
+|	55	|	3year	|	low	|	[EBIT Operating income]  low  3year	|
+|	55	|	1year	|	low	|	[EBIT Operating income]  low  1year	|
+|	55	|	last	|	latest	|	[EBIT Operating income]  latest	|
+|	55	|	last	|	quarter	|	[EBIT Operating income]  quarter	|
+|	55	|	15year	|	mean	|	[EBIT Operating income]  mean  15year	|
+|	55	|	5year	|	mean	|	[EBIT Operating income]  mean  5year	|
+|	55	|	7year	|	mean	|	[EBIT Operating income]  mean  7year	|
+|	55	|	10year	|	mean	|	[EBIT Operating income]  mean  10year	|
+|	55	|	3year	|	mean	|	[EBIT Operating income]  mean  3year	|
+|	55	|	1year	|	mean	|	[EBIT Operating income]  mean  1year	|
+|	55	|	15year	|	sum	|	[EBIT Operating income]  sum  15year	|
+|	55	|	5year	|	sum	|	[EBIT Operating income]  sum  5year	|
+|	55	|	7year	|	sum	|	[EBIT Operating income]  sum  7year	|
+|	55	|	10year	|	sum	|	[EBIT Operating income]  sum  10year	|
+|	55	|	3year	|	sum	|	[EBIT Operating income]  sum  3year	|
+|	55	|	1year	|	sum	|	[EBIT Operating income]  sum  1year	|
+|	55	|	15year	|	cagr	|	[EBIT Operating income]  cagr  15year	|
+|	55	|	5year	|	cagr	|	[EBIT Operating income]  cagr  5year	|
+|	55	|	7year	|	cagr	|	[EBIT Operating income]  cagr  7year	|
+|	55	|	10year	|	cagr	|	[EBIT Operating income]  cagr  10year	|
+|	55	|	3year	|	cagr	|	[EBIT Operating income]  cagr  3year	|
+|	55	|	1year	|	cagr	|	[EBIT Operating income]  cagr  1year	|
+|	55	|	last	|	psh	|	[EBIT Operating income]  psh	|
+|	56	|	15year	|	high	|	[Earnings Earnings]  high  15year	|
+|	56	|	5year	|	high	|	[Earnings Earnings]  high  5year	|
+|	56	|	7year	|	high	|	[Earnings Earnings]  high  7year	|
+|	56	|	10year	|	high	|	[Earnings Earnings]  high  10year	|
+|	56	|	3year	|	high	|	[Earnings Earnings]  high  3year	|
+|	56	|	1year	|	high	|	[Earnings Earnings]  high  1year	|
+|	56	|	15year	|	low	|	[Earnings Earnings]  low  15year	|
+|	56	|	5year	|	low	|	[Earnings]  low  5year	|
+|	56	|	7year	|	low	|	[Earnings]  low  7year	|
+|	56	|	10year	|	low	|	[Earnings]  low  10year	|
+|	56	|	3year	|	low	|	[Earnings]  low  3year	|
+|	56	|	1year	|	low	|	[Earnings]  low  1year	|
+|	56	|	last	|	latest	|	[Earnings]  latest	|
+|	56	|	15year	|	mean	|	[Earnings]  mean  15year	|
+|	56	|	5year	|	mean	|	[Earnings]  mean  5year	|
+|	56	|	7year	|	mean	|	[Earnings]  mean  7year	|
+|	56	|	10year	|	mean	|	[Earnings]  mean  10year	|
+|	56	|	3year	|	mean	|	[Earnings]  mean  3year	|
+|	56	|	1year	|	mean	|	[Earnings]  mean  1year	|
+|	56	|	15year	|	sum	|	[Earnings]  sum  15year	|
+|	56	|	5year	|	sum	|	[Earnings]  sum  5year	|
+|	56	|	7year	|	sum	|	[Earnings]  sum  7year	|
+|	56	|	10year	|	sum	|	[Earnings]  sum  10year	|
+|	56	|	3year	|	sum	|	[Earnings]  sum  3year	|
+|	56	|	1year	|	sum	|	[Earnings]  sum  1year	|
+|	56	|	15year	|	cagr	|	[Earnings]  cagr  15year	|
+|	56	|	5year	|	cagr	|	[Earnings]  cagr  5year	|
+|	56	|	7year	|	cagr	|	[Earnings]  cagr  7year	|
+|	56	|	10year	|	cagr	|	[Earnings]  cagr  10year	|
+|	56	|	3year	|	cagr	|	[Earnings]  cagr  3year	|
+|	56	|	1year	|	cagr	|	[Earnings]  cagr  1year	|
+|	56	|	last	|	psh	|	[Earnings]  psh	|
+|	57	|	15year	|	high	|	[Total Assets]  high  15year	|
+|	57	|	5year	|	high	|	[Total Assets]  high  5year	|
+|	57	|	7year	|	high	|	[Total Assets]  high  7year	|
+|	57	|	10year	|	high	|	[Total Assets]  high  10year	|
+|	57	|	3year	|	high	|	[Total Assets]  high  3year	|
+|	57	|	1year	|	high	|	[Total Assets]  high  1year	|
+|	57	|	15year	|	low	|	[Total Assets]  low  15year	|
+|	57	|	5year	|	low	|	[Total Assets]  low  5year	|
+|	57	|	7year	|	low	|	[Total Assets]  low  7year	|
+|	57	|	10year	|	low	|	[Total Assets]  low  10year	|
+|	57	|	3year	|	low	|	[Total Assets]  low  3year	|
+|	57	|	1year	|	low	|	[Total Assets]  low  1year	|
+|	57	|	last	|	latest	|	[Total Assets]  latest	|
+|	57	|	15year	|	mean	|	[Total Assets]  mean  15year	|
+|	57	|	5year	|	mean	|	[Total Assets]  mean  5year	|
+|	57	|	7year	|	mean	|	[Total Assets]  mean  7year	|
+|	57	|	10year	|	mean	|	[Total Assets]  mean  10year	|
+|	57	|	3year	|	mean	|	[Total Assets]  mean  3year	|
+|	57	|	1year	|	mean	|	[Total Assets]  mean  1year	|
+|	57	|	15year	|	sum	|	[Total Assets]  sum  15year	|
+|	57	|	5year	|	sum	|	[Total Assets]  sum  5year	|
+|	57	|	7year	|	sum	|	[Total Assets]  sum  7year	|
+|	57	|	10year	|	sum	|	[Total Assets]  sum  10year	|
+|	57	|	3year	|	sum	|	[Total Assets]  sum  3year	|
+|	57	|	1year	|	sum	|	[Total Assets]  sum  1year	|
+|	57	|	15year	|	cagr	|	[Total Assets]  cagr  15year	|
+|	57	|	5year	|	cagr	|	[Total Assets]  cagr  5year	|
+|	57	|	7year	|	cagr	|	[Total Assets]  cagr  7year	|
+|	57	|	10year	|	cagr	|	[Total Assets]  cagr  10year	|
+|	57	|	3year	|	cagr	|	[Total Assets]  cagr  3year	|
+|	57	|	1year	|	cagr	|	[Total Assets]  cagr  1year	|
+|	57	|	last	|	psh	|	[Total Assets]  psh	|
+|	58	|	15year	|	high	|	[Total Equity ]  high  15year	|
+|	58	|	5year	|	high	|	[Total Equity ]  high  5year	|
+|	58	|	7year	|	high	|	[Total Equity ]  high  7year	|
+|	58	|	10year	|	high	|	[Total Equity ]  high  10year	|
+|	58	|	3year	|	high	|	[Total Equity ]  high  3year	|
+|	58	|	1year	|	high	|	[Total Equity ]  high  1year	|
+|	58	|	15year	|	low	|	[Total Equity ]  low  15year	|
+|	58	|	5year	|	low	|	[Total Equity ]  low  5year	|
+|	58	|	7year	|	low	|	[Total Equity ]  low  7year	|
+|	58	|	10year	|	low	|	[Total Equity ]  low  10year	|
+|	58	|	3year	|	low	|	[Total Equity ]  low  3year	|
+|	58	|	1year	|	low	|	[Total Equity ]  low  1year	|
+|	58	|	last	|	latest	|	[Total Equity ]  latest	|
+|	58	|	15year	|	mean	|	[Total Equity ]  mean  15year	|
+|	58	|	5year	|	mean	|	[Total Equity ]  mean  5year	|
+|	58	|	7year	|	mean	|	[Total Equity ]  mean  7year	|
+|	58	|	10year	|	mean	|	[Total Equity ]  mean  10year	|
+|	58	|	3year	|	mean	|	[Total Equity ]  mean  3year	|
+|	58	|	1year	|	mean	|	[Total Equity ]  mean  1year	|
+|	58	|	15year	|	sum	|	[Total Equity ]  sum  15year	|
+|	58	|	5year	|	sum	|	[Total Equity ]  sum  5year	|
+|	58	|	7year	|	sum	|	[Total Equity ]  sum  7year	|
+|	58	|	10year	|	sum	|	[Total Equity ]  sum  10year	|
+|	58	|	3year	|	sum	|	[Total Equity ]  sum  3year	|
+|	58	|	1year	|	sum	|	[Total Equity ]  sum  1year	|
+|	58	|	15year	|	cagr	|	[Total Equity ]  cagr  15year	|
+|	58	|	5year	|	cagr	|	[Total Equity ]  cagr  5year	|
+|	58	|	7year	|	cagr	|	[Total Equity ]  cagr  7year	|
+|	58	|	10year	|	cagr	|	[Total Equity ]  cagr  10year	|
+|	58	|	3year	|	cagr	|	[Total Equity ]  cagr  3year	|
+|	58	|	1year	|	cagr	|	[Total Equity ]  cagr  1year	|
+|	58	|	last	|	psh	|	[Total Equity ]  psh	|
+|	6	|	15year	|	high	|	[Earnings/share]  high  15year	|
+|	6	|	5year	|	high	|	[Earnings/share]  high  5year	|
+|	6	|	7year	|	high	|	[Earnings/share]  high  7year	|
+|	6	|	10year	|	high	|	[Earnings/share]  high  10year	|
+|	6	|	3year	|	high	|	[Earnings/share]  high  3year	|
+|	6	|	1year	|	high	|	[Earnings/share]  high  1year	|
+|	6	|	last	|	latest	|	[Earnings/share]  latest	|
+|	6	|	15year	|	low	|	[Earnings/share]  low  15year	|
+|	6	|	5year	|	low	|	[Earnings/share]  low  5year	|
+|	6	|	7year	|	low	|	[Earnings/share]  low  7year	|
+|	6	|	10year	|	low	|	[Earnings/share]  low  10year	|
+|	6	|	3year	|	low	|	[Earnings/share]  low  3year	|
+|	6	|	1year	|	low	|	[Earnings/share]  low  1year	|
+|	6	|	15year	|	mean	|	[Earnings/share]  mean  15year	|
+|	6	|	5year	|	mean	|	[Earnings/share]  mean  5year	|
+|	6	|	7year	|	mean	|	[Earnings/share]  mean  7year	|
+|	6	|	10year	|	mean	|	[Earnings/share]  mean  10year	|
+|	6	|	3year	|	mean	|	[Earnings/share]  mean  3year	|
+|	6	|	1year	|	mean	|	[Earnings/share]  mean  1year	|
+|	6	|	15year	|	sum	|	[Earnings/share]  sum  15year	|
+|	6	|	5year	|	sum	|	[Earnings/share]  sum  5year	|
+|	6	|	7year	|	sum	|	[Earnings/share]  sum  7year	|
+|	6	|	10year	|	sum	|	[Earnings/share]  sum  10year	|
+|	6	|	3year	|	sum	|	[Earnings/share]  sum  3year	|
+|	6	|	1year	|	sum	|	[Earnings/share]  sum  1year	|
+|	6	|	15year	|	cagr	|	[Earnings/share]  cagr  15year	|
+|	6	|	5year	|	cagr	|	[Earnings/share]  cagr  5year	|
+|	6	|	7year	|	cagr	|	[Earnings/share]  cagr  7year	|
+|	6	|	10year	|	cagr	|	[Earnings/share]  cagr  10year	|
+|	6	|	3year	|	cagr	|	[Earnings/share]  cagr  3year	|
+|	6	|	1year	|	cagr	|	[Earnings/share]  cagr  1year	|
+|	60	|	15year	|	high	|	[Net Debt]  high  15year	|
+|	60	|	5year	|	high	|	[Net Debt]  high  5year	|
+|	60	|	7year	|	high	|	[Net Debt]  high  7year	|
+|	60	|	10year	|	high	|	[Net Debt]  high  10year	|
+|	60	|	3year	|	high	|	[Net Debt]  high  3year	|
+|	60	|	1year	|	high	|	[Net Debt]  high  1year	|
+|	60	|	15year	|	low	|	[Net Debt]  low  15year	|
+|	60	|	5year	|	low	|	[Net Debt]  low  5year	|
+|	60	|	7year	|	low	|	[Net Debt]  low  7year	|
+|	60	|	10year	|	low	|	[Net Debt]  low  10year	|
+|	60	|	3year	|	low	|	[Net Debt]  low  3year	|
+|	60	|	1year	|	low	|	[Net Debt]  low  1year	|
+|	60	|	last	|	latest	|	[Net Debt]  latest	|
+|	60	|	last	|	quarter	|	[Net Debt]  quarter	|
+|	60	|	15year	|	mean	|	[Net Debt]  mean  15year	|
+|	60	|	5year	|	mean	|	[Net Debt]  mean  5year	|
+|	60	|	7year	|	mean	|	[Net Debt]  mean  7year	|
+|	60	|	10year	|	mean	|	[Net Debt]  mean  10year	|
+|	60	|	3year	|	mean	|	[Net Debt]  mean  3year	|
+|	60	|	1year	|	mean	|	[Net Debt]  mean  1year	|
+|	60	|	15year	|	sum	|	[Net Debt]  sum  15year	|
+|	60	|	5year	|	sum	|	[Net Debt]  sum  5year	|
+|	60	|	7year	|	sum	|	[Net Debt]  sum  7year	|
+|	60	|	10year	|	sum	|	[Net Debt]  sum  10year	|
+|	60	|	3year	|	sum	|	[Net Debt]  sum  3year	|
+|	60	|	1year	|	sum	|	[Net Debt]  sum  1year	|
+|	60	|	15year	|	cagr	|	[Net Debt]  cagr  15year	|
+|	60	|	5year	|	cagr	|	[Net Debt]  cagr  5year	|
+|	60	|	7year	|	cagr	|	[Net Debt]  cagr  7year	|
+|	60	|	10year	|	cagr	|	[Net Debt]  cagr  10year	|
+|	60	|	3year	|	cagr	|	[Net Debt]  cagr  3year	|
+|	60	|	1year	|	cagr	|	[Net Debt]  cagr  1year	|
+|	60	|	last	|	psh	|	[Net Debt]  psh	|
+|	61	|	15year	|	high	|	[Number of Shares]  high  15year	|
+|	61	|	5year	|	high	|	[Number of Shares]  high  5year	|
+|	61	|	7year	|	high	|	[Number of Shares]  high  7year	|
+|	61	|	10year	|	high	|	[Number of Shares]  high  10year	|
+|	61	|	3year	|	high	|	[Number of Shares]  high  3year	|
+|	61	|	1year	|	high	|	[Number of Shares]  high  1year	|
+|	61	|	last	|	latest	|	[Number of Shares]  latest	|
+|	61	|	15year	|	low	|	[Number of Shares]  low  15year	|
+|	61	|	5year	|	low	|	[Number of Shares]  low  5year	|
+|	61	|	7year	|	low	|	[Number of Shares]  low  7year	|
+|	61	|	10year	|	low	|	[Number of Shares]  low  10year	|
+|	61	|	3year	|	low	|	[Number of Shares]  low  3year	|
+|	61	|	1year	|	low	|	[Number of Shares]  low  1year	|
+|	61	|	15year	|	mean	|	[Number of Shares]  mean  15year	|
+|	61	|	5year	|	mean	|	[Number of Shares]  mean  5year	|
+|	61	|	7year	|	mean	|	[Number of Shares]  mean  7year	|
+|	61	|	10year	|	mean	|	[Number of Shares]  mean  10year	|
+|	61	|	3year	|	mean	|	[Number of Shares]  mean  3year	|
+|	61	|	1year	|	mean	|	[Number of Shares]  mean  1year	|
+|	61	|	15year	|	cagr	|	[Number of Shares]  cagr  15year	|
+|	61	|	5year	|	cagr	|	[Number of Shares]  cagr  5year	|
+|	61	|	7year	|	cagr	|	[Number of Shares]  cagr  7year	|
+|	61	|	10year	|	cagr	|	[Number of Shares]  cagr  10year	|
+|	61	|	3year	|	cagr	|	[Number of Shares]  cagr  3year	|
+|	61	|	1year	|	cagr	|	[Number of Shares]  cagr  1year	|
+|	62	|	15year	|	high	|	[Operating Cash Flow]  high  15year	|
+|	62	|	5year	|	high	|	[Operating Cash Flow]  high  5year	|
+|	62	|	7year	|	high	|	[Operating Cash Flow]  high  7year	|
+|	62	|	10year	|	high	|	[Operating Cash Flow]  high  10year	|
+|	62	|	3year	|	high	|	[Operating Cash Flow]  high  3year	|
+|	62	|	1year	|	high	|	[Operating Cash Flow]  high  1year	|
+|	62	|	15year	|	low	|	[Operating Cash Flow]  low  15year	|
+|	62	|	5year	|	low	|	[Operating Cash Flow]  low  5year	|
+|	62	|	7year	|	low	|	[Operating Cash Flow]  low  7year	|
+|	62	|	10year	|	low	|	[Operating Cash Flow]  low  10year	|
+|	62	|	3year	|	low	|	[Operating Cash Flow]  low  3year	|
+|	62	|	1year	|	low	|	[Operating Cash Flow]  low  1year	|
+|	62	|	last	|	latest	|	[Operating Cash Flow]  latest	|
+|	62	|	15year	|	mean	|	[Operating Cash Flow]  mean  15year	|
+|	62	|	5year	|	mean	|	[Operating Cash Flow]  mean  5year	|
+|	62	|	7year	|	mean	|	[Operating Cash Flow]  mean  7year	|
+|	62	|	10year	|	mean	|	[Operating Cash Flow]  mean  10year	|
+|	62	|	3year	|	mean	|	[Operating Cash Flow]  mean  3year	|
+|	62	|	1year	|	mean	|	[Operating Cash Flow]  mean  1year	|
+|	62	|	15year	|	sum	|	[Operating Cash Flow]  sum  15year	|
+|	62	|	5year	|	sum	|	[Operating Cash Flow]  sum  5year	|
+|	62	|	7year	|	sum	|	[Operating Cash Flow]  sum  7year	|
+|	62	|	10year	|	sum	|	[Operating Cash Flow]  sum  10year	|
+|	62	|	3year	|	sum	|	[Operating Cash Flow]  sum  3year	|
+|	62	|	1year	|	sum	|	[Operating Cash Flow]  sum  1year	|
+|	62	|	15year	|	cagr	|	[Operating Cash Flow]  cagr  15year	|
+|	62	|	5year	|	cagr	|	[Operating Cash Flow]  cagr  5year	|
+|	62	|	7year	|	cagr	|	[Operating Cash Flow]  cagr  7year	|
+|	62	|	10year	|	cagr	|	[Operating Cash Flow]  cagr  10year	|
+|	62	|	3year	|	cagr	|	[Operating Cash Flow]  cagr  3year	|
+|	62	|	1year	|	cagr	|	[Operating Cash Flow]  cagr  1year	|
+|	62	|	last	|	psh	|	[Operating Cash Flow]  psh	|
+|	63	|	15year	|	high	|	[Free Cash Flow]  high  15year	|
+|	63	|	5year	|	high	|	[Free Cash Flow]  high  5year	|
+|	63	|	7year	|	high	|	[Free Cash Flow]  high  7year	|
+|	63	|	10year	|	high	|	[Free Cash Flow]  high  10year	|
+|	63	|	3year	|	high	|	[Free Cash Flow]  high  3year	|
+|	63	|	1year	|	high	|	[Free Cash Flow]  high  1year	|
+|	63	|	15year	|	low	|	[Free Cash Flow]  low  15year	|
+|	63	|	5year	|	low	|	[Free Cash Flow]  low  5year	|
+|	63	|	7year	|	low	|	[Free Cash Flow]  low  7year	|
+|	63	|	10year	|	low	|	[Free Cash Flow]  low  10year	|
+|	63	|	3year	|	low	|	[Free Cash Flow]  low  3year	|
+|	63	|	1year	|	low	|	[Free Cash Flow]  low  1year	|
+|	63	|	last	|	latest	|	[Free Cash Flow]  latest	|
+|	63	|	15year	|	mean	|	[Free Cash Flow]  mean  15year	|
+|	63	|	5year	|	mean	|	[Free Cash Flow]  mean  5year	|
+|	63	|	7year	|	mean	|	[Free Cash Flow]  mean  7year	|
+|	63	|	10year	|	mean	|	[Free Cash Flow]  mean  10year	|
+|	63	|	3year	|	mean	|	[Free Cash Flow]  mean  3year	|
+|	63	|	1year	|	mean	|	[Free Cash Flow]  mean  1year	|
+|	63	|	15year	|	sum	|	[Free Cash Flow]  sum  15year	|
+|	63	|	5year	|	sum	|	[Free Cash Flow]  sum  5year	|
+|	63	|	7year	|	sum	|	[Free Cash Flow]  sum  7year	|
+|	63	|	10year	|	sum	|	[Free Cash Flow]  sum  10year	|
+|	63	|	3year	|	sum	|	[Free Cash Flow]  sum  3year	|
+|	63	|	1year	|	sum	|	[Free Cash Flow]  sum  1year	|
+|	63	|	15year	|	cagr	|	[Free Cash Flow]  cagr  15year	|
+|	63	|	5year	|	cagr	|	[Free Cash Flow]  cagr  5year	|
+|	63	|	7year	|	cagr	|	[Free Cash Flow]  cagr  7year	|
+|	63	|	10year	|	cagr	|	[Free Cash Flow]  cagr  10year	|
+|	63	|	3year	|	cagr	|	[Free Cash Flow]  cagr  3year	|
+|	63	|	1year	|	cagr	|	[Free Cash Flow]  cagr  1year	|
+|	63	|	last	|	psh	|	[Free Cash Flow]  psh	|
+|	64	|	15year	|	high	|	[Capex]  high  15year	|
+|	64	|	5year	|	high	|	[Capex]  high  5year	|
+|	64	|	7year	|	high	|	[Capex]  high  7year	|
+|	64	|	10year	|	high	|	[Capex]  high  10year	|
+|	64	|	3year	|	high	|	[Capex]  high  3year	|
+|	64	|	1year	|	high	|	[Capex]  high  1year	|
+|	64	|	15year	|	low	|	[Capex]  low  15year	|
+|	64	|	5year	|	low	|	[Capex]  low  5year	|
+|	64	|	7year	|	low	|	[Capex]  low  7year	|
+|	64	|	10year	|	low	|	[Capex]  low  10year	|
+|	64	|	3year	|	low	|	[Capex]  low  3year	|
+|	64	|	1year	|	low	|	[Capex]  low  1year	|
+|	64	|	last	|	latest	|	[Capex]  latest	|
+|	64	|	15year	|	mean	|	[Capex]  mean  15year	|
+|	64	|	5year	|	mean	|	[Capex]  mean  5year	|
+|	64	|	7year	|	mean	|	[Capex]  mean  7year	|
+|	64	|	10year	|	mean	|	[Capex]  mean  10year	|
+|	64	|	3year	|	mean	|	[Capex]  mean  3year	|
+|	64	|	1year	|	mean	|	[Capex]  mean  1year	|
+|	64	|	15year	|	sum	|	[Capex]  sum  15year	|
+|	64	|	5year	|	sum	|	[Capex]  sum  5year	|
+|	64	|	7year	|	sum	|	[Capex]  sum  7year	|
+|	64	|	10year	|	sum	|	[Capex]  sum  10year	|
+|	64	|	3year	|	sum	|	[Capex]  sum  3year	|
+|	64	|	1year	|	sum	|	[Capex]  sum  1year	|
+|	64	|	15year	|	cagr	|	[Capex]  cagr  15year	|
+|	64	|	5year	|	cagr	|	[Capex]  cagr  5year	|
+|	64	|	7year	|	cagr	|	[Capex]  cagr  7year	|
+|	64	|	10year	|	cagr	|	[Capex]  cagr  10year	|
+|	64	|	3year	|	cagr	|	[Capex]  cagr  3year	|
+|	64	|	1year	|	cagr	|	[Capex]  cagr  1year	|
+|	64	|	last	|	psh	|	[Capex]  psh	|
+|	65	|	15year	|	high	|	[Cash flow for the year]  high  15year	|
+|	65	|	5year	|	high	|	[Cash flow for the year]  high  5year	|
+|	65	|	7year	|	high	|	[Cash flow for the year]  high  7year	|
+|	65	|	10year	|	high	|	[Cash flow for the year]  high  10year	|
+|	65	|	3year	|	high	|	[Cash flow for the year]  high  3year	|
+|	65	|	1year	|	high	|	[Cash flow for the year]  high  1year	|
+|	65	|	15year	|	low	|	[Cash flow for the year]  low  15year	|
+|	65	|	5year	|	low	|	[Cash flow for the year]  low  5year	|
+|	65	|	7year	|	low	|	[Cash flow for the year]  low  7year	|
+|	65	|	10year	|	low	|	[Cash flow for the year]  low  10year	|
+|	65	|	3year	|	low	|	[Cash flow for the year]  low  3year	|
+|	65	|	1year	|	low	|	[Cash flow for the year]  low  1year	|
+|	65	|	last	|	latest	|	[Cash flow for the year]  latest	|
+|	65	|	15year	|	mean	|	[Cash flow for the year]  mean  15year	|
+|	65	|	5year	|	mean	|	[Cash flow for the year]  mean  5year	|
+|	65	|	7year	|	mean	|	[Cash flow for the year]  mean  7year	|
+|	65	|	10year	|	mean	|	[Cash flow for the year]  mean  10year	|
+|	65	|	3year	|	mean	|	[Cash flow for the year]  mean  3year	|
+|	65	|	1year	|	mean	|	[Cash flow for the year]  mean  1year	|
+|	65	|	15year	|	sum	|	[Cash flow for the year]  sum  15year	|
+|	65	|	5year	|	sum	|	[Cash flow for the year]  sum  5year	|
+|	65	|	7year	|	sum	|	[Cash flow for the year]  sum  7year	|
+|	65	|	10year	|	sum	|	[Cash flow for the year]  sum  10year	|
+|	65	|	3year	|	sum	|	[Cash flow for the year]  sum  3year	|
+|	65	|	1year	|	sum	|	[Cash flow for the year]  sum  1year	|
+|	65	|	15year	|	cagr	|	[Cash flow for the year]  cagr  15year	|
+|	65	|	5year	|	cagr	|	[Cash flow for the year]  cagr  5year	|
+|	65	|	7year	|	cagr	|	[Cash flow for the year]  cagr  7year	|
+|	65	|	10year	|	cagr	|	[Cash flow for the year]  cagr  10year	|
+|	65	|	3year	|	cagr	|	[Cash flow for the year]  cagr  3year	|
+|	65	|	1year	|	cagr	|	[Cash flow for the year]  cagr  1year	|
+|	65	|	last	|	psh	|	[Cash flow for the year]  psh	|
+|	66	|	15year	|	high	|	[Ordinary Dividend]  high  15year	|
+|	66	|	5year	|	high	|	[Ordinary Dividend]  high  5year	|
+|	66	|	7year	|	high	|	[Ordinary Dividend]  high  7year	|
+|	66	|	10year	|	high	|	[Ordinary Dividend]  high  10year	|
+|	66	|	3year	|	high	|	[Ordinary Dividend]  high  3year	|
+|	66	|	1year	|	high	|	[Ordinary Dividend]  high  1year	|
+|	66	|	last	|	latest	|	[Ordinary Dividend]  latest	|
+|	66	|	15year	|	low	|	[Ordinary Dividend]  low  15year	|
+|	66	|	5year	|	low	|	[Ordinary Dividend]  low  5year	|
+|	66	|	7year	|	low	|	[Ordinary Dividend]  low  7year	|
+|	66	|	10year	|	low	|	[Ordinary Dividend]  low  10year	|
+|	66	|	3year	|	low	|	[Ordinary Dividend]  low  3year	|
+|	66	|	1year	|	low	|	[Ordinary Dividend]  low  1year	|
+|	66	|	15year	|	mean	|	[Ordinary Dividend]  mean  15year	|
+|	66	|	5year	|	mean	|	[Ordinary Dividend]  mean  5year	|
+|	66	|	7year	|	mean	|	[Ordinary Dividend]  mean  7year	|
+|	66	|	10year	|	mean	|	[Ordinary Dividend]  mean  10year	|
+|	66	|	3year	|	mean	|	[Ordinary Dividend]  mean  3year	|
+|	66	|	1year	|	mean	|	[Ordinary Dividend]  mean  1year	|
+|	66	|	15year	|	sum	|	[Ordinary Dividend]  sum  15year	|
+|	66	|	5year	|	sum	|	[Ordinary Dividend]  sum  5year	|
+|	66	|	7year	|	sum	|	[Ordinary Dividend]  sum  7year	|
+|	66	|	10year	|	sum	|	[Ordinary Dividend]  sum  10year	|
+|	66	|	3year	|	sum	|	[Ordinary Dividend]  sum  3year	|
+|	66	|	1year	|	sum	|	[Ordinary Dividend]  sum  1year	|
+|	66	|	15year	|	cagr	|	[Ordinary Dividend]  cagr  15year	|
+|	66	|	5year	|	cagr	|	[Ordinary Dividend]  cagr  5year	|
+|	66	|	7year	|	cagr	|	[Ordinary Dividend]  cagr  7year	|
+|	66	|	10year	|	cagr	|	[Ordinary Dividend]  cagr  10year	|
+|	66	|	3year	|	cagr	|	[Ordinary Dividend]  cagr  3year	|
+|	66	|	1year	|	cagr	|	[Ordinary Dividend]  cagr  1year	|
+|	7	|	15year	|	high	|	[Dividend]  high  15year	|
+|	7	|	5year	|	high	|	[Dividend]  high  5year	|
+|	7	|	7year	|	high	|	[Dividend]  high  7year	|
+|	7	|	10year	|	high	|	[Dividend]  high  10year	|
+|	7	|	3year	|	high	|	[Dividend]  high  3year	|
+|	7	|	1year	|	high	|	[Dividend]  high  1year	|
+|	7	|	last	|	latest	|	[Dividend]  latest	|
+|	7	|	15year	|	low	|	[Dividend]  low  15year	|
+|	7	|	5year	|	low	|	[Dividend]  low  5year	|
+|	7	|	7year	|	low	|	[Dividend]  low  7year	|
+|	7	|	10year	|	low	|	[Dividend]  low  10year	|
+|	7	|	3year	|	low	|	[Dividend]  low  3year	|
+|	7	|	1year	|	low	|	[Dividend]  low  1year	|
+|	7	|	15year	|	mean	|	[Dividend]  mean  15year	|
+|	7	|	5year	|	mean	|	[Dividend]  mean  5year	|
+|	7	|	7year	|	mean	|	[Dividend]  mean  7year	|
+|	7	|	10year	|	mean	|	[Dividend]  mean  10year	|
+|	7	|	3year	|	mean	|	[Dividend]  mean  3year	|
+|	7	|	1year	|	mean	|	[Dividend]  mean  1year	|
+|	7	|	15year	|	sum	|	[Dividend]  sum  15year	|
+|	7	|	5year	|	sum	|	[Dividend]  sum  5year	|
+|	7	|	7year	|	sum	|	[Dividend]  sum  7year	|
+|	7	|	10year	|	sum	|	[Dividend]  sum  10year	|
+|	7	|	3year	|	sum	|	[Dividend]  sum  3year	|
+|	7	|	1year	|	sum	|	[Dividend]  sum  1year	|
+|	7	|	15year	|	cagr	|	[Dividend]  cagr  15year	|
+|	7	|	5year	|	cagr	|	[Dividend]  cagr  5year	|
+|	7	|	7year	|	cagr	|	[Dividend]  cagr  7year	|
+|	7	|	10year	|	cagr	|	[Dividend]  cagr  10year	|
+|	7	|	3year	|	cagr	|	[Dividend]  cagr  3year	|
+|	7	|	1year	|	cagr	|	[Dividend]  cagr  1year	|
+|	74	|	15year	|	high	|	[P/EBITDA]  high  15year	|
+|	74	|	5year	|	high	|	[P/EBITDA]  high  5year	|
+|	74	|	7year	|	high	|	[P/EBITDA]  high  7year	|
+|	74	|	10year	|	high	|	[P/EBITDA]  high  10year	|
+|	74	|	3year	|	high	|	[P/EBITDA]  high  3year	|
+|	74	|	1year	|	high	|	[P/EBITDA]  high  1year	|
+|	74	|	last	|	latest	|	[P/EBITDA]  latest	|
+|	74	|	15year	|	low	|	[P/EBITDA]  low  15year	|
+|	74	|	5year	|	low	|	[P/EBITDA]  low  5year	|
+|	74	|	7year	|	low	|	[P/EBITDA]  low  7year	|
+|	74	|	10year	|	low	|	[P/EBITDA]  low  10year	|
+|	74	|	3year	|	low	|	[P/EBITDA]  low  3year	|
+|	74	|	1year	|	low	|	[P/EBITDA]  low  1year	|
+|	74	|	15year	|	mean	|	[P/EBITDA]  mean  15year	|
+|	74	|	5year	|	mean	|	[P/EBITDA]  mean  5year	|
+|	74	|	7year	|	mean	|	[P/EBITDA]  mean  7year	|
+|	74	|	10year	|	mean	|	[P/EBITDA]  mean  10year	|
+|	74	|	3year	|	mean	|	[P/EBITDA]  mean  3year	|
+|	74	|	1year	|	mean	|	[P/EBITDA]  mean  1year	|
+|	74	|	15year	|	cagr	|	[P/EBITDA]  cagr  15year	|
+|	74	|	5year	|	cagr	|	[P/EBITDA]  cagr  5year	|
+|	74	|	7year	|	cagr	|	[P/EBITDA]  cagr  7year	|
+|	74	|	10year	|	cagr	|	[P/EBITDA]  cagr  10year	|
+|	74	|	3year	|	cagr	|	[P/EBITDA]  cagr  3year	|
+|	74	|	1year	|	cagr	|	[P/EBITDA]  cagr  1year	|
+|	75	|	15year	|	high	|	[P/EBIT]  high  15year	|
+|	75	|	5year	|	high	|	[P/EBIT]  high  5year	|
+|	75	|	7year	|	high	|	[P/EBIT]  high  7year	|
+|	75	|	10year	|	high	|	[P/EBIT]  high  10year	|
+|	75	|	3year	|	high	|	[P/EBIT]  high  3year	|
+|	75	|	1year	|	high	|	[P/EBIT]  high  1year	|
+|	75	|	last	|	latest	|	[P/EBIT]  latest	|
+|	75	|	15year	|	low	|	[P/EBIT]  low  15year	|
+|	75	|	5year	|	low	|	[P/EBIT]  low  5year	|
+|	75	|	7year	|	low	|	[P/EBIT]  low  7year	|
+|	75	|	10year	|	low	|	[P/EBIT]  low  10year	|
+|	75	|	3year	|	low	|	[P/EBIT]  low  3year	|
+|	75	|	1year	|	low	|	[P/EBIT]  low  1year	|
+|	75	|	15year	|	mean	|	[P/EBIT]  mean  15year	|
+|	75	|	5year	|	mean	|	[P/EBIT]  mean  5year	|
+|	75	|	7year	|	mean	|	[P/EBIT]  mean  7year	|
+|	75	|	10year	|	mean	|	[P/EBIT]  mean  10year	|
+|	75	|	3year	|	mean	|	[P/EBIT]  mean  3year	|
+|	75	|	1year	|	mean	|	[P/EBIT]  mean  1year	|
+|	75	|	15year	|	cagr	|	[P/EBIT]  cagr  15year	|
+|	75	|	5year	|	cagr	|	[P/EBIT]  cagr  5year	|
+|	75	|	7year	|	cagr	|	[P/EBIT]  cagr  7year	|
+|	75	|	10year	|	cagr	|	[P/EBIT]  cagr  10year	|
+|	75	|	3year	|	cagr	|	[P/EBIT]  cagr  3year	|
+|	75	|	1year	|	cagr	|	[P/EBIT]  cagr  1year	|
+|	76	|	15year	|	high	|	[P/FCF]  high  15year	|
+|	76	|	5year	|	high	|	[P/FCF]  high  5year	|
+|	76	|	7year	|	high	|	[P/FCF]  high  7year	|
+|	76	|	10year	|	high	|	[P/FCF]  high  10year	|
+|	76	|	3year	|	high	|	[P/FCF]  high  3year	|
+|	76	|	1year	|	high	|	[P/FCF]  high  1year	|
+|	76	|	last	|	latest	|	[P/FCF]  latest	|
+|	76	|	15year	|	low	|	[P/FCF]  low  15year	|
+|	76	|	5year	|	low	|	[P/FCF]  low  5year	|
+|	76	|	7year	|	low	|	[P/FCF]  low  7year	|
+|	76	|	10year	|	low	|	[P/FCF]  low  10year	|
+|	76	|	3year	|	low	|	[P/FCF]  low  3year	|
+|	76	|	1year	|	low	|	[P/FCF]  low  1year	|
+|	76	|	15year	|	mean	|	[P/FCF]  mean  15year	|
+|	76	|	5year	|	mean	|	[P/FCF]  mean  5year	|
+|	76	|	7year	|	mean	|	[P/FCF]  mean  7year	|
+|	76	|	10year	|	mean	|	[P/FCF]  mean  10year	|
+|	76	|	3year	|	mean	|	[P/FCF]  mean  3year	|
+|	76	|	1year	|	mean	|	[P/FCF]  mean  1year	|
+|	76	|	15year	|	cagr	|	[P/FCF]  cagr  15year	|
+|	76	|	5year	|	cagr	|	[P/FCF]  cagr  5year	|
+|	76	|	7year	|	cagr	|	[P/FCF]  cagr  7year	|
+|	76	|	10year	|	cagr	|	[P/FCF]  cagr  10year	|
+|	76	|	3year	|	cagr	|	[P/FCF]  cagr  3year	|
+|	76	|	1year	|	cagr	|	[P/FCF]  cagr  1year	|
+|	78	|	15year	|	high	|	[EV/OCF]  high  15year	|
+|	78	|	5year	|	high	|	[EV/OCF]  high  5year	|
+|	78	|	7year	|	high	|	[EV/OCF]  high  7year	|
+|	78	|	10year	|	high	|	[EV/OCF]  high  10year	|
+|	78	|	3year	|	high	|	[EV/OCF]  high  3year	|
+|	78	|	1year	|	high	|	[EV/OCF]  high  1year	|
+|	78	|	last	|	latest	|	[EV/OCF]  latest	|
+|	78	|	15year	|	low	|	[EV/OCF]  low  15year	|
+|	78	|	5year	|	low	|	[EV/OCF]  low  5year	|
+|	78	|	7year	|	low	|	[EV/OCF]  low  7year	|
+|	78	|	10year	|	low	|	[EV/OCF]  low  10year	|
+|	78	|	3year	|	low	|	[EV/OCF]  low  3year	|
+|	78	|	1year	|	low	|	[EV/OCF]  low  1year	|
+|	78	|	15year	|	mean	|	[EV/OCF]  mean  15year	|
+|	78	|	5year	|	mean	|	[EV/OCF]  mean  5year	|
+|	78	|	7year	|	mean	|	[EV/OCF]  mean  7year	|
+|	78	|	10year	|	mean	|	[EV/OCF]  mean  10year	|
+|	78	|	3year	|	mean	|	[EV/OCF]  mean  3year	|
+|	78	|	1year	|	mean	|	[EV/OCF]  mean  1year	|
+|	78	|	15year	|	cagr	|	[EV/OCF]  cagr  15year	|
+|	78	|	5year	|	cagr	|	[EV/OCF]  cagr  5year	|
+|	78	|	7year	|	cagr	|	[EV/OCF]  cagr  7year	|
+|	78	|	10year	|	cagr	|	[EV/OCF]  cagr  10year	|
+|	78	|	3year	|	cagr	|	[EV/OCF]  cagr  3year	|
+|	78	|	1year	|	cagr	|	[EV/OCF]  cagr  1year	|
+|	8	|	15year	|	high	|	[Book value/share]  high  15year	|
+|	8	|	5year	|	high	|	[Book value/share]  high  5year	|
+|	8	|	7year	|	high	|	[Book value/share]  high  7year	|
+|	8	|	10year	|	high	|	[Book value/share]  high  10year	|
+|	8	|	3year	|	high	|	[Book value/share]  high  3year	|
+|	8	|	1year	|	high	|	[Book value/share]  high  1year	|
+|	8	|	last	|	latest	|	[Book value/share]  latest	|
+|	8	|	15year	|	low	|	[Book value/share]  low  15year	|
+|	8	|	5year	|	low	|	[Book value/share]  low  5year	|
+|	8	|	7year	|	low	|	[Book value/share]  low  7year	|
+|	8	|	10year	|	low	|	[Book value/share]  low  10year	|
+|	8	|	3year	|	low	|	[Book value/share]  low  3year	|
+|	8	|	1year	|	low	|	[Book value/share]  low  1year	|
+|	8	|	15year	|	mean	|	[Book value/share]  mean  15year	|
+|	8	|	5year	|	mean	|	[Book value/share]  mean  5year	|
+|	8	|	7year	|	mean	|	[Book value/share]  mean  7year	|
+|	8	|	10year	|	mean	|	[Book value/share]  mean  10year	|
+|	8	|	3year	|	mean	|	[Book value/share]  mean  3year	|
+|	8	|	1year	|	mean	|	[Book value/share]  mean  1year	|
+|	8	|	15year	|	sum	|	[Book value/share]  sum  15year	|
+|	8	|	5year	|	sum	|	[Book value/share]  sum  5year	|
+|	8	|	7year	|	sum	|	[Book value/share]  sum  7year	|
+|	8	|	10year	|	sum	|	[Book value/share]  sum  10year	|
+|	8	|	3year	|	sum	|	[Book value/share]  sum  3year	|
+|	8	|	1year	|	sum	|	[Book value/share]  sum  1year	|
+|	8	|	15year	|	cagr	|	[Book value/share]  cagr  15year	|
+|	8	|	5year	|	cagr	|	[Book value/share]  cagr  5year	|
+|	8	|	7year	|	cagr	|	[Book value/share]  cagr  7year	|
+|	8	|	10year	|	cagr	|	[Book value/share]  cagr  10year	|
+|	8	|	3year	|	cagr	|	[Book value/share]  cagr  3year	|
+|	8	|	1year	|	cagr	|	[Book value/share]  cagr  1year	|
+|	9	|	15year	|	high	|	[P/(E)x]  high  15year	|
+|	9	|	5year	|	high	|	[P/(E)x]  high  5year	|
+|	9	|	7year	|	high	|	[P/(E)x]  high  7year	|
+|	9	|	10year	|	high	|	[P/(E)x]  high  10year	|
+|	9	|	3year	|	high	|	[P/(E)x]  high  3year	|
+|	9	|	last	|	latest	|	[P/(E)x]  latest	|
+|	9	|	15year	|	low	|	[P/(E)x]  low  15year	|
+|	9	|	5year	|	low	|	[P/(E)x]  low  5year	|
+|	9	|	7year	|	low	|	[P/(E)x]  low  7year	|
+|	9	|	10year	|	low	|	[P/(E)x]  low  10year	|
+|	9	|	3year	|	low	|	[P/(E)x]  low  3year	|
+|	9	|	15year	|	mean	|	[P/(E)x]  mean  15year	|
+|	9	|	5year	|	mean	|	[P/(E)x]  mean  5year	|
+|	9	|	7year	|	mean	|	[P/(E)x]  mean  7year	|
+|	9	|	10year	|	mean	|	[P/(E)x]  mean  10year	|
+|	9	|	3year	|	mean	|	[P/(E)x]  mean  3year	|
+|	92	|	15year	|	high	|	[Intang.assets-%]  high  15year	|
+|	92	|	5year	|	high	|	[Intang.assets-%]  high  5year	|
+|	92	|	7year	|	high	|	[Intang.assets-%]  high  7year	|
+|	92	|	10year	|	high	|	[Intang.assets-%]  high  10year	|
+|	92	|	3year	|	high	|	[Intang.assets-%]  high  3year	|
+|	92	|	1year	|	high	|	[Intang.assets-%]  high  1year	|
+|	92	|	last	|	latest	|	[Intang.assets-%]  latest 	|
+|	92	|	15year	|	low	|	[Intang.assets-%]  low  15year	|
+|	92	|	5year	|	low	|	[Intang.assets-%]  low  5year	|
+|	92	|	7year	|	low	|	[Intang.assets-%]  low  7year	|
+|	92	|	10year	|	low	|	[Intang.assets-%]  low  10year	|
+|	92	|	3year	|	low	|	[Intang.assets-%]  low  3year	|
+|	92	|	1year	|	low	|	[Intang.assets-%]  low  1year	|
+|	92	|	15year	|	mean	|	[Intang.assets-%]  mean  15year	|
+|	92	|	5year	|	mean	|	[Intang.assets-%]  mean  5year	|
+|	92	|	7year	|	mean	|	[Intang.assets-%]  mean  7year	|
+|	92	|	10year	|	mean	|	[Intang.assets-%]  mean  10year	|
+|	92	|	3year	|	mean	|	[Intang.assets-%]  mean  3year	|
+|	92	|	1year	|	mean	|	[Intang.assets-%]  mean  1year	|
+|	92	|	15year	|	cagr	|	[Intang.assets-%]  cagr  15year	|
+|	92	|	5year	|	cagr	|	[Intang.assets-%]  cagr  5year	|
+|	92	|	7year	|	cagr	|	[Intang.assets-%]  cagr  7year	|
+|	92	|	10year	|	cagr	|	[Intang.assets-%]  cagr  10year	|
+|	92	|	3year	|	cagr	|	[Intang.assets-%]  cagr  3year	|
+|	92	|	1year	|	cagr	|	[Intang.assets-%]  cagr  1year	|
+|	93	|	15year	|	high	|	[Workingcapital-%]  high  15year	|
+|	93	|	5year	|	high	|	[Workingcapital-%]  high  5year	|
+|	93	|	7year	|	high	|	[Workingcapital-%]  high  7year	|
+|	93	|	10year	|	high	|	[Workingcapital-%]  high  10year	|
+|	93	|	3year	|	high	|	[Workingcapital-%]  high  3year	|
+|	93	|	1year	|	high	|	[Workingcapital-%]  high  1year	|
+|	93	|	last	|	latest	|	[Workingcapital-%]  latest	|
+|	93	|	15year	|	low	|	[Workingcapital-%]  low  15year	|
+|	93	|	5year	|	low	|	[Workingcapital-%]  low  5year	|
+|	93	|	7year	|	low	|	[Workingcapital-%]  low  7year	|
+|	93	|	10year	|	low	|	[Workingcapital-%]  low  10year	|
+|	93	|	3year	|	low	|	[Workingcapital-%]  low  3year	|
+|	93	|	1year	|	low	|	[Workingcapital-%]  low  1year	|
+|	93	|	15year	|	mean	|	[Workingcapital-%]  mean  15year	|
+|	93	|	5year	|	mean	|	[Workingcapital-%]  mean  5year	|
+|	93	|	7year	|	mean	|	[Workingcapital-%]  mean  7year	|
+|	93	|	10year	|	mean	|	[Workingcapital-%]  mean  10year	|
+|	93	|	3year	|	mean	|	[Workingcapital-%]  mean  3year	|
+|	93	|	1year	|	mean	|	[Workingcapital-%]  mean  1year	|
+|	93	|	15year	|	cagr	|	[Workingcapital-%]  cagr  15year	|
+|	93	|	5year	|	cagr	|	[Workingcapital-%]  cagr  5year	|
+|	93	|	7year	|	cagr	|	[Workingcapital-%]  cagr  7year	|
+|	93	|	10year	|	cagr	|	[Workingcapital-%]  cagr  10year	|
+|	93	|	3year	|	cagr	|	[Workingcapital-%]  cagr  3year	|
+|	93	|	1year	|	cagr	|	[Workingcapital-%]  cagr  1year	|
+|	94	|	15year	|	high	|	[Revenue growth]  high  15year	|
+|	94	|	5year	|	high	|	[Revenue growth]  high  5year	|
+|	94	|	7year	|	high	|	[Revenue growth]  high  7year	|
+|	94	|	10year	|	high	|	[Revenue growth]  high  10year	|
+|	94	|	3year	|	high	|	[Revenue growth]  high  3year	|
+|	94	|	1year	|	high	|	[Revenue growth]  high  1year	|
+|	94	|	15year	|	low	|	[Revenue growth]  low  15year	|
+|	94	|	5year	|	low	|	[Revenue growth]  low  5year	|
+|	94	|	7year	|	low	|	[Revenue growth]  low  7year	|
+|	94	|	10year	|	low	|	[Revenue growth]  low  10year	|
+|	94	|	3year	|	low	|	[Revenue growth]  low  3year	|
+|	94	|	1year	|	low	|	[Revenue growth]  low  1year	|
+|	94	|	last	|	quarter	|	[Revenue growth]  quarter	|
+|	94	|	15year	|	mean	|	[Revenue growth]  mean  15year	|
+|	94	|	5year	|	mean	|	[Revenue growth]  mean  5year	|
+|	94	|	7year	|	mean	|	[Revenue growth]  mean  7year	|
+|	94	|	10year	|	mean	|	[Revenue growth]  mean  10year	|
+|	94	|	3year	|	mean	|	[Revenue growth]  mean  3year	|
+|	94	|	1year	|	mean	|	[Revenue growth]  mean  1year	|
+|	94	|	15year	|	cagr	|	[Revenue growth]  cagr  15year	|
+|	94	|	5year	|	cagr	|	[Revenue growth]  cagr  5year	|
+|	94	|	7year	|	cagr	|	[Revenue growth]  cagr  7year	|
+|	94	|	10year	|	cagr	|	[Revenue growth]  cagr  10year	|
+|	94	|	3year	|	cagr	|	[Revenue growth]  cagr  3year	|
+|	94	|	1year	|	cagr	|	[Revenue growth]  cagr  1year	|
+|	97	|	15year	|	high	|	[Earnings growth]  high  15year	|
+|	97	|	5year	|	high	|	[Earnings growth]  high  5year	|
+|	97	|	7year	|	high	|	[Earnings growth]  high  7year	|
+|	97	|	10year	|	high	|	[Earnings growth]  high  10year	|
+|	97	|	3year	|	high	|	[Earnings growth]  high  3year	|
+|	97	|	1year	|	high	|	[Earnings growth]  high  1year	|
+|	97	|	15year	|	low	|	[Earnings growth]  low  15year	|
+|	97	|	5year	|	low	|	[Earnings growth]  low  5year	|
+|	97	|	7year	|	low	|	[Earnings growth]  low  7year	|
+|	97	|	10year	|	low	|	[Earnings growth]  low  10year	|
+|	97	|	3year	|	low	|	[Earnings growth]  low  3year	|
+|	97	|	1year	|	low	|	[Earnings growth]  low  1year	|
+|	97	|	last	|	quarter	|	[Earnings growth]  quarter	|
+|	97	|	15year	|	mean	|	[Earnings growth]  mean  15year	|
+|	97	|	5year	|	mean	|	[Earnings growth]  mean  5year	|
+|	97	|	7year	|	mean	|	[Earnings growth]  mean  7year	|
+|	97	|	10year	|	mean	|	[Earnings growth]  mean  10year	|
+|	97	|	3year	|	mean	|	[Earnings growth]  mean  3year	|
+|	97	|	1year	|	mean	|	[Earnings growth]  mean  1year	|
+|	97	|	15year	|	cagr	|	[Earnings growth]  cagr  15year	|
+|	97	|	5year	|	cagr	|	[Earnings growth]  cagr  5year	|
+|	97	|	7year	|	cagr	|	[Earnings growth]  cagr  7year	|
+|	97	|	10year	|	cagr	|	[Earnings growth]  cagr  10year	|
+|	97	|	3year	|	cagr	|	[Earnings growth]  cagr  3year	|
+|	97	|	1year	|	cagr	|	[Earnings growth]  cagr  1year	|
+|	98	|	15year	|	high	|	[Dividend growth]  high  15year	|
+|	98	|	5year	|	high	|	[Dividend growth]  high  5year	|
+|	98	|	7year	|	high	|	[Dividend growth]  high  7year	|
+|	98	|	10year	|	high	|	[Dividend growth]  high  10year	|
+|	98	|	3year	|	high	|	[Dividend growth]  high  3year	|
+|	98	|	1year	|	high	|	[Dividend growth]  high  1year	|
+|	98	|	15year	|	low	|	[Dividend growth]  low  15year	|
+|	98	|	5year	|	low	|	[Dividend growth]  low  5year	|
+|	98	|	7year	|	low	|	[Dividend growth]  low  7year	|
+|	98	|	10year	|	low	|	[Dividend growth]  low  10year	|
+|	98	|	3year	|	low	|	[Dividend growth]  low  3year	|
+|	98	|	1year	|	low	|	[Dividend growth]  low  1year	|
+|	98	|	15year	|	cagr	|	[Dividend growth]  cagr  15year	|
+|	98	|	5year	|	cagr	|	[Dividend growth]  cagr  5year	|
+|	98	|	7year	|	cagr	|	[Dividend growth]  cagr  7year	|
+|	98	|	10year	|	cagr	|	[Dividend growth]  cagr  10year	|
+|	98	|	3year	|	cagr	|	[Dividend growth]  cagr  3year	|
+|	98	|	1year	|	cagr	|	[Dividend growth]  cagr  1year	|
+|	99	|	15year	|	high	|	[Book Value growth]  high  15year	|
+|	99	|	5year	|	high	|	[Book Value growth]  high  5year	|
+|	99	|	7year	|	high	|	[Book Value growth]  high  7year	|
+|	99	|	10year	|	high	|	[Book Value growth]  high  10year	|
+|	99	|	3year	|	high	|	[Book Value growth]  high  3year	|
+|	99	|	1year	|	high	|	[Book Value growth]  high  1year	|
+|	99	|	15year	|	low	|	[Book Value growth]  low  15year	|
+|	99	|	5year	|	low	|	[Book Value growth]  low  5year	|
+|	99	|	7year	|	low	|	[Book Value growth]  low  7year	|
+|	99	|	10year	|	low	|	[Book Value growth]  low  10year	|
+|	99	|	3year	|	low	|	[Book Value growth]  low  3year	|
+|	99	|	1year	|	low	|	[Book Value growth]  low  1year	|
+|	99	|	last	|	quarter	|	[Book Value growth]  quarter	|
+|	99	|	15year	|	mean	|	[Book Value growth]  mean  15year	|
+|	99	|	5year	|	mean	|	[Book Value growth]  mean  5year	|
+|	99	|	7year	|	mean	|	[Book Value growth]  mean  7year	|
+|	99	|	10year	|	mean	|	[Book Value growth]  mean  10year	|
+|	99	|	3year	|	mean	|	[Book Value growth]  mean  3year	|
+|	99	|	1year	|	mean	|	[Book Value growth]  mean  1year	|
+|	99	|	15year	|	cagr	|	[Book Value growth]  cagr  15year	|
+|	99	|	5year	|	cagr	|	[Book Value growth]  cagr  5year	|
+|	99	|	7year	|	cagr	|	[Book Value growth]  cagr  7year	|
+|	99	|	10year	|	cagr	|	[Book Value growth]  cagr  10year	|
+|	99	|	3year	|	cagr	|	[Book Value growth]  cagr  3year	|
+|	99	|	1year	|	cagr	|	[Book Value growth]  cagr  1year	|
 
