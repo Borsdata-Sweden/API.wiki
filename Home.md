@@ -1,7 +1,6 @@
 # Welcome to the API wiki!
 
 As always this wiki will be work in progress.  
-When we find problems we will try to explain them here. 
 
 ## API KEY
 If you dont have an API KEY you need to Apply for it on [Börsdata MyPage.](https://borsdata.se/en/mypage/direct)  
