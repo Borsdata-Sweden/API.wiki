@@ -21,7 +21,24 @@ We name the reports with a Period 1 to 5.
 
 
 > There is exceptions of companies with half year reports.  
-> They only give three reports with period 2,4,5.   
+> They only give three reports with period 2,4,5.  
+
+# Report Currency
+In reality more than 100 companies in Nordic has different Report-currency than Stockprice-currency.  
+But we convert all Report-currency to Stockprice-currency to be able to calculate KPIs (Kpis must have same currency).   
+So the report data is always converted to each countrys currency.  
+
+All companies in Norway has reports in NOK.  
+All companies in Sweden has reports in SEK.  
+All companies in Finland has reports in EUR.  
+All companies in Danemark has reports in DKK.  
+
+>Note. In 2019 the plan is to save all Report with original report-currency and convertrate.  
+When this update is done, you may need to change you KPI calculations to get the same Report and Stockprice currency.   We will notify date when this update is released.
+
+
+
+ 
 
 # Report Data Model
 This table describe Report data Model.  
