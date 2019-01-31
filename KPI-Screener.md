@@ -6,7 +6,7 @@ The KPI always return the lastest value based on last report and EndDay price.
 # Sample
 You like to get a list of latest P/E for all companies.  
 
-https://apiservice.borsdata.se/v1/instruments/kpis/2/15year/mean?authKey=[your Api Key]
+[ULR]/v1/instruments/kpis/2/15year/mean?authKey=[your Api Key]
 
 # Return data
 You will get a datalist of values. 
