@@ -23,6 +23,13 @@ We name the reports with a Period 1 to 5.
 > There is exceptions of companies with half year reports.  
 > They only give three reports with period 2,4,5.  
 
+# Broken fiscal year
+Many companies has broken report year. They don't follow the normal calender year.   
+If a company start the reportperiod in August. Then Report Period=1 starts in August. 
+ 
+Report Period=1 means the First Quarter report for this reportperiod (Not first calender period)  
+Check Report [broken_Fiscal_Year=1]. 
+
 # Report Currency
 In reality more than 100 companies in Nordic has different Report-currency than Stockprice-currency.  
 But we convert all Report-currency to Stockprice-currency to be able to calculate KPIs (Kpis must have same currency).   
