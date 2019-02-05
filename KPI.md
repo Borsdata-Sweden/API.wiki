@@ -11,11 +11,13 @@ All calculations for Nordic market is normaly done at 20:00 Utc time.
 # Screener Kpis
 We has alot of different Kpis.  
 In the screener we built in a API button that give you the exact API url to use to get a specific KPI.
-Here is also a list of all Kpis.
+![ScreenerApiWindow](https://borsdata.blob.core.windows.net/images/api/ScreenerApiWindow.jpg)
+
+[More details and a list of all screener Kpis](https://github.com/Borsdata-Sweden/API/wiki/KPI-Screener)
 
 # Historical Kpis
 Unfortunately we dont have historical values for all Kpis, we show in the Screener.  
 Only a subset of all Kpis has historical values.  
-You find the historical Kpis here.
+[You find the historical Kpis here](https://github.com/Borsdata-Sweden/API/wiki/KPI-History)
 
 
