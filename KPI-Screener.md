@@ -26,8 +26,13 @@ The i (instrument) needs to be mapped to the list
 # Screener API Browser
 In the screener at Borsdata you will see an "API URL" button inside the Kpi selection window.  
 https://borsdata.se/en/screener  
-The Url will show you the uniqe Api call for the selected KPI.  
+![ScreenerApiWindow](https://borsdata.blob.core.windows.net/images/api/ScreenerApiWindow.jpg)   
+The Url will show you the uniqe Api call for the selected KPI.
 
+## Screener API Browser - "URL is not Found"
+Some Kpis in screener will Show "URL is not Found".   
+This KPI is shown in the screener but is not a available from Screener API.  
+The data is available on the instrument, stockprice or Report data.  
 
 # Kpi Screener List
 
