@@ -1,7 +1,6 @@
 # Overview Reports  
 From API you have aceess to 3 different reports.  
 You find more code details in swagger docs.
-> Link to swagger
 
 | Report| Api Model| Desc|
 | ------------- | ------------- | ------------- |
@@ -49,8 +48,7 @@ When this update is done, you may need to change you KPI calculations to get the
 
 # Report Data Model
 This table describe Report data Model.  
-We translate to Swedish for most of our customers.  
-Convert is the value the data is converted to.  
+We translate to Swedish for most of our customers.    
 
 
 |English|Swedish|Convert|
