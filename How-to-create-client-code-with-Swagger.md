@@ -7,7 +7,7 @@ http://editor.swagger.io/
 2. Import Börsdata Swagger json  
 File->Import URL  
 Past Börsdata URL in textbox.  
-https://apidoc.borsdata.se/swagger/v1/swagger.json   
+https://apidoc.borsdata.se/v1/swagger.json    
 Now Swagger data is loaded into editor.
 
 3. Generate Client code.  
