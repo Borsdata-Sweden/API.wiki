@@ -3,8 +3,6 @@ You can access KPIs in different ways.
 - Screener list. One Kpi returned as a list for all Instruments.
 - Historical values. A list of historical values for one Kpi.
 
-> Add link to swagger?
-
 # When is Kpis updated?
 Normaly the Kpis is recalculated after the market is closed.  
 First we read the new end-day stockprices and then we can calc Kpis.  
