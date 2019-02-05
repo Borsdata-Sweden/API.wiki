@@ -1,6 +1,7 @@
 # Overview
-One Kpi returned as a list for all Instruments.  
+Access the KPIs that is shown in the Börsdata Screener.
 The KPI always return the lastest value based on last report and EndDay price.    
+There is no history for Screener Kpis.
 
 # Screener API Browser
 In the screener at Borsdata you will see an "API URL" button inside the Kpi selection window.  
