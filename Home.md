@@ -51,6 +51,8 @@ The stockdata and KPIs is normaly fully updated after 20:00 UTC time.
 -	Only get the data for the companies you need. (Reduce our server load)
 -	Call API 20:00 UTC to get today latest data. (Or you will get yesterday data)
 -	Respect the Ratelimit. If you get 429, then wait before calling again.
+-       Use Last Stockprice call for daily updates of stockprices.
+-       If you need all reports then use All reports call.
 
 
 ## Issues Tracking
