@@ -27,9 +27,13 @@ Some Kpis return numbers and some Kpis return strings.
 There is Kpis that give both.  
 Its up to you to select the correct value based on what Kpi you asking for.
 
+Screener KPI call is following  
+/v1/instruments/{insid}/kpis/{kpiId}/{calcGroup}/{calc}  
+
+
 # Kpi Screener List
 
-|	KpiId	|	Time	|	Calc	|	Description	|
+|	KpiId	|   calcGroup |	Calc	|	Description	|
 |  ---          | ----          | -----         | -----                 |  
 |	1	|	15year	|	high	|	[Dividend Yield]  high  15year	|
 |	1	|	5year	|	high	|	[Dividend Yield]  high  5year	|
