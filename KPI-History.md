@@ -305,9 +305,9 @@ P/E has KpiId=2
 |	FCF/Aktie	|	23	|	quarter	|	mean	|	Quarter	|
 |	Nettoskuld/Aktie	|	73	|	year	|	mean	|	Year	|
 |	Nettoskuld/Aktie	|	73	|	r12	|	mean	|	R12	|
-|	EBITA/Aktie	|	71	|	year	|	mean	|	Year	|
-|	EBITA/Aktie	|	71	|	r12	|	mean	|	R12	|
-|	EBITA/Aktie	|	71	|	quarter	|	mean	|	Quarter	|
+|	EBITDA/Aktie	|	71	|	year	|	mean	|	Year	|
+|	EBITDA/Aktie	|	71	|	r12	|	mean	|	R12	|
+|	EBITDA/Aktie	|	71	|	quarter	|	mean	|	Quarter	|
 |	EBIT/Aktie	|	70	|	year	|	mean	|	Year	|
 |	EBIT/Aktie	|	70	|	r12	|	mean	|	R12	|
 |	EBIT/Aktie	|	70	|	quarter	|	mean	|	Quarter	|
