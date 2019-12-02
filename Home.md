@@ -38,9 +38,9 @@ The API is rate limited to 2 calls pr.second.
 You will recieve a 429 when exceding the rate limit. 
 
 ## Day Limit
-We dont have any max limit per day in the API.  
-But we want you to stay below 10000 calls/day.  
-If you need to make more calls once in a while it's ok, but not every day.  
+There is no set max limit of api calls, but you should try not to exceed 10K api calls per 24h.
+It's ok to do more api calls occasionally, but not every day.
+Please try to stay below 10K per day.
 
 
 ## DateTime
