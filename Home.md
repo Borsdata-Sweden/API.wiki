@@ -37,11 +37,14 @@ If you like code in other program languges you can [use swagger to generate the 
 The API is rate limited to 2 calls pr.second.   
 You will recieve a 429 when exceding the rate limit. 
 
+## Day Limit
+We dont have any max limit per day.  
+But we like you to stay below 10000 calls/day.  
+If you need to make more calls once in a while it's ok, but not every day.  
 
 ## DateTime
 All time is given in ISO-8601 UTC
 > Sample: 2012-04-23T18:25:43.511Z
-
 
 
 ## Best practice
