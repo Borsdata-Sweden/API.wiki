@@ -24,7 +24,7 @@ We name the reports with a Period 1 to 5.
 
 # Report count
 Default you get max 10 reports.  
-You can use querystring &maxCount to get up to 20 year reports and 40R12&Quarter reports.  
+You can use querystring &maxCount to get up to 20 year reports and 40 R12&Quarter reports.  
 Ex &maxcount=20.  
 You can also use maxcount to limit number of reports.
 
