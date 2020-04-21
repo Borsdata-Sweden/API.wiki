@@ -22,6 +22,12 @@ We name the reports with a Period 1 to 5.
 > There is exceptions of companies with half year reports.  
 > They only give three reports with period 2,4,5.  
 
+# Report count
+Default you get max 10 reports.  
+You can use querystring &maxCount to get up to 20 year reports and 40R12&Quarter reports.  
+Ex &maxcount=20.  
+You can also use maxcount to limit number of reports.
+
 # Broken fiscal year
 Many companies has broken report year. They don't follow the normal calender year.   
 If a company start the reportperiod in August. Then Report Period=1 starts in August. 
