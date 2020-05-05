@@ -34,8 +34,14 @@ We created a [C# client](https://github.com/Borsdata-Sweden/API-CSharp-Client) f
 If you like code in other program languges you can [use swagger to generate the client code](https://github.com/Borsdata-Sweden/API/wiki/How-to-create-client-code-with-Swagger).
 
 ## Rate Limits
-The API is rate limited to 2 calls pr.second.   
-You will recieve a 429 when exceding the rate limit. 
+The API is rate limited to 100 calls in 10 second.
+
+You will recieve a 429 when exceding the rate limit.
+Check header Retry-After to see time to wait before next call.
+
+There is no set max limit of api calls, but you should try not to exceed 10K api calls per 24h.
+It's ok to do more api calls occasionally, but not every day.
+Please try to stay below 10K per day.
 
 ## Day Limit
 There is no set max limit of api calls, but you should try not to exceed 10K api calls per 24h.
