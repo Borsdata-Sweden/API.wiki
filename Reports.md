@@ -87,6 +87,12 @@ We translate to Swedish for most of our customers.
 |Stock Price Average|Aktiekurs högsta|Share|
 |Stock Price High|Aktiekurs lägsta|Share|
 |Stock Price Low|Aktiekurs snitt|Share|
-|Currency|Valuta|
 |Report Start Date|Rapport start datum|Date|
 |Report End Date|Rapport slut datum|Date|
+|Report End Date|Rapport slut datum|Date|
+|Currency|Valuta|
+|Currency Ratio	|Valuta konvertering|
+|Net Sales|Omsättning|Million|
+|Report Date|Rapportdatum|Date|
+
+
