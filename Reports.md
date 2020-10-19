@@ -49,8 +49,10 @@ All companies in Danemark has reports in DKK.
 When this update is done, you may need to change you KPI calculations to get the same Report and Stockprice currency.   We will notify date when this update is released.
 
 
+# Currency Ratio
+If you need to convert report back to original value use the Currency Ratio.  
+To convert back to original value, take the reportvalue/CurrencyRatio.
 
- 
 
 # Report Data Model
 This table describe Report data Model.  
