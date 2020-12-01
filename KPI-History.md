@@ -28,8 +28,7 @@ You like to use Year report data and the Mean stockprice value for each year.
 Ericsson has BorsdataID=77. 
 P/E has KpiId=2
 
-[URL]/v{version}/instruments/{id}/kpis/{kpiId}/{reporttype}/{pricetype/history  
-**[URL]/v1/Instruments/77/kpis/2/year/mean/history?authKey=[your api key]**  
+**https://apiservice.borsdata.se/v1/Instruments/77/kpis/2/year/mean/history?authKey=[APIKEY]**  
 
 
 ## Kpi Table
