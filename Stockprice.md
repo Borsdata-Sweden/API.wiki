@@ -22,6 +22,7 @@ Get last stockprice for all instruments.
 Get stockprice by date, for all instruments.   
 [URL]/v1/instruments/stockprices/date?authKey={{KEY}}&date=2019-02-01   
 
+[URL] is https://apiservice.borsdata.se/
 
 
 
