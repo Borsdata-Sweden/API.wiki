@@ -11,6 +11,16 @@ Sorry. Intraday (delayed or Realtime) data is not provided in API.
 # History
 You can get up to 20 year historical End-Day stockprice.  
 
+# Sample Stockprice API calls
+Get all stockprice for one instrument.   
+https://apiservice.borsdata.se/v1/instruments/97/stockprices?authKey={KEY}&maxcount=20   
+https://apiservice.borsdata.se/v1/instruments/97/stockprices?authKey={KEY}&from=2018-01-01&to=2018-02-01   
+
+Get last stockprice for all instruments.   
+https://apiservice.borsdata.se/v1/instruments/stockprices/last?authKey={{KEY}}
+
+Get stockprice by date, for all instruments.   
+https://apiservice.borsdata.se/v1/instruments/stockprices/date?authKey={{KEY}}&date=2019-02-01   
 
 
 
