@@ -10,8 +10,8 @@ https://borsdata.se/en/screener
 The Url will show you the uniqe Api call for the selected KPI.
 
 # Test API call
-Stockprice performance (%) for last 6 month. 
-https://apiservice.borsdata.se/v1/instruments/kpis/151/6month/return?authKey=[YOUR_API_KEY]  
+Stockprice performance (%) for last 6 month.   
+https://apiservice.borsdata.se/v1/instruments/kpis/151/6month/return?authKey=[YOUR_API_KEY]    
 
 
 ## Screener API Browser - "URL is not Found"
