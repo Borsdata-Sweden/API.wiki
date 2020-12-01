@@ -19,9 +19,9 @@ The API [URL] is https://apiservice.borsdata.se/
 
 **The following data is included in the API**
 - Nordic companies (Sweden, Norway, Denmark, Finland).
-- Stock quotes End-Day - Max 10-year history
+- Stock quotes End-Day - Max 20-year history
 - Company Data
-- Report data - Max 10 reports
+- Report data - Max 20 full year/40 quarter reports
 - Key figures
 
 **The following data is not included in the API**
