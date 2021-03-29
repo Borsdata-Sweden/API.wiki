@@ -9,7 +9,7 @@ File->Clear editor.
 Open https://apidoc.borsdata.se/v1/swagger.json in new webpage.  
 Copy/past the json into swagger editor.  
 Now Swagger data is loaded into editor.  
-Some errors may show.  
+Some errors may show. Ignore this errors.
 
 3. Generate Client code.  
 Download Zip and extract.  
