@@ -5,10 +5,11 @@ can generate client code with Swagger.
 http://editor.swagger.io/
 
 2. Import Börsdata Swagger json  
-File->Import URL  
-Past Börsdata URL in textbox.  
-https://apidoc.borsdata.se/v1/swagger.json    
-Now Swagger data is loaded into editor.
+File->Clear editor.   
+Open https://apidoc.borsdata.se/v1/swagger.json in new webpage.  
+Copy/past the json into swagger editor.  
+Now Swagger data is loaded into editor.  
+Some errors may show.  
 
 3. Generate Client code.  
 Download Zip and extract.  
