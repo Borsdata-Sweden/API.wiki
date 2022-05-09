@@ -2523,53 +2523,53 @@ Screener KPI call is following
 |	99	|	10year	|	cagr	|	[Book Value growth]  cagr  10year	|
 |	99	|	3year	|	cagr	|	[Book Value growth]  cagr  3year	|
 |	99	|	1year	|	cagr	|	[Book Value growth]  cagr  1year	|
-|	Börsvärde jus. SEK	|	50	|	last	|	sek	|	[Market Cap] latest sek	|
-|	Börsvärde jus. USD	|	50	|	last	|	usd	|	[Market Cap] latest usd	|
-|	Voly milj sen	|	155	|	last	|	mill	|	[Volume] latest million	|
-|	Voly milj 5	|	155	|	5day	|	mill	|	[Volume] mean million 5day	|
-|	Volym milj 10	|	155	|	10day	|	mill	|	[Volume] mean million 10day	|
-|	Volym milj 20	|	155	|	20day	|	mill	|	[Volume] mean million 20day	|
-|	Volym milj 50	|	155	|	50day	|	mill	|	[Volume] mean million 50day	|
-|	Volym mil 100	|	155	|	100day	|	mill	|	[Volume] mean million 100day	|
-|	Volmy MA-trend 5	|	155	|	5day	|	trend	|	[Volume MA-Trend] trend 5day	|
-|	Volmy MA-trend 10	|	155	|	10day	|	trend	|	[Volume MA-Trend] trend 10day	|
-|	Volmy MA-trend 20	|	155	|	20day	|	trend	|	[Volume MA-Trend] trend 20day	|
-|	Volmy MA-trend 50	|	155	|	50day	|	trend	|	[Volume MA-Trend] trend 50day	|
-|	Volmy MA-trend 100	|	155	|	100day	|	trend	|	[Volume MA-Trend] trend 100day	|
-|	Kurs / H 	|	153	|	1day	|	default	|	[Latest Price / High] 1day	|
-|	Kurs / H 	|	153	|	1week	|	default	|	[Latest Price / High] 1week	|
-|	Kurs / H 	|	153	|	1month	|	default	|	[Latest Price / High] 1month	|
-|	Kurs / H 	|	153	|	3month	|	default	|	[Latest Price / High] 3month	|
-|	Kurs / H 	|	153	|	6month	|	default	|	[Latest Price / High] 6month	|
-|	Kurs / H 	|	153	|	1year	|	default	|	[Latest Price / High] 1year	|
-|	Kurs / H 	|	153	|	3year	|	default	|	[Latest Price / High] 3year	|
-|	Kurs / H 	|	153	|	5year	|	default	|	[Latest Price / High] 5year	|
-|	Kurs / L	|	153	|	1day	|	default	|	[Latest Price / Low] 1day	|
-|	Kurs / L	|	153	|	1week	|	default	|	[Latest Price / Low] 1week	|
-|	Kurs / L	|	153	|	1month	|	default	|	[Latest Price / Low] 1month	|
-|	Kurs / L	|	153	|	3month	|	default	|	[Latest Price / Low] 3month	|
-|	Kurs / L	|	153	|	6month	|	default	|	[Latest Price / Low] 6month	|
-|	Kurs / L	|	153	|	1year	|	default	|	[Latest Price / Low] 1year	|
-|	Kurs / L	|	153	|	3year	|	default	|	[Latest Price / Low] 3year	|
-|	Kurs / L	|	153	|	5year	|	default	|	[Latest Price / Low] 5year	|
-|	ATD	|	151	|	atd	|	return	|	[Stock price] Performance atd	|
-|	9 month	|	151	|	9month	|	return	|	[Stock price] Performance 9month	|
-|	RS Rank poäng	|	192	|	last	|	sum	|	[RS Rank] Point	|
-|	RS Rank  0-100	|	192	|	last	|	rank	|	[RS Rank] Rank	|
-|	RS Rank Bransch	|	192	|	last	|	brank	|	[RS Rank] Industry rank	|
-|	Volym Rank poäng	|	193	|	last	|	sum	|	[Volume Rank] Point	|
-|	Volym Rank  0-100	|	193	|	last	|	rank	|	[Volume Rank] Rank	|
-|	Volym Rank Bransch	|	193	|	last	|	brank	|	[Volume Rank] Industry Rank	|
-|	Value comp Rank poäng	|	194	|	last	|	sum	|	[Value Composite] Point	|
-|	Volue comp  0-100	|	194	|	last	|	rank	|	[Value Composite] Rank	|
-|	Canslim Poäng	|	195	|	last	|	sum	|	[Canslim] Point	|
-|	Canslim 0-100	|	195	|	last	|	rank	|	[Canslim] Rank	|
-|	MA-trend200	|	157	|	1week	|	trend	|	[Moving Average 200] trend 1week	|
-|	MA-trend200	|	157	|	1month	|	trend	|	[Moving Average 200] trend 1month	|
-|	MA-trend200	|	157	|	3month	|	trend	|	[Moving Average 200] trend 3month	|
-|	MA-trend200	|	157	|	6month	|	trend	|	[Moving Average 200] trend 6month	|
-|	MA-trend200	|	157	|	1year	|	trend	|	[Moving Average 200] trend 1year	|
-|	Medelvärde 150	|	157	|	150days	|	mean	|	[Moving Average] mean 150days	|
-|	Kurs / MA150	|	157	|	150days	|	diff	|	[Last Stock Price / MA] diff 150day	|
-|	MA20 / MA70	|	158	|	ma20ma70	|	diff	|	[MA / MA] diff ma20ma70	|
-|	MA150 / MA200	|	158	|	ma150ma200	|	diff	|	[MA / MA] diff ma150ma200	|
+|	50	|	last	|	sek	|	[Market Cap] latest sek	|
+|	50	|	last	|	usd	|	[Market Cap] latest usd	|
+|	155	|	last	|	mill	|	[Volume] latest million	|
+|	155	|	5day	|	mill	|	[Volume] mean million 5day	|
+|	155	|	10day	|	mill	|	[Volume] mean million 10day	|
+|	155	|	20day	|	mill	|	[Volume] mean million 20day	|
+|	155	|	50day	|	mill	|	[Volume] mean million 50day	|
+|	155	|	100day	|	mill	|	[Volume] mean million 100day	|
+|	155	|	5day	|	trend	|	[Volume MA-Trend] trend 5day	|
+|	155	|	10day	|	trend	|	[Volume MA-Trend] trend 10day	|
+|	155	|	20day	|	trend	|	[Volume MA-Trend] trend 20day	|
+|	155	|	50day	|	trend	|	[Volume MA-Trend] trend 50day	|
+|	155	|	100day	|	trend	|	[Volume MA-Trend] trend 100day	|
+|	153	|	1day	|	default	|	[Latest Price / High] 1day	|
+|	153	|	1week	|	default	|	[Latest Price / High] 1week	|
+|	153	|	1month	|	default	|	[Latest Price / High] 1month	|
+|	153	|	3month	|	default	|	[Latest Price / High] 3month	|
+|	153	|	6month	|	default	|	[Latest Price / High] 6month	|
+|	153	|	1year	|	default	|	[Latest Price / High] 1year	|
+|	153	|	3year	|	default	|	[Latest Price / High] 3year	|
+|	153	|	5year	|	default	|	[Latest Price / High] 5year	|
+|	153	|	1day	|	default	|	[Latest Price / Low] 1day	|
+|	153	|	1week	|	default	|	[Latest Price / Low] 1week	|
+|	153	|	1month	|	default	|	[Latest Price / Low] 1month	|
+|	153	|	3month	|	default	|	[Latest Price / Low] 3month	|
+|	153	|	6month	|	default	|	[Latest Price / Low] 6month	|
+|	153	|	1year	|	default	|	[Latest Price / Low] 1year	|
+|	153	|	3year	|	default	|	[Latest Price / Low] 3year	|
+|	153	|	5year	|	default	|	[Latest Price / Low] 5year	|
+|	151	|	atd	|	return	|	[Stock price] Performance atd	|
+|	151	|	9month	|	return	|	[Stock price] Performance 9month	|
+|	192	|	last	|	sum	|	[RS Rank] Point	|
+|	192	|	last	|	rank	|	[RS Rank] Rank	|
+|	192	|	last	|	brank	|	[RS Rank] Industry rank	|
+|	193	|	last	|	sum	|	[Volume Rank] Point	|
+|	193	|	last	|	rank	|	[Volume Rank] Rank	|
+|	193	|	last	|	brank	|	[Volume Rank] Industry Rank	|
+|	194	|	last	|	sum	|	[Value Composite] Point	|
+|	194	|	last	|	rank	|	[Value Composite] Rank	|
+|	195	|	last	|	sum	|	[Canslim] Point	|
+|	195	|	last	|	rank	|	[Canslim] Rank	|
+|	157	|	1week	|	trend	|	[Moving Average 200] trend 1week	|
+|	157	|	1month	|	trend	|	[Moving Average 200] trend 1month	|
+|	157	|	3month	|	trend	|	[Moving Average 200] trend 3month	|
+|	157	|	6month	|	trend	|	[Moving Average 200] trend 6month	|
+|	157	|	1year	|	trend	|	[Moving Average 200] trend 1year	|
+|	157	|	150days	|	mean	|	[Moving Average] mean 150days	|
+|	157	|	150days	|	diff	|	[Last Stock Price / MA] diff 150day	|
+|	158	|	ma20ma70	|	diff	|	[MA / MA] diff ma20ma70	|
+|	158	|	ma150ma200	|	diff	|	[MA / MA] diff ma150ma200	|
