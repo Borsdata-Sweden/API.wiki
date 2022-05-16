@@ -2523,35 +2523,35 @@ Screener KPI call is following
 |	99	|	10year	|	cagr	|	[Book Value growth]  cagr  10year	|
 |	99	|	3year	|	cagr	|	[Book Value growth]  cagr  3year	|
 |	99	|	1year	|	cagr	|	[Book Value growth]  cagr  1year	|
-|	50	|	last	|	sek	|	[Market Cap] latest sek	|
-|	50	|	last	|	usd	|	[Market Cap] latest usd	|
-|	155	|	last	|	mill	|	[Volume] latest million	|
-|	155	|	5day	|	mill	|	[Volume] mean million 5day	|
-|	155	|	10day	|	mill	|	[Volume] mean million 10day	|
-|	155	|	20day	|	mill	|	[Volume] mean million 20day	|
-|	155	|	50day	|	mill	|	[Volume] mean million 50day	|
-|	155	|	100day	|	mill	|	[Volume] mean million 100day	|
+|	50	|	last	|	sek	|	"	[Market Cap] latest sek"	|
+|	50	|	last	|	usd	|	"	[Market Cap] latest usd"	|
+|	313	|	last	|	mill	|	[Volume] latest million	|
+|	313	|	5day	|	mill	|	[Volume] mean million 5day	|
+|	313	|	10day	|	mill	|	[Volume] mean million 10day	|
+|	313	|	20day	|	mill	|	[Volume] mean million 20day	|
+|	313	|	50day	|	mill	|	[Volume] mean million 50day	|
+|	313	|	100day	|	mill	|	[Volume] mean million 100day	|
 |	155	|	5day	|	trend	|	[Volume MA-Trend] trend 5day	|
 |	155	|	10day	|	trend	|	[Volume MA-Trend] trend 10day	|
 |	155	|	20day	|	trend	|	[Volume MA-Trend] trend 20day	|
 |	155	|	50day	|	trend	|	[Volume MA-Trend] trend 50day	|
 |	155	|	100day	|	trend	|	[Volume MA-Trend] trend 100day	|
-|	153	|	1day	|	default	|	[Latest Price / High] 1day	|
-|	153	|	1week	|	default	|	[Latest Price / High] 1week	|
-|	153	|	1month	|	default	|	[Latest Price / High] 1month	|
-|	153	|	3month	|	default	|	[Latest Price / High] 3month	|
-|	153	|	6month	|	default	|	[Latest Price / High] 6month	|
-|	153	|	1year	|	default	|	[Latest Price / High] 1year	|
-|	153	|	3year	|	default	|	[Latest Price / High] 3year	|
-|	153	|	5year	|	default	|	[Latest Price / High] 5year	|
-|	153	|	1day	|	default	|	[Latest Price / Low] 1day	|
-|	153	|	1week	|	default	|	[Latest Price / Low] 1week	|
-|	153	|	1month	|	default	|	[Latest Price / Low] 1month	|
-|	153	|	3month	|	default	|	[Latest Price / Low] 3month	|
-|	153	|	6month	|	default	|	[Latest Price / Low] 6month	|
-|	153	|	1year	|	default	|	[Latest Price / Low] 1year	|
-|	153	|	3year	|	default	|	[Latest Price / Low] 3year	|
-|	153	|	5year	|	default	|	[Latest Price / Low] 5year	|
+|	153	|	1day	|	pricehigh	|	[Latest Price / High] 1day	|
+|	153	|	1week	|	pricehigh	|	[Latest Price / High] 1week	|
+|	153	|	1month	|	pricehigh	|	[Latest Price / High] 1month	|
+|	153	|	3month	|	pricehigh	|	[Latest Price / High] 3month	|
+|	153	|	6month	|	pricehigh	|	[Latest Price / High] 6month	|
+|	153	|	1year	|	pricehigh	|	[Latest Price / High] 1year	|
+|	153	|	3year	|	pricehigh	|	[Latest Price / High] 3year	|
+|	153	|	5year	|	pricehigh	|	[Latest Price / High] 5year	|
+|	153	|	1day	|	pricelow	|	[Latest Price / Low] 1day	|
+|	153	|	1week	|	pricelow	|	[Latest Price / Low] 1week	|
+|	153	|	1month	|	pricelow	|	[Latest Price / Low] 1month	|
+|	153	|	3month	|	pricelow	|	[Latest Price / Low] 3month	|
+|	153	|	6month	|	pricelow	|	[Latest Price / Low] 6month	|
+|	153	|	1year	|	pricelow	|	[Latest Price / Low] 1year	|
+|	153	|	3year	|	pricelow	|	[Latest Price / Low] 3year	|
+|	153	|	5year	|	pricelow	|	[Latest Price / Low] 5year	|
 |	151	|	atd	|	return	|	[Stock price] Performance atd	|
 |	151	|	9month	|	return	|	[Stock price] Performance 9month	|
 |	192	|	last	|	sum	|	[RS Rank] Point	|
@@ -2571,5 +2571,5 @@ Screener KPI call is following
 |	157	|	1year	|	trend	|	[Moving Average 200] trend 1year	|
 |	157	|	150days	|	mean	|	[Moving Average] mean 150days	|
 |	157	|	150days	|	diff	|	[Last Stock Price / MA] diff 150day	|
-|	158	|	ma20ma70	|	diff	|	[MA / MA] diff ma20ma70	|
+|	158	|	ma50ma150	|	diff	|	[MA / MA] diff ma20ma70	|
 |	158	|	ma150ma200	|	diff	|	[MA / MA] diff ma150ma200	|
