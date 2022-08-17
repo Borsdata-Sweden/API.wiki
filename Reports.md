@@ -2,7 +2,8 @@
 
 ### Get all reports for a list of instruments (max 50 instruments)
 [URL]/v1/instruments/reports?authKey={{KEY}}&instList=2,3,6   
-instList is a comma separated list of max 50 instruments.
+> instList is a comma separated list. Max 50 instruments is allowed.    
+> Try use this to keep down number of Api calls
 
 ### Get all reports for a one instrument
 [URL]/v1/instruments/97/reports?authKey={{KEY}}
@@ -60,13 +61,11 @@ In reality more than 100 companies in Nordic has different Report-currency than 
 But we convert all Report-currency to Stockprice-currency to be able to calculate KPIs (Kpis must have same currency).   
 So the report data is always converted to each countrys currency.  
 
-All companies in Norway has reports in NOK.  
-All companies in Sweden has reports in SEK.  
-All companies in Finland has reports in EUR.  
-All companies in Danemark has reports in DKK.  
+- All companies in Norway has reports in NOK.  
+- All companies in Sweden has reports in SEK.  
+- All companies in Finland has reports in EUR.  
+- All companies in Danemark has reports in DKK.  
 
->Note. In 2019 the plan is to save all Report with original report-currency and convertrate.  
-When this update is done, you may need to change you KPI calculations to get the same Report and Stockprice currency.   We will notify date when this update is released.
 
 
 # Currency Ratio
