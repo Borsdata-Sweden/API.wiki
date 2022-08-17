@@ -7,6 +7,7 @@
   * [KPI-History](https://github.com/Borsdata-Sweden/API/wiki/KPI-History)
 * [Swagger to client code](https://github.com/Borsdata-Sweden/API/wiki/How-to-create-client-code-with-Swagger)
 * [20 year history](https://github.com/Borsdata-Sweden/API/wiki/20-year-history)
+* [API Array calls](https://github.com/Borsdata-Sweden/API/wiki/20-year-history)
 
 
 
