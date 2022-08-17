@@ -17,7 +17,7 @@
 ### Get all QUARTER reports for a one instrument
 [URL]/v1/instruments/97/reports/quarter?authKey={{KEY}}   
 
-
+[URL] is https://apiservice.borsdata.se/
 
 # Overview Reports  
 From API you have aceess to 3 different reports.  
