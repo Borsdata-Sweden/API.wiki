@@ -1,3 +1,23 @@
+# API calls
+
+### Get all reports for a list of instruments (max 50 instruments)
+[URL]/v1/instruments/reports?authKey={{KEY}}&instList=2,3,6   
+instList is a comma separated list of max 50 instruments.
+
+### Get all reports for a one instrument
+[URL]/v1/instruments/97/reports?authKey={{KEY}}
+
+### Get all YEAR reports for a one instrument
+[URL]/v1/instruments/97/reports/year?authKey={{KEY}}   
+
+### Get all R12 reports for a one instrument
+[URL]/v1/instruments/97/reports/r12?authKey={{KEY}} 
+
+### Get all QUARTER reports for a one instrument
+[URL]/v1/instruments/97/reports/quarter?authKey={{KEY}}   
+
+
+
 # Overview Reports  
 From API you have aceess to 3 different reports.  
 You find more code details in swagger docs.
