@@ -23,12 +23,20 @@ Historical stockprice is calculated as Low, Mean, High.
 
 
 ## Sample
- As example, you like to get the historical values for P/E for the company Ericsson.  
+
+As example, you like to get the historical values for P/E for the company Ericsson.  
 You like to use Year report data and the Mean stockprice value for each year.  
 Ericsson has BorsdataID=77. 
 P/E has KpiId=2
 
-**https://apiservice.borsdata.se/v1/Instruments/77/kpis/2/year/mean/history?authKey=[APIKEY]**  
+**[URL]/v1/Instruments/77/kpis/2/year/mean/history?authKey=[APIKEY]**
+
+
+### Get Kpis for a list of instruments (max 50 instruments)
+**[URL]/v1/Instruments/kpis/7/r12/mean/history?authKey={{KEY}}&instList=2,3,6**
+
+> instList is a comma separated list. Max 50 instruments is allowed.    
+> Try use this to keep down number of Api calls
 
 
 ## Kpi Table
