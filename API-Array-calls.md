@@ -5,15 +5,15 @@ instList (instrument list) is comma separated and can have max 50 instruments.
 > Please use this calls to reduce the number of daily Api calls.
 
 
-## Historical stockprices
+## 1. Historical stockprices
 [URL]/v1/instruments/stockprices?authKey=[KEY]&instList=7,97   
 [URL]/v1/instruments/stockprices?authKey=[KEY]&instList=7,97&to=2022-03-07&from=2022-03-01   
 
 
-## All Reports
+## 2. All Reports
 [URL]/v1/instruments/reports?authKey=[KEY]&instList=2,3,6
 
-## Historical Kpis
+## 3. Historical Kpis
 [URL]/v1/Instruments/kpis/7/r12/mean/history?authKey=[KEY]&instList=2,3,6,7
 
 
