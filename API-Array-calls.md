@@ -1,4 +1,4 @@
-# API Array calls
+# Overview
 
 To reduce number of API calls you can pass a list (Array) of instruments to following functions.  
 instList (instrument list) is comma separated and can have max 50 instruments. 
