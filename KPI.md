@@ -1,7 +1,10 @@
 # Overview
 You can access KPIs in different ways.  
-- Screener list. One Kpi returned as a list for all Instruments.
-- Historical values. A list of historical values for one Kpi.
+* 1. Screener list. One Kpi returned as a list for all Instruments.   
+https://github.com/Borsdata-Sweden/API/wiki/KPI-Screener
+
+* 2. Historical values. A list of historical values for one Kpi.   
+https://github.com/Borsdata-Sweden/API/wiki/KPI-History
 
 # When is Kpis updated?
 Normaly the Kpis is recalculated after the market is closed.  
