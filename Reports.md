@@ -1,4 +1,4 @@
-# API calls
+# Sample API calls
 
 ### Get all reports for a list of instruments (max 50 instruments)
 [URL]/v1/instruments/reports?authKey={{KEY}}&instList=2,3,6   
