@@ -29,11 +29,11 @@ You like to use Year report data and the Mean stockprice value for each year.
 Ericsson has BorsdataID=77. 
 P/E has KpiId=2
 
-**[URL]/v1/Instruments/77/kpis/2/year/mean/history?authKey=[APIKEY]**
+`[URL]/v1/Instruments/77/kpis/2/year/mean/history?authKey=[APIKEY]`
 
 
 ### Get Kpis for a list of instruments (max 50 instruments)
-**[URL]/v1/Instruments/kpis/7/r12/mean/history?authKey={{KEY}}&instList=2,3,6**   
+`[URL]/v1/Instruments/kpis/7/r12/mean/history?authKey={{KEY}}&instList=2,3,6`    
 https://github.com/Borsdata-Sweden/API/wiki/API-Array-calls 
 
 > instList is a comma separated list. Max 50 instruments is allowed.    
