@@ -2,6 +2,8 @@
 
 As always this wiki will be work in progress.  
 
+The API calls is documented [here with swagger](https://apidoc.borsdata.se/swagger/index.html)
+
 ## API KEY
 If you dont have an API KEY you need to Apply for it on [Börsdata MyPage.](https://borsdata.se/en/mypage/direct)  
 Only Pro Members in Nordic Country can Apply for API Key.  
