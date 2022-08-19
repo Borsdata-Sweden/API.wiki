@@ -7,18 +7,18 @@ https://github.com/Borsdata-Sweden/API/wiki/API-Array-calls
 > Try use this to keep down number of Api calls
 
 ### Get all reports for a one instrument
-[URL]/v1/instruments/97/reports?authKey={{KEY}}
+`[URL]/v1/instruments/97/reports?authKey={{KEY}}`
 
 ### Get all YEAR reports for a one instrument
-[URL]/v1/instruments/97/reports/year?authKey={{KEY}}   
+`[URL]/v1/instruments/97/reports/year?authKey={{KEY}} `  
 
 ### Get all R12 reports for a one instrument
-[URL]/v1/instruments/97/reports/r12?authKey={{KEY}} 
+`[URL]/v1/instruments/97/reports/r12?authKey={{KEY}} `
 
 ### Get all QUARTER reports for a one instrument
-[URL]/v1/instruments/97/reports/quarter?authKey={{KEY}}   
+`[URL]/v1/instruments/97/reports/quarter?authKey={{KEY}}   `
 
-[URL] is https://apiservice.borsdata.se/
+_[URL] is https://apiservice.borsdata.se/_
 
 # Overview Reports  
 From API you have aceess to 3 different reports.  
