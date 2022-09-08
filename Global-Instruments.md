@@ -3,15 +3,13 @@
 We offer Global instruments in API for our Pro+ members*.   
 You get USA, Canada, France, Germany and many more markets.   
 You get access to same Stocks instruments as you find in the Borsdata terminal.  
-There is over 12000 instruments to analyze.  
-
+There is over +14000 instruments to analyze.  
 The global data is received from several globala datavendors and prepared by Börsdata.  
-Some markets is missing full instruments list because of market regulations.
 
 (* Pro+ minimum 6 month membership)
 
 ## Limitations
-* Today we cannot give Global Index, Global Currency, Global Commodity in API. 
+* Today we cannot give Global Index, Global Currency, Global Commodity in API (comming soon to API)
 * Because of large amount of data, the response can be slow for global calls.
 
 ## API Calls
