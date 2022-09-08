@@ -19,16 +19,21 @@ The API [URL] is https://apiservice.borsdata.se/
 
 ## Data included in the API
 
-**The following data is included in the API**
-- Nordic companies (Sweden, Norway, Denmark, Finland).
+**Data Included in API Nordic (Pro)**
+- Nordic companies and Index
 - Stock quotes End-Day - Max 20-year history
-- Company Data
-- Report data - Max 20 full year/40 quarter reports
-- Key figures
+- Report data - Max 20 reports history
+- Key figures (KPIs)
+
+
+**Data Included in API Global (Pro+)**
+- Global companies
+- Stock quotes End-Day - Max 20-year history
+- Report data - Max 20 reports history
+- Key figures (KPIs)
 
 **The following data is not included in the API**
-- Global companies are not included in the API.
-- Estimate data is not included in the API.
+- Global Index, currency are not included in the API.
 - Intraday is not included in the API.
 
 ## Code samples
