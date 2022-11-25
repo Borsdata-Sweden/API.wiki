@@ -8,14 +8,24 @@ But Instrument can also be a Index or a Preference stock.
 Instrument value is found on InstrumentV1 Model.  
 
 
-| Instrument | Value |
-| ------------- | ------------- |
-| Stocks  | 0  |
-| Pref	| 1 |
-| Index	| 2 |
-| Stocks2  | 3 |
-| SectorIndex	| 4 |
-| BranschIndex	| 5 |
+| Id | Name             |
+|----|------------------|
+| 0  | Stocks           |
+| 1  | Pref             |
+| 2  | NordicIndex      |
+| 3  | Stocks2          |
+| 4  | Sector           |
+| 5  | Industry         |
+| 6  | Currency         |
+| 7  | Commodity        |
+| 8  | SPAC             |
+| 9  | ADR              |
+| 10 | Unit             |
+| 11 | GlobalIndex      |
+| 12 | Cryptocurrencies |
+| 13 | NordicOtherIndex |
+
+ 
 
 
 # Instrument Relations
