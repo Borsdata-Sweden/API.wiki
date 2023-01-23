@@ -1,6 +1,6 @@
 # Overview
 Access the KPIs that is shown in the Börsdata Screener.
-The KPI always return the lastest value based on last report and EndDay price.    
+The KPI always return the latest value based on last report and EndDay price.    
 There is no history for Screener Kpis.
 
 # Screener API Browser
