@@ -11,14 +11,17 @@ API have three calls to get Holdings data.
 
 ## Insider
 Call instruments to get a list of all Insiders for last 10years.  
-/v1/holdings/insider?authKey=KEY&instList=97,3,6
+    
+`/v1/holdings/insider?authKey=KEY&instList=97,3,6`
 
 ## Shorts
-Get list of Shorts data for all Instruments.
+Get list of Shorts data for all Instruments.  
 One row per instrument.  
-Not all Instruments has Shorts data. 
-/v1/holdings/shorts?authKey=KEY
+
+ 
+`/v1/holdings/shorts?authKey=KEY`
 
 ## Buyback
-/v1/holdings/buyback?authKey={{KEY}}&instList=2,3,6,7,8,
+
+`/v1/holdings/buyback?authKey={{KEY}}&instList=2,3,6,7,8,`
  
