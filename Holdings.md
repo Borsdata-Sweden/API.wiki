@@ -1,10 +1,5 @@
 
-Owner data is information about who is the biggest owner in the company.   
-Owners can be other companies, funds, institutions or private individuals.
-As an investor, this is interesting as the ownership says a lot about the company itself. This can have a major impact on an investment decision. Are there recognized talented owners in the company that I want to invest it long term? [Read more...](https://borsdata.se/en/info/holdings/holdings)
-
-
-> Only for Pro+ members
+> Only for Pro+ members.    
 > Holdings only have data for Nordic companies
 
 ## API have three calls to get Holdings data.
