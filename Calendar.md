@@ -1,5 +1,5 @@
 
-## API has two calls to get calender data.
+## API has two calls to get calendar data.
 
 * Report calendar
 * Dividend calendar
