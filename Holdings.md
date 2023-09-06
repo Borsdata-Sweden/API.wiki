@@ -16,7 +16,7 @@ An insider, also known as an insider, is a person who has access to information 
  
 Call instruments to get a list of all Insiders for last 10years.  
    
-`/v1/holdings/insider?authKey=KEY&instList=97,3,6`
+`/v1/holdings/insider?authKey=KEY&instList=24,97,6,8`
 
 ## Shorts
 Short selling in its traditional sense is about borrowing and selling shares you do not own in the hope of being able to buy them back cheaper at a later time and return them. [Read more...](https://borsdata.se/en/info/holdings/shorts)
@@ -30,5 +30,5 @@ One row per instrument.
 ## Buyback
 Buyback mean that a company buys back its own shares. [Read more...](https://borsdata.se/en/info/holdings/buyback)
 
-`/v1/holdings/buyback?authKey={{KEY}}&instList=2,3,6,7,8,`
+`/v1/holdings/buyback?authKey={{KEY}}&instList=24,97,6,8`
  
