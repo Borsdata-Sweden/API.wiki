@@ -1,3 +1,6 @@
+Owner flow is information about insider, shorts-selling and buyback for Nordic company.   
+As an investor, this is interesting as the owner flow says a lot about the company itself.   
+This can have a major impact on an investment decision. 
 
 > Only for Pro+ members.    
 > Holdings only have data for Nordic companies
