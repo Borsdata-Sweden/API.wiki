@@ -6,7 +6,7 @@ There is no history for Screener Kpis.
 # Screener API Browser
 In the screener at Borsdata you will see an "API URL" button inside the Kpi selection window.  
 https://borsdata.se/en/screener  
-![ScreenerApiWindow](https://borsdata.blob.core.windows.net/images/api/ScreenerApiWindow.jpg)   
+![ScreenerApiWindow](https://bdresourcesprod.blob.core.windows.net/images/api/api-screener-select-kpi1.png)   
 The Url will show you the uniqe Api call for the selected KPI.
 
 # Test API call
