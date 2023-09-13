@@ -11,6 +11,7 @@ This can have a major impact on an investment decision.
 * /holdings/shorts
 * /holdings/buyback
 
+
 ## Insider
 An insider, also known as an insider, is a person who has access to information in a company that has not been made public. [Read more...](https://borsdata.se/en/info/holdings/insider)
  
