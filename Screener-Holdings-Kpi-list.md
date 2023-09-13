@@ -1,6 +1,4 @@
 
-# Kpi Holdings List
-
 |	KpiId	|   calcGroup |	Calc	|	Description	|
 |  ---          | ----          | -----         | -----                 |  
 | 110 | Buyers | 1week | Buyers 1week |
