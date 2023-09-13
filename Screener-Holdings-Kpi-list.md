@@ -1,4 +1,10 @@
 
+# Screener Kpis for Holdingsdata
+> Only Pro+  
+> Only Nordic instruments
+
+
+
 |	KpiId	|   calcGroup |	Calc	|	Description	|
 |  ---          | ----          | -----         | -----                 |  
 | 110 | Buyers | 1week | Buyers 1week |
