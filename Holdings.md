@@ -33,3 +33,11 @@ Buyback mean that a company buys back its own shares. [Read more...](https://bor
 
 `/v1/holdings/buyback?authKey={{KEY}}&instList=24,97,6,8`
  
+# Holdings kpis in Screener
+You can get list of kpis from screener call.   
+[Screener Kpis](https://github.com/Borsdata-Sweden/API/wiki/KPI-Screener)
+
+[The Holdings kpis is documented here.](https://github.com/Borsdata-Sweden/API/wiki/Kpi-Holdings-List)
+
+
+
