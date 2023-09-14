@@ -6,7 +6,6 @@
   * [KPI-Screener](https://github.com/Borsdata-Sweden/API/wiki/KPI-Screener)
   * [KPI-History](https://github.com/Borsdata-Sweden/API/wiki/KPI-History)
   * [Calendar](https://github.com/Borsdata-Sweden/API/wiki/Calendar)
-
 * [Global Instruments](https://github.com/Borsdata-Sweden/API/wiki/Global-Instruments)
 * [Holdings](https://github.com/Borsdata-Sweden/API/wiki/Holdings)
 * [API Array calls](https://github.com/Borsdata-Sweden/API/wiki/API-Array-calls)
