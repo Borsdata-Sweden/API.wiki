@@ -36,7 +36,10 @@ Screener KPI call is following
 /v1/instruments/{insid}/kpis/{kpiId}/{calcGroup}/{calc}  
 
 
-# Kpi Screener List
+# Screener Kpi List
 [Open full Kpi List](Kpi-Screener-List)     
+
+# Screener  Holdings List
+[Open full Kpi List](Kpi-Holdings-List)   
 
 
