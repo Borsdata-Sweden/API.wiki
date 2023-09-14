@@ -24,6 +24,8 @@ The API [URL] is https://apiservice.borsdata.se/
 - Stock quotes End-Day - Max 20-year history
 - Report data - Max 20 reports history
 - Key figures (KPIs)
+- Report calendar
+- Dividend calendar
 
 
 **Data Included in API Global (Pro+)**
@@ -31,6 +33,10 @@ The API [URL] is https://apiservice.borsdata.se/
 - Stock quotes End-Day - Max 20-year history
 - Report data - Max 20 reports history
 - Key figures (KPIs)
+- Holdings insider
+- Holdings shorts
+- Holdings buyback
+
 
 **The following data is not included in the API**
 - Global Index, currency are not included in the API.
