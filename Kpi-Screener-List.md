@@ -2536,3 +2536,9 @@
 |	157	|	150days	|	diff	|	[Last Stock Price / MA] diff 150day	|
 |	158	|	ma50ma150	|	diff	|	[MA / MA] diff ma20ma70	|
 |	158	|	ma150ma200	|	diff	|	[MA / MA] diff ma150ma200	|
+|	757|	last|	latest|	[Report currency] latest	|
+|	758|	last|	latest|	[Stockprice currency] latest	|
+|	759|	last|	latest|	[ExchangeRate] latest	|
+
+
+
