@@ -2538,7 +2538,7 @@
 |	158	|	ma150ma200	|	diff	|	[MA / MA] diff ma150ma200	|
 |	757|	last|	latest|	[Report currency] latest	|
 |	758|	last|	latest|	[Stockprice currency] latest	|
-|	759|	last|	latest|	[ExchangeRate] latest	|
+|	759|	last|	latest|	[Exchange Rate] latest	|
 
 
 
