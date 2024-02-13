@@ -72,7 +72,8 @@ In report data you have two important values.
 [currency] and [currency_Ratio].
 
 ## currency
-[currency] is the Original report currency and is never changed in API call.  
+[currency] is the Original report currency and is never changed in API call.    
+This will always show Original report currency even if the reportdata is converted to Stockprice currency.  
 
 ## Currency Ratio
 [currency_Ratio] is the ratio to convert original Report-currency than Stockprice-currency.    
