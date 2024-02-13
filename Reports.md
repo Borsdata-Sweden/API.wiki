@@ -1,22 +1,25 @@
 # Sample API calls
 
 ### Get all reports for a list of instruments (max 50 instruments)
-[URL]/v1/instruments/reports?authKey={{KEY}}&instList=2,3,6   
+`[URL]/v1/instruments/reports?authKey={{KEY}}&instList=2,3,6&original=1`    
 https://github.com/Borsdata-Sweden/API/wiki/API-Array-calls    
 > instList is a comma separated list. Max 50 instruments is allowed.    
 > Try use this to keep down number of Api calls
 
-### Get all reports for a one instrument
-`[URL]/v1/instruments/97/reports?authKey={{KEY}}`
+### Get all reports for a one instrument as original report values
+`[URL]/v1/instruments/750/reports?authKey={{KEY}}&maxcount=20&original=1`
 
-### Get all YEAR reports for a one instrument
-`[URL]/v1/instruments/97/reports/year?authKey={{KEY}} `  
+### Get all reports for a one instrument as converted report values to Stockprice currency
+`[URL]/v1/instruments/750/reports?authKey={{KEY}}&maxcount=20&original=0`
 
-### Get all R12 reports for a one instrument
-`[URL]/v1/instruments/97/reports/r12?authKey={{KEY}} `
+### Get all YEAR reports for a one instrument as original report values
+`[URL]/v1/instruments/750/reports/year?authKey={{KEY}}&maxcount=20&original=1`  
 
-### Get all QUARTER reports for a one instrument
-`[URL]/v1/instruments/97/reports/quarter?authKey={{KEY}}   `
+### Get all R12 reports for a one instrument as original report values
+`[URL]/v1/instruments/750/reports/r12?authKey={{KEY}}&maxcount=20&original=1`
+
+### Get all QUARTER reports for a one instrument as original report values. 
+`[URL]/v1/instruments/750/reports/quarter?authKey={{KEY}}&maxcount=20&original=1`
 
 _[URL] is https://apiservice.borsdata.se/_
 
@@ -50,20 +53,16 @@ You can use querystring &maxCount to get up to 20 year reports and 40 R12&Quarte
 Ex &maxcount=20.  
 You can also use maxcount to limit number of reports.
 
-# Broken fiscal year
-Many companies has broken report year. They don't follow the normal calender year.   
-If a company start the reportperiod in August. Then Report Period=1 starts in August. 
- 
-Report Period=1 means the First Quarter report for this reportperiod (Not first calender period)  
-Check Report [broken_Fiscal_Year=1]. 
+
+
 
 # Report Currency
 
 Report data has two states.  
 Converted or Original. 
 Converted is default, and means that all reportdata is converted to stockprice currency.  
-Original means that reportdata is returned in same currency as the Pdf Report.
-Use the &original flag (0,1) to get Converted or Original report data.
+Original means that reportdata is returned in same currency as the Pdf Report.    
+Use the `&original` flag (0,1) to get Converted or Original report data.
 
 > Why?    
 More than 280 instruments in Nordic has different Report-currency than Stockprice-currency.     
@@ -76,9 +75,15 @@ In report data you have two important values.
 [currency] is the Original report currency and is never changed in API call.  
 
 ## Currency Ratio
-[currency_Ratio] is the ratio to convert original Report-currency than Stockprice-currency.
+[currency_Ratio] is the ratio to convert original Report-currency than Stockprice-currency.    
 If Instrument has same  Report-currency and Stockprice-currency then this is 1.   
 
+# Broken fiscal year
+Many companies has broken report year. They don't follow the normal calender year.     
+If a company start the reportperiod in August. Then Report Period=1 starts in August.   
+ 
+Report Period=1 means the First Quarter report for this reportperiod (Not first calender period)  
+Check Report [broken_Fiscal_Year=1]. 
 
 # Report Data Model
 This table describe Report data Model.  
