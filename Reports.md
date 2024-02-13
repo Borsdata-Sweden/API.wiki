@@ -58,20 +58,26 @@ Report Period=1 means the First Quarter report for this reportperiod (Not first 
 Check Report [broken_Fiscal_Year=1]. 
 
 # Report Currency
-In reality more than 100 companies in Nordic has different Report-currency than Stockprice-currency.  
-But we convert all Report-currency to Stockprice-currency to be able to calculate KPIs (Kpis must have same currency).   
-So the report data is always converted to each countrys currency.  
 
-- All companies in Norway has reports in NOK.  
-- All companies in Sweden has reports in SEK.  
-- All companies in Finland has reports in EUR.  
-- All companies in Danemark has reports in DKK.  
+Report data has two states.  
+Converted or Original. 
+Converted is default, and means that all reportdata is converted to stockprice currency.  
+Original means that reportdata is returned in same currency as the Pdf Report.
+Use the &original flag (0,1) to get Converted or Original report data.
 
+> Why?    
+More than 280 instruments in Nordic has different Report-currency than Stockprice-currency.     
+Sometimes when we calculate Kpis we need the same Report-currency as Stockprice-currency.
 
+In report data you have two important values. 
+[currency] and [currency_Ratio].
 
-# Currency Ratio
-If you need to convert report back to original value use the Currency Ratio.  
-To convert back to original value, take the reportvalue/CurrencyRatio.
+## currency
+[currency] is the Original report currency and is never changed in API call.  
+
+## Currency Ratio
+[currency_Ratio] is the ratio to convert original Report-currency than Stockprice-currency.
+If Instrument has same  Report-currency and Stockprice-currency then this is 1.   
 
 
 # Report Data Model
