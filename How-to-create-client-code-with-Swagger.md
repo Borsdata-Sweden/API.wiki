@@ -6,7 +6,9 @@ http://editor.swagger.io/
 
 2. Import Börsdata Swagger json  
 File->Clear editor.   
-Open https://apidoc.borsdata.se/v1/swagger.json in new webpage.  
+
+3.
+Open https://apidoc.borsdata.se/swagger/v1/swagger.json in new webpage.  
 Copy/past the json into swagger editor.  
 Now Swagger data is loaded into editor.  
 Some errors may show. Ignore this errors.
