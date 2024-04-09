@@ -2517,9 +2517,12 @@
 |	153	|	5year	|	pricelow	|	[Latest Price / Low] 5year	|
 |	151	|	atd	|	return	|	[Stock price] Performance atd	|
 |	151	|	9month	|	return	|	[Stock price] Performance 9month	|
-|	192	|	last	|	sum	|	[RS Rank] Point	|
-|	192	|	last	|	rank	|	[RS Rank] Rank	|
-|	192	|	last	|	brank	|	[RS Rank] Industry rank	|
+|	192	|	last	|	sum	|	[RS Rank] Sum	|
+|	192	|	last	|	rank	|	[RS Rank] Country Rank	|
+|	192	|	last	|	brank	|	[RS Rank] Industry Rank	|
+|	192|	last|	ShortSum|	[RS Rank Short]  Sum	|
+|	192|	last|	ShortCountry|	[RS Rank Short]  Country Rank	|
+|	192|	last|	ShortIndustry|	[RS Rank Short]  Industry Rank	|
 |	193	|	last	|	sum	|	[Volume Rank] Point	|
 |	193	|	last	|	rank	|	[Volume Rank] Rank	|
 |	193	|	last	|	brank	|	[Volume Rank] Industry Rank	|
