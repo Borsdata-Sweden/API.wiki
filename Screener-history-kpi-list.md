@@ -1,3 +1,5 @@
+## Historical values up to 10 years back from today.
+Screener return one value for all Instruments
 
 
 | KpiId | Time | Calc | Description |
