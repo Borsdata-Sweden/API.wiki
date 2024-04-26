@@ -43,6 +43,6 @@ Screener KPI call is following
 [Open Holdings Kpi List](Kpi-Holdings-List)   
 
 # Screener  History List
-[Open History Kpi List](screener‐history‐kpi‐list)   
+[Open History Kpi List](Screener-history-kpi-list)   
 
 
