@@ -1,3 +1,5 @@
+
+
 | KpiId | Time | Calc | Description |
 |---|---|---|---|
 | 6 | Year1 | History | [Earnings/share]  history  year1 |
