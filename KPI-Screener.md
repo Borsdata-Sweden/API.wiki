@@ -37,9 +37,12 @@ Screener KPI call is following
 
 
 # Screener Kpi List
-[Open full Kpi List](Kpi-Screener-List)     
+[Open Kpi List](Kpi-Screener-List)     
 
 # Screener  Holdings List
-[Open full Kpi List](Kpi-Holdings-List)   
+[Open Holdings Kpi List](Kpi-Holdings-List)   
+
+# Screener  History List
+[Open History Kpi List](creener‐history‐kpi‐list)   
 
 
