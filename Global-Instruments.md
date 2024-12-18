@@ -6,7 +6,6 @@ You get access to same Stocks instruments as you find in the Borsdata terminal.
 There is over +14000 instruments to analyze.  
 The global data is received from several globala datavendors and prepared by Börsdata.  
 
-(* Pro+ minimum 6 month membership)
 
 ## Limitations
 * Today we cannot give Global Index, Global Currency, Global Commodity in API (comming soon to API)
