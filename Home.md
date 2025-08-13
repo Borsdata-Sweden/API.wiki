@@ -11,7 +11,7 @@ Only Pro Members in Nordic Country can Apply for API Key.
 If you have an API Key and lose the Pro Membership you will be given a new API Key when you restart the Pro membership. Then Please check your accounts MyPage to see the new API Key.   
 
 > API KEY must be added as Querystring to URL. ?authKey={KEY}     
-If authKey is missing you get a 403 block from firewall.  
+If ?authKey={KEY} is missing you get a 403 block from firewall.  
 https://apiservice.borsdata.se/v1/instruments/97/stockprices?authKey={KEY}
 
 ## Domain URL
