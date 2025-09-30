@@ -25,7 +25,7 @@ Return last stockprice by date for all global instruments
 `/v1/instruments/stockprices/global/date?authKey=[APIKEY]&date=2019-02-01`
 
 Return screener Kpi List all global instruments  
-`/v1/instruments/global/kpis/2/last/latest?authKey=global`
+`/v1/instruments/global/kpis/2/last/latest?authKey=[APIKEY]`
 
 
 ## Shared functions
