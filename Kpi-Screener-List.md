@@ -985,16 +985,6 @@
 |	24	|	10year	|	cagr	|	[FCF margin]  cagr  10year	|
 |	24	|	3year	|	cagr	|	[FCF margin]  cagr  3year	|
 |	24	|	1year	|	cagr	|	[FCF margin]  cagr  1year	|
-|	240	|	last	|	latest	|	[Insider] net 1 year	|
-|	241	|	last	|	latest	|	[Shareholders]  largest holders	|
-|	242	|	last	|	latest	|	[Shareholders]  second largest 	|
-|	243	|	last	|	latest	|	[Shareholders]  third largest	|
-|	244	|	last	|	latest	|	[Shareholders]  largest holders votes	|
-|	245	|	last	|	latest	|	[Shareholders]  second largest votes	|
-|	246	|	last	|	latest	|	[Shareholders]  third largest votes	|
-|	247	|	last	|	latest	|	[Shareholders]  largest holders name	|
-|	248	|	last	|	latest	|	[Shareholders]  second largest name	|
-|	249	|	last	|	latest	|	[Shareholders]  third largest name	|
 |	25	|	15year	|	high	|	[Capex %]  high  15year	|
 |	25	|	5year	|	high	|	[Capex %]  high  5year	|
 |	25	|	7year	|	high	|	[Capex %]  high  7year	|
