@@ -13,7 +13,7 @@ This can have a major impact on an investment decision.
 
 
 ## Insider
-An insider, also known as an insider, is a person who has access to information in a company that has not been made public. [Read more...](https://borsdata.se/en/info/holdings/insider)
+An insider is a person who has access to information in a company that has not been made public. [Read more...](https://borsdata.se/en/info/holdings/insider)
  
 Call instruments to get a list of all Insiders for last 10years.  
    
