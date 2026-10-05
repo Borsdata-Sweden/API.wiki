@@ -23,7 +23,7 @@ The API [URL] is https://apiservice.borsdata.se/
 
 ## Data included in the API
 
-**Data Included in API Nordic (Pro)**
+**Data Included in API Nordic (Pro - Only Excel/Google plugin. Not RestAPI)**
 - Nordic companies and Index
 - Stock quotes End-Day - Max 20-year history
 - Report data - Max 20 reports history
@@ -32,7 +32,7 @@ The API [URL] is https://apiservice.borsdata.se/
 - Dividend calendar
 
 
-**Data Included in API Global (Pro+)**
+**Data Included in API Global (Pro+ RestAPI + Excel,Google)**
 - Global companies
 - Stock quotes End-Day - Max 20-year history
 - Report data - Max 20 reports history
