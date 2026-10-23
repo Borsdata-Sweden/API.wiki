@@ -18,8 +18,8 @@ instList (instrument list) is comma separated and can have max 50 instruments.
 
 
 # Instrument Error message
-* BADINPUT - There is some problem with instList, comma separated list.
-* NOTEXIST - Instrument does not exist
-* NOTACTIVE - Instrument is not Active anymore.
+* BAD_INPUT - There is some problem with instList, comma separated list.
+* NOT_EXIST - Instrument does not exist
+* NOT_ACTIVE - Instrument is not Active anymore.
 
 
